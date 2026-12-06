@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Subscription Audit Calculator — What Your Subscriptions Really Cost | Stratum Praxis</title>
+<meta name="description" content="Free calculator: list every subscription you pay for, see the real monthly and yearly total, flag duplicates, and label each one keep, cut, or change. Runs entirely in your browser — nothing is sent or stored.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#071016">
+<link rel="canonical" href="https://stratumpraxis.com/subscription-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Subscription Audit Calculator — What Your Subscriptions Really Cost">
+<meta property="og:description" content="List every subscription, see the real total, flag duplicates, and decide what earns its place. Free, private, runs in your browser.">
+<meta property="og:url" content="https://stratumpraxis.com/subscription-calculator.html">
+<meta property="og:image" content="https://stratumpraxis.com/media/og/stratum-praxis-og-default.png">
+<link rel="stylesheet" href="/stratum-home-app-v4.css?v=20261005a">
+<script src="/scos-analytics.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Subscription Audit Calculator","url":"https://stratumpraxis.com/subscription-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any (browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@type":"Organization","name":"Stratum Praxis","url":"https://stratumpraxis.com/"}}</script>
+<style>
+.calc-form{display:flex;flex-wrap:wrap;gap:.6rem;align-items:end;margin:1.2rem 0}
+.calc-form label{display:flex;flex-direction:column;gap:.3rem;font-size:.85rem;font-weight:600}
+.calc-form input,.calc-row select{padding:.55rem .7rem;border:1px solid var(--line,#2a3b47);border-radius:.5rem;background:transparent;color:inherit;font:inherit}
+.calc-form input[type="text"]{min-width:220px}
+.calc-form input[type="number"]{width:150px}
+.calc-list{display:flex;flex-direction:column;gap:.5rem;margin:1rem 0}
+.calc-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;border:1px solid var(--line,#2a3b47);border-radius:.6rem;padding:.6rem .8rem}
+.calc-row .calc-name{font-weight:600}
+.calc-row .calc-amt{font-variant-numeric:tabular-nums}
+.calc-row .calc-ops{display:flex;gap:.5rem;align-items:center}
+.dup-flag{font-size:.75rem;font-weight:700;padding:.15rem .5rem;border-radius:999px;border:1px solid #c0392b;color:#e74c3c}
+.calc-remove{background:none;border:none;color:inherit;cursor:pointer;font-size:1rem;line-height:1;padding:.2rem .4rem}
+.calc-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.8rem;margin:1.2rem 0}
+.calc-stat{border:1px solid var(--line,#2a3b47);border-radius:.6rem;padding:.9rem 1rem}
+.calc-stat small{display:block;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.calc-stat strong{font-size:1.5rem;font-variant-numeric:tabular-nums}
+.calc-empty{opacity:.75}
+.calc-note{font-size:.85rem;opacity:.8}
+</style>
+</head>
+<body data-page="subscription-calculator">
+<header class="site-head">
+  <a class="brand" href="/" aria-label="Stratum Praxis home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-copy"><strong>Stratum Praxis</strong><small>Decision Intelligence</small></span></a>
+  <div class="head-right">
+    <nav class="mini-nav" aria-label="Primary"><a href="/live-lab.html">Tools</a><a href="/product-router.html">Routes</a><a href="/evidence.html">Evidence</a><a href="/freelancer-tools.html">Freelancer Tools</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <p class="kicker">FREE TOOL · SUBSCRIPTION AUDIT</p>
+  <h1>Add up your subscriptions.<br><em>Then decide what earns its place.</em></h1>
+  <p class="hero-copy">When we ran this audit on our own AI tools, the total came to $116 a month — including tools we barely opened. Run the same short pass on yours: list everything you pay for, flag the duplicates, and label each one keep, cut, or change. Everything runs in your browser; nothing you type is sent or stored.</p>
+  <div class="hero-facts"><span><i></i><b>Free, no sign-in</b></span><span><i></i><b>Private — data never leaves your browser</b></span><span><i></i><b>Takes about five minutes</b></span></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="section-head"><div><p class="kicker">THE CALCULATOR</p><h2>Your subscriptions, added up.</h2></div><p>Add each subscription with its monthly price. Yearly plans? Divide the yearly price by 12.</p></div>
+
+  <form class="calc-form" id="calc-form">
+    <label>Subscription name
+      <input type="text" id="calc-name" placeholder="e.g. Netflix" autocomplete="off" required>
+    </label>
+    <label>Monthly cost ($)
+      <input type="number" id="calc-amount" placeholder="0.00" min="0" step="0.01" required>
+    </label>
+    <button class="btn primary" type="submit"><span>Add subscription</span><b>+</b></button>
+  </form>
+
+  <div class="calc-list" id="calc-list" aria-live="polite">
+    <p class="calc-empty" id="calc-empty">No subscriptions added yet. Start with the ones you can name from memory — the forgotten ones are usually the problem.</p>
+  </div>
+
+  <div class="calc-summary">
+    <div class="calc-stat"><small>Monthly total</small><strong id="stat-monthly">$0.00</strong></div>
+    <div class="calc-stat"><small>Yearly total</small><strong id="stat-yearly">$0.00</strong></div>
+    <div class="calc-stat"><small>Possible duplicates</small><strong id="stat-dupes">0</strong></div>
+    <div class="calc-stat"><small>Savings if you cut the “Cut” list</small><strong id="stat-savings">$0.00/mo</strong></div>
+  </div>
+  <p class="calc-note">Label each entry <b>Keep</b> (it earns its place), <b>Change</b> (downgrade, share, or pay yearly), or <b>Cut</b> (cancel it). The savings figure adds up everything you marked Cut.</p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="section-head"><div><p class="kicker">HOW THE AUDIT WORKS</p><h2>Three passes. One honest number.</h2></div><p>The same pass behind the “$116 a month” audit — most people have never seen their subscriptions added up in one place.</p></div>
+  <div class="path">
+    <article class="tier"><small>PASS 1</small><h3>List everything</h3><p>Every recurring charge: apps, AI tools, storage, streaming, memberships. If it renews on its own, it goes on the list.</p></article>
+    <article class="tier"><small>PASS 2</small><h3>Flag the overlaps</h3><p>The calculator flags names you entered twice. The subtler duplicates — two tools doing the same job — are the ones to argue about.</p></article>
+    <article class="tier"><small>PASS 3</small><h3>Keep, cut, or change</h3><p>Every line gets a verdict. “Change” is where the quiet wins are: a yearly plan, a lower tier, a seat you no longer need.</p></article>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="section-head"><div><p class="kicker">NEXT STEP</p><h2>Keep the audit going, every month.</h2></div><p>A one-time total is a snapshot. The tracker turns it into a habit.</p></div>
+  <div class="path">
+    <article class="tier featured"><small>TOOL</small><h3>Spend Tracker — AI &amp; SaaS Subscription Audit Spreadsheet</h3><div class="price">$39</div><p>Enter every AI/SaaS subscription once: the sheet computes monthly and yearly cost per tool, flags unused seats, and totals your Cut-list savings — so next month's audit takes minutes, not an afternoon.</p><a class="btn primary" href="https://payhip.com/b/a80YA" data-analytics-id="calc_spend_tool"><span>Get the tracker — $39</span><b>→</b></a></article>
+    <article class="tier"><small>BUNDLE</small><h3>Operator Money Bundle</h3><div class="price">$69</div><p>The Spend Tracker plus the Freelancer Income &amp; Expense Tracker — audit what you pay, track what you earn. List price $78.</p><a class="btn" href="https://payhip.com/b/2WT0l" data-analytics-id="calc_bundle"><span>Get both — $69</span><b>→</b></a></article>
+    <article class="tier"><small>ALL TOOLS</small><h3>Freelancer Tools overview</h3><p>See the full ladder, from the free checklist to the complete Operator Bundle ($199).</p><a class="btn" href="/freelancer-tools.html" data-analytics-id="calc_overview"><span>See all tools</span><b>→</b></a></article>
+  </div>
+</div></section>
+
+<section class="final"><div class="wrap final-card"><div><h2>The total is the easy part. The verdicts are the savings.</h2><p>Run the audit monthly and the “set and forget” charges stop being invisible.</p></div><a class="btn primary" href="https://payhip.com/b/a80YA"><span>Get the Spend Tracker</span><b>→</b></a></div></section>
+</main>
+
+<footer><div class="wrap foot"><div>© 2026 Stratum Praxis</div><div><a href="/evidence.html">Evidence</a> · <a href="/freelancer-tools.html">Freelancer Tools</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="mailto:stratumpraxis@gmail.com">Contact</a> · <a href="https://stratumpraxis.gumroad.com/?utm_source=stratumpraxis_site&utm_medium=footer&utm_campaign=gumroad_store">Gumroad Store</a> · <a href="https://stratumpraxis.gumroad.com/l/djgmmi">Free Checklist</a></div></div></footer>
+
+<script>
+function normalizeName(s){return (s||'').trim().toLowerCase();}
+function computeTotals(entries){
+  var counts={}, monthly=0, cutMonthly=0, dupes=0;
+  entries.forEach(function(e){var k=normalizeName(e.name); if(k){counts[k]=(counts[k]||0)+1;}});
+  entries.forEach(function(e){
+    e.duplicate = !!normalizeName(e.name) && counts[normalizeName(e.name)]>1;
+    if(e.duplicate) dupes++;
+    monthly += e.amount;
+    if(e.label==='cut') cutMonthly += e.amount;
+  });
+  return {monthly:monthly, yearly:monthly*12, cutMonthly:cutMonthly, cutYearly:cutMonthly*12, dupes:dupes};
+}
+function money(n){return '$'+n.toFixed(2);}
+/* === DOM wiring below === */
+(function(){
+  var entries=[];
+  var form=document.getElementById('calc-form');
+  var nameInput=document.getElementById('calc-name');
+  var amountInput=document.getElementById('calc-amount');
+  var list=document.getElementById('calc-list');
+  var empty=document.getElementById('calc-empty');
+  var statMonthly=document.getElementById('stat-monthly');
+  var statYearly=document.getElementById('stat-yearly');
+  var statDupes=document.getElementById('stat-dupes');
+  var statSavings=document.getElementById('stat-savings');
+
+  function render(){
+    list.querySelectorAll('.calc-row').forEach(function(r){r.remove();});
+    empty.style.display = entries.length ? 'none' : '';
+    entries.forEach(function(e, idx){
+      var row=document.createElement('div'); row.className='calc-row';
+      var left=document.createElement('span');
+      var nm=document.createElement('span'); nm.className='calc-name'; nm.textContent=e.name;
+      left.appendChild(nm);
+      if(e.duplicate){var f=document.createElement('span'); f.className='dup-flag'; f.textContent='Possible duplicate'; left.appendChild(document.createTextNode(' ')); left.appendChild(f);}
+      var amt=document.createElement('span'); amt.className='calc-amt'; amt.textContent=money(e.amount)+'/mo';
+      var ops=document.createElement('span'); ops.className='calc-ops';
+      var sel=document.createElement('select'); sel.setAttribute('aria-label','Verdict for '+e.name);
+      [['keep','Keep'],['change','Change'],['cut','Cut']].forEach(function(pair){
+        var o=document.createElement('option'); o.value=pair[0]; o.textContent=pair[1]; if(e.label===pair[0]) o.selected=true; sel.appendChild(o);
+      });
+      sel.addEventListener('change',function(){e.label=sel.value; render();});
+      var rm=document.createElement('button'); rm.type='button'; rm.className='calc-remove'; rm.textContent='×'; rm.setAttribute('aria-label','Remove '+e.name);
+      rm.addEventListener('click',function(){entries.splice(idx,1); render();});
+      ops.appendChild(amt); ops.appendChild(sel); ops.appendChild(rm);
+      row.appendChild(left); row.appendChild(ops);
+      list.appendChild(row);
+    });
+    var t=computeTotals(entries);
+    statMonthly.textContent=money(t.monthly);
+    statYearly.textContent=money(t.yearly);
+    statDupes.textContent=String(t.dupes);
+    statSavings.textContent=money(t.cutMonthly)+'/mo';
+  }
+
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var name=nameInput.value.trim();
+    var amount=parseFloat(amountInput.value);
+    if(!name || isNaN(amount) || amount<0) return;
+    entries.push({name:name, amount:Math.round(amount*100)/100, label:'keep', duplicate:false});
+    nameInput.value=''; amountInput.value='';
+    nameInput.focus();
+    render();
+  });
+
+  render();
+})();
+</script>
+</body></html>
