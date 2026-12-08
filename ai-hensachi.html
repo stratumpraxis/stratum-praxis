@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AI偏差値診断（AI活用スコア）— 支出・組み込み・選定の3軸で測る15問 | Stratum Praxis</title>
+<meta name="description" content="無料・登録不要の自己点検ツール。AIに払いすぎていないか、使いこなせているかを、支出の見える化／業務への組み込み／選定と検証の3軸・15問（約3分）で測り、AI活用スコア（平均50・偏差値方式）で表示します。回答は端末内で処理され、送信・保存されません。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#071016">
+<link rel="canonical" href="https://stratumpraxis.com/ai-hensachi.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI偏差値診断（AI活用スコア）— 3軸で測る15問">
+<meta property="og:description" content="AIに払いすぎていないか、使いこなせているか。支出・組み込み・選定の3軸、15問・約3分の無料自己点検。">
+<meta property="og:url" content="https://stratumpraxis.com/ai-hensachi.html">
+<meta property="og:image" content="https://stratumpraxis.com/media/og/stratum-praxis-og-default.png">
+<link rel="stylesheet" href="/stratum-home-app-v4.css?v=20261207b">
+<script src="/scos-analytics.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"AI偏差値診断（AI活用スコア）","url":"https://stratumpraxis.com/ai-hensachi.html","applicationCategory":"BusinessApplication","operatingSystem":"Any (browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"provider":{"@type":"Organization","name":"Stratum Praxis","url":"https://stratumpraxis.com/"}}</script>
+<style>
+.hz-note{border:1px solid var(--line,#2a3b47);border-radius:.6rem;padding:.8rem 1rem;font-size:.85rem;line-height:1.7;margin:1rem 0}
+.hz-axis{margin:1.6rem 0.4rem;font-size:1.05rem}
+.hz-q{border:1px solid var(--line,#2a3b47);border-radius:.6rem;padding:.9rem 1rem;margin:.6rem 0}
+.hz-q legend,.hz-q.hz-qtext{font-weight:600;line-height:1.6}
+.hz-opts{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.6rem}
+.hz-opts label{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line,#2a3b47);border-radius:999px;padding:.35rem.8rem;cursor:pointer;font-size:.9rem}
+.hz-opts input{accent-color:#3ecf8e}
+.hz-opts label:has(input:checked){border-color:#3ecf8e;font-weight:700}
+.hz-q.missing{border-color:#e74c3c}
+.hz-progress{font-size:.9rem;margin:.8rem 0}
+.hz-bar{height:8px;border:1px solid var(--line,#2a3b47);border-radius:999px;overflow:hidden}
+.hz-bar i{display:block;height:100%;background:#3ecf8e;width:0;transition:width.3s ease}
+.hz-submit{margin:1.2rem 0}
+.hz-err{color:#e74c3c;font-weight:600}
+.hz-score{font-size:4.2rem;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.hz-level{font-size:1.3rem;font-weight:700;margin:.4rem 0}
+.hz-axes{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.8rem;margin:1rem 0}
+.hz-axisbox{border:1px solid var(--line,#2a3b47);border-radius:.6rem;padding:.8rem}
+.hz-axisbox.hz-axisval{font-size:1.6rem;font-weight:800;font-variant-numeric:tabular-nums}
+.hz-axisbar{height:6px;border-radius:999px;background:rgba(127,127,127,.25);margin-top:.4rem;overflow:hidden}
+.hz-axisbar i{display:block;height:100%;background:#5aa9e6}
+.hz-cardimg{max-width:100%;height:auto;border:1px solid var(--line,#2a3b47);border-radius:.6rem;margin:1rem 0}
+.hz-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0}
+.hz-actions.btn{cursor:pointer}
+@keyframes hz-drop{from{transform:translateY(-46px);opacity:0}to{transform:translateY(0);opacity:1}}
+.hz-marker{animation:hz-drop.9s cubic-bezier(.2,.8,.3,1).2s both}
+@media (prefers-reduced-motion: reduce){.hz-marker{animation:none}.hz-bar i{transition:none}}
+</style>
+</head>
+<body data-page="ai-hensachi">
+<header class="site-head">
+<a class="brand" href="/" aria-label="Stratum Praxis home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-copy"><strong>Stratum Praxis</strong><small>Decision Intelligence</small></span></a>
+<div class="head-right">
+<nav class="mini-nav" aria-label="Primary"><a href="/live-lab.html">Tools</a><a href="/product-router.html">Routes</a><a href="/evidence.html">Evidence</a><a href="/freelancer-tools.html">Freelancer Tools</a></nav>
+</div>
+</header>
+
+<main>
+<section class="hero"><div class="wrap">
+<p class="kicker">FREE TOOL · AI活用診断</p>
+<h1>AIに払いすぎていないか、<br><em>使いこなせているか。</em></h1>
+<p class="hero-copy">AI偏差値診断（AI活用スコア）は、支出の見える化／業務への組み込み／選定と検証の3軸で、あなたのAI活用の現在地を測る15問・約3分の自己点検です。知識ではなく「実際にやっているか」の頻度で聞きます。回答はあなたのブラウザの中で処理され、送信も保存もされません。</p>
+<div class="hero-facts"><span><i></i><b>無料・登録不要</b></span><span><i></i><b>15問・約3分</b></span><span><i></i><b>回答は端末内処理のみ</b></span></div>
+<div class="hz-note">※この診断のスコアは、採点モデルの理論分布（回答が均等に出た場合）をもとに算出した<strong>モデルスコア</strong>です。実際の利用者全体の統計ではありません。本ツールは自己点検のための目安であり、医療・心理の判定や、経営上の成果を保証するものではありません。</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<div class="section-head"><div><p class="kicker">THE CHECK</p><h2>15の質問に、普段の頻度で答えてください。</h2></div><p>選択肢は全問共通です：まったくない／たまに／ときどき／よくある／いつも。</p></div>
+
+<div class="hz-progress"><span id="hz-count">0 / 15 回答済み</span><div class="hz-bar"><i id="hz-barfill"></i></div></div>
+
+<form id="hz-form" novalidate>
+<h3 class="hz-axis">A. 支出の見える化</h3>
+<div id="hz-axis-a"></div>
+<h3 class="hz-axis">B. 業務への組み込み</h3>
+<div id="hz-axis-b"></div>
+<h3 class="hz-axis">C. 選定と検証</h3>
+<div id="hz-axis-c"></div>
+<div class="hz-submit">
+<button type="submit" class="btn primary"><span>結果を見る</span><b>→</b></button>
+<p class="hz-err" id="hz-err" hidden>未回答の質問があります。赤く表示された質問に答えてください。</p>
+</div>
+</form>
+</div></section>
+
+<section class="section" id="resultPanel" aria-live="polite" hidden><div class="wrap">
+<div class="section-head"><div><p class="kicker">YOUR RESULT</p><h2>あなたのAI活用スコア</h2></div></div>
+<p>AI活用スコア（平均50・偏差値方式）</p>
+<div class="hz-score" id="hz-score">--</div>
+<div class="hz-level" id="hz-level"></div>
+<p id="hz-band"></p>
+<svg id="hz-curve" viewBox="0 0 600 230" width="100%" role="img" aria-label="スコアの分布曲線とあなたの位置" style="max-width:640px">
+<path id="hz-curveline" fill="rgba(62,207,142,.18)" stroke="#3ecf8e" stroke-width="2"></path>
+<g id="hz-marker" class="hz-marker">
+<line id="hz-markerline" y1="18" y2="196" stroke="#e6c85a" stroke-width="2.5"></line>
+<circle id="hz-markerdot" cy="18" r="6" fill="#e6c85a"></circle>
+<text id="hz-markertext" y="10" text-anchor="middle" fill="#e6c85a" font-size="15" font-weight="700"></text>
+</g>
+<g font-size="11" fill="currentColor" opacity=".65">
+<text x="60" y="216" text-anchor="middle">20</text>
+<text x="210" y="216" text-anchor="middle">35</text>
+<text x="300" y="216" text-anchor="middle">50（モデルの平均）</text>
+<text x="390" y="216" text-anchor="middle">65</text>
+<text x="540" y="216" text-anchor="middle">80</text>
+</g>
+</svg>
+
+<div class="hz-axes">
+<div class="hz-axisbox"><div>A. 支出の見える化</div><div class="hz-axisval" id="hz-ax-a">--</div><div class="hz-axisbar"><i id="hz-axb-a"></i></div></div>
+<div class="hz-axisbox"><div>B. 業務への組み込み</div><div class="hz-axisval" id="hz-ax-b">--</div><div class="hz-axisbar"><i id="hz-axb-b"></i></div></div>
+<div class="hz-axisbox"><div>C. 選定と検証</div><div class="hz-axisval" id="hz-ax-c">--</div><div class="hz-axisbar"><i id="hz-axb-c"></i></div></div>
+</div>
+<p id="hz-strong"></p>
+<p id="hz-weak"></p>
+
+<h3>結果カード</h3>
+<img class="hz-cardimg" id="hz-cardimg" alt="AI偏差値診断の結果カード" width="1200" height="630">
+<canvas id="hz-canvas" width="1200" height="630" hidden></canvas>
+<div class="hz-actions">
+<button type="button" class="btn" id="hz-dl"><span>カード画像を保存</span></button>
+<button type="button" class="btn" id="hz-copy"><span>結果テキストをコピー</span></button>
+<a class="btn" id="hz-x" href="#" target="_blank" rel="noopener"><span>Xでシェア</span></a>
+</div>
+<p id="hz-copied" hidden>コピーしました。</p>
+<div class="hz-note">※この偏差値は、採点モデルの理論分布（回答が均等に出た場合）をもとに算出したモデルスコアです。実際の利用者全体の統計ではありません。本ツールの結果は自己点検のための目安であり、医療・心理の判定や、経営上の成果を保証するものではありません。</div>
+
+<div class="hz-note">
+<b>結果の使い方まで知りたい方へ。</b>詳細レポート（¥1,980、note）では、あなたの3軸プロフィールの読み解き、スコア帯別に「お金が漏れやすい場所」トップ3、2週間の支出棚卸しチェックリスト、ツール選定ワークシートをまとめています。公開の準備が整い次第、このページから案内します。
+継続的な支出管理には <a href="https://payhip.com/b/a80YA">Spend Tracker（$39）</a>、全体の監査には <a href="/ai-saas-spend.html">AI/SaaS Spend Audit（$499）</a> もあります。
+</div>
+</div></section>
+
+<section class="final"><div class="wrap final-card"><div><h2>スコアは現在地。次の一手が節約になります。</h2><p>まず先月のAI支出を全部書き出すところから。計算機でサブスクリプションの合計を出すのも同じ一手です。</p></div><a class="btn primary" href="/subscription-calculator.html"><span>Subscription Audit Calculator</span><b>→</b></a></div></section>
+
+<section class="related"><div class="wrap"><div class="related-head"><h2>Related tools</h2><p>More decision tools from Stratum Praxis.</p></div><div class="related-grid"><a class="related-card" href="/subscription-calculator.html"><small>CALCULATOR</small><b>Subscription Audit Calculator</b><span>List every subscription, see the real total, flag duplicates.</span><em>Open →</em></a><a class="related-card" href="/freelancer-tools.html"><small>TOOLS</small><b>Freelancer Tools</b><span>Price your work. Audit your tools.</span><em>Open →</em></a><a class="related-card" href="/bookkeeping-spreadsheet.html"><small>SPREADSHEET</small><b>Bookkeeping Spreadsheet</b><span>Bookkeeping for one-person businesses, without the accounting software bill.</span><em>Open →</em></a></div></div></section>
+</main>
+
+<footer><div class="wrap foot"><div>© 2026 Stratum Praxis</div><div><a href="/evidence.html">Evidence</a> · <a href="/freelancer-tools.html">Freelancer Tools</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="mailto:stratumpraxis@gmail.com">Contact</a> · <a href="https://stratumpraxis.gumroad.com/?utm_source=stratumpraxis_site&utm_medium=footer&utm_campaign=gumroad_store">Gumroad Store</a> · <a href="https://stratumpraxis.gumroad.com/l/djgmmi">Free Checklist</a></div></div></footer>
+
+<script>
+(function(){
+'use strict';
+var OPTS=['まったくない','たまに','ときどき','よくある','いつも'];
+var QS={
+a:[
+{t:'今月、AIツールに合計いくら払っているかを、調べずに答えられる'},
+{t:'契約中・課金中のAIサービスを、一覧で書き出せる'},
+{t:'過去30日で一度も開いていない有料AIツールがある',rev:true},
+{t:'無料枠で足りる業務に有料プランを当てていないか、定期的に見直している'},
+{t:'AIへの支出に「月いくらまで」という上限を決めている'}
+],
+b:[
+{t:'AIに任せる作業と自分でやる作業の線引きが決まっている'},
+{t:'よく使う指示文をテンプレートとして保存し、再利用している'},
+{t:'AIの出力をそのまま使わず、確認する手順が決まっている'},
+{t:'AIで効率化した業務の記録を、週に1回以上見返している'},
+{t:'新しい業務を始めるとき、最初に「AIで代替できる部分」を洗い出している'}
+],
+c:[
+{t:'新しいAIツールを入れる前に、無料期間や小規模テストで効果を確かめている'},
+{t:'ツール選定の基準（価格・速度・品質など）を、自分の言葉で説明できる'},
+{t:'同じ用途のツールを複数契約し、重複に気づかないままにしている',rev:true},
+{t:'AIの出力の正確さを、別の情報源で確かめることがある'},
+{t:'使わなくなったAIツールの解約を、先延ばしにせず実行できている'}
+]
+};
+var AXES=[['a','A. 支出の見える化'],['b','B. 業務への組み込み'],['c','C. 選定と検証']];
+var STRONG={
+a:'いま効いているのは「支出の見える化」です。払っている額を把握できていることが、無駄な支出を止める土台になっています。',
+b:'いま効いているのは「業務への組み込み」です。AIが日常の作業の流れの中に組み込まれています。',
+c:'いま効いているのは「選定と検証」です。ツールを確かめてから入れる進め方が、合わない契約を防いでいます。'
+};
+var WEAK={
+a:'次に整えると一番効くのは「支出の見える化」です。最初の一手：先月のAI支出を、調べながらで構わないので全部書き出してみてください。',
+b:'次に整えると一番効くのは「業務への組み込み」です。最初の一手：よく使う指示文を1つだけテンプレートとして保存し、次回から使い回してください。',
+c:'次に整えると一番効くのは「選定と検証」です。最初の一手：次に試すツールは、契約前に無料枠で1週間だけ小さく試す、と先に決めてください。'
+};
+function bandOf(s){
+if(s>=70) return {name:'仕組み化段階',share:'2.7%'};
+if(s>=60) return {name:'運営組み込み段階',share:'13.2%'};
+if(s>=55) return {name:'習慣化移行段階',share:'16.7%'};
+if(s>=45) return {name:'部分実践段階',share:'34.9%'};
+if(s>=40) return {name:'入り口段階',share:'16.7%'};
+if(s>=30) return {name:'整備スタート段階',share:'13.1%'};
+return {name:'整備スタート段階',share:'2.7%'};
+}
+function clamp(v){return Math.max(20,Math.min(80,v));}
+function dev(total){return clamp(Math.round(50+10*(total-30)/5.48));}
+function devAxis(v){return clamp(Math.round(50+10*(v-10)/3.16));}
+
+// Build questions
+AXES.forEach(function(ax){
+var host=document.getElementById('hz-axis-'+ax[0]);
+QS[ax[0]].forEach(function(q,i){
+var fs=document.createElement('fieldset'); fs.className='hz-q'; fs.dataset.qid=ax[0]+i;
+var lg=document.createElement('legend'); lg.className='hz-qtext'; lg.textContent=(i+1)+'. '+q.t+(q.rev?'':''); fs.appendChild(lg);
+var opts=document.createElement('div'); opts.className='hz-opts';
+OPTS.forEach(function(label,v){
+var lb=document.createElement('label');
+var inp=document.createElement('input'); inp.type='radio'; inp.name='q_'+ax[0]+i; inp.value=v;
+lb.appendChild(inp); lb.appendChild(document.createTextNode(label)); opts.appendChild(lb);
+});
+fs.appendChild(opts); host.appendChild(fs);
+});
+});
+
+var form=document.getElementById('hz-form');
+var countEl=document.getElementById('hz-count'), barEl=document.getElementById('hz-barfill');
+function answeredCount(){
+var n=0;
+AXES.forEach(function(ax){ QS[ax[0]].forEach(function(q,i){ if(form.querySelector('input[name="q_'+ax[0]+i+'"]:checked')) n++;});});
+return n;
+}
+form.addEventListener('change',function(){
+var n=answeredCount(); countEl.textContent=n+' / 15 回答済み'; barEl.style.width=(n/15*100)+'%';
+});
+
+// Distribution curve (model: mean 50, SD 10 in score space)
+function pdf(x){ var z=(x-50)/10; return Math.exp(-z*z/2);}
+(function drawCurve(){
+var pts=[], W=600, base=196, top=28;
+for(var x=15;x<=85;x+=1){
+var px=(x-15)/70*W, py=base-(pdf(x)/pdf(50))*(base-top);
+pts.push((x===15?'M':'L')+px.toFixed(1)+' '+py.toFixed(1));
+}
+pts.push('L600 196 L0 196 Z');
+document.getElementById('hz-curveline').setAttribute('d',pts.join(' '));
+})();
+function xOf(score){ return (score-15)/70*600;}
+
+function wrapText(ctx,text,maxW){
+var lines=[], line='';
+for(var i=0;i<text.length;i++){
+var t=line+text[i];
+if(ctx.measureText(t).width>maxW && line){ lines.push(line); line=text[i];} else line=t;
+}
+if(line) lines.push(line); return lines;
+}
+
+var lastResult=null;
+function drawCard(r){
+var cv=document.getElementById('hz-canvas'), ctx=cv.getContext('2d');
+ctx.fillStyle='#071016'; ctx.fillRect(0,0,1200,630);
+ctx.fillStyle='#3ecf8e'; ctx.fillRect(0,0,1200,10);
+ctx.fillStyle='#9fb4c0'; ctx.font='600 26px sans-serif'; ctx.fillText('AI偏差値診断（AI活用スコア） · Stratum Praxis',56,72);
+ctx.fillStyle='#ffffff'; ctx.font='800 190px sans-serif'; ctx.fillText(String(r.score),56,290);
+ctx.font='700 44px sans-serif'; ctx.fillStyle='#e6c85a'; ctx.fillText(r.band.name,330,205);
+ctx.font='400 28px sans-serif'; ctx.fillStyle='#cfe0ea';
+ctx.fillText('モデル上の割合：このスコア帯は '+r.band.share,330,262);
+// curve mini
+var ox=56, oy=470, ow=520, oh=110;
+ctx.strokeStyle='#3ecf8e'; ctx.fillStyle='rgba(62,207,142,.18)'; ctx.beginPath();
+for(var x=15;x<=85;x+=1){ var px=ox+(x-15)/70*ow, py=oy-(pdf(x)/pdf(50))*oh; if(x===15) ctx.moveTo(px,oy); else ctx.lineTo(px,py);}
+ctx.lineTo(ox+ow,oy); ctx.lineTo(ox,oy); ctx.closePath(); ctx.fill(); ctx.stroke();
+var mx=ox+(r.score-15)/70*ow;
+ctx.strokeStyle='#e6c85a'; ctx.lineWidth=4; ctx.beginPath(); ctx.moveTo(mx,oy-oh-24); ctx.lineTo(mx,oy); ctx.stroke();
+ctx.fillStyle='#e6c85a'; ctx.beginPath(); ctx.arc(mx,oy-oh-24,8,0,7); ctx.fill();
+// axis scores + strongest line
+ctx.fillStyle='#ffffff'; ctx.font='700 30px sans-serif';
+ctx.fillText('A 支出 '+r.ax.a+'　B 組み込み '+r.ax.b+'　C 選定 '+r.ax.c,620,420);
+ctx.font='400 27px sans-serif'; ctx.fillStyle='#cfe0ea';
+var lines=wrapText(ctx,r.strongShort,524);
+lines.slice(0,4).forEach(function(ln,i){ ctx.fillText(ln,620,470+i*38);});
+ctx.font='400 22px sans-serif'; ctx.fillStyle='#8fa5b3';
+ctx.fillText('※モデルスコアです。実際の利用者全体の統計ではありません。',56,592);
+document.getElementById('hz-cardimg').src=cv.toDataURL('image/png');
+}
+
+form.addEventListener('submit',function(ev){
+ev.preventDefault();
+var err=document.getElementById('hz-err'); err.hidden=true;
+var totals={a:0,b:0,c:0}, ok=true;
+AXES.forEach(function(ax){
+QS[ax[0]].forEach(function(q,i){
+var sel=form.querySelector('input[name="q_'+ax[0]+i+'"]:checked');
+var fs=form.querySelector('[data-qid="'+ax[0]+i+'"]');
+if(!sel){ ok=false; fs.classList.add('missing'); return;}
+fs.classList.remove('missing');
+var v=parseInt(sel.value,10); if(q.rev) v=4-v;
+totals[ax[0]]+=v;
+});
+});
+if(!ok){ err.hidden=false; var m=form.querySelector('.hz-q.missing'); if(m) m.scrollIntoView({behavior:'smooth',block:'center'}); return;}
+var total=totals.a+totals.b+totals.c;
+var score=dev(total);
+var axScores={a:devAxis(totals.a),b:devAxis(totals.b),c:devAxis(totals.c)};
+var band=bandOf(score);
+var keys=['a','b','c'];
+var strongKey=keys.reduce(function(p,k){return axScores[k]>axScores[p]?k:p;},'a');
+var weakKey=keys.reduce(function(p,k){return axScores[k]<axScores[p]?k:p;},'a');
+var r={score:score,band:band,ax:axScores,strongShort:STRONG[strongKey]};
+lastResult=r;
+document.getElementById('hz-score').textContent=score;
+document.getElementById('hz-level').textContent=band.name;
+document.getElementById('hz-band').textContent='このスコア帯は、モデル上の割合で '+band.share+' です（採点モデルの理論分布に基づく目安）。';
+var mx=xOf(score);
+var line=document.getElementById('hz-markerline'), dot=document.getElementById('hz-markerdot'), txt=document.getElementById('hz-markertext');
+line.setAttribute('x1',mx); line.setAttribute('x2',mx);
+dot.setAttribute('cx',mx); txt.setAttribute('x',mx); txt.textContent=score;
+var marker=document.getElementById('hz-marker');
+marker.style.animation='none'; void marker.getBoundingClientRect(); marker.style.animation='';
+keys.forEach(function(k){
+document.getElementById('hz-ax-'+k).textContent=axScores[k];
+document.getElementById('hz-axb-'+k).style.width=((axScores[k]-20)/60*100)+'%';
+});
+document.getElementById('hz-strong').textContent=STRONG[strongKey];
+document.getElementById('hz-weak').textContent=WEAK[weakKey];
+drawCard(r);
+var shareText='AI偏差値診断で、私のAI活用スコアは '+score+'（'+band.name+'）でした。支出・組み込み・選定の3軸で測る15問の自己点検です。';
+var shareUrl='https://stratumpraxis.com/ai-hensachi.html?utm_source=x&utm_medium=share&utm_campaign=ai-hensachi';
+document.getElementById('hz-x').href='https://twitter.com/intent/tweet?text='+encodeURIComponent(shareText)+'&url='+encodeURIComponent(shareUrl);
+var panel=document.getElementById('resultPanel'); panel.hidden=false;
+panel.scrollIntoView({behavior:'smooth',block:'start'});
+if(window.scosCapture){ window.scosCapture('hensachi_complete',{score:score,band:band.name,axis_a:axScores.a,axis_b:axScores.b,axis_c:axScores.c});}
+});
+
+document.getElementById('hz-dl').addEventListener('click',function(){
+var cv=document.getElementById('hz-canvas');
+var a=document.createElement('a'); a.download='ai-hensachi-result.png'; a.href=cv.toDataURL('image/png'); a.click();
+});
+document.getElementById('hz-copy').addEventListener('click',function(){
+if(!lastResult) return;
+var t='AI活用スコア '+lastResult.score+'（'+lastResult.band.name+'）／ A 支出の見える化 '+lastResult.ax.a+'・B 業務への組み込み '+lastResult.ax.b+'・C 選定と検証 '+lastResult.ax.c+'／ '+lastResult.strongShort+' https://stratumpraxis.com/ai-hensachi.html ※モデルスコア（実人口の統計ではありません）';
+function done(){ document.getElementById('hz-copied').hidden=false;}
+if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done,done);}
+else { var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(e){} ta.remove(); done();}
+});
+})();
+</script>
+</body>
+</html>
