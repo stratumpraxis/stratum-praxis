@@ -10,7 +10,7 @@
 <meta property="og:title" content="AI Agent Operation Type Diagnosis">
 <meta property="og:description" content="12 questions, 6 axes, 8 operator types. See where you stand, which operator type you run like, and the 3 setups to try first. Free, no sign-up.">
 <meta property="og:url" content="https://stratumpraxis.com/agent-operation-type-diagnosis.html"><meta property="og:image" content="https://stratumpraxis.com/media/og/stratum-praxis-og-default.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://stratumpraxis.com/media/og/stratum-praxis-og-default.png">
-<link rel="stylesheet" href="styles.css">
+
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -53,11 +53,12 @@
   gtag('js', new Date());
   gtag('config', 'G-QXTYRB4TWY');
 </script>
-</head>
-<body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;700&display=swap"><link rel="stylesheet" href="/stratum-pages-v5.css?v=20261217"></head>
+<body class="pv-diagnosis">
+<header class="site-head"><a class="brand" href="/" aria-label="Stratum Praxis home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-copy"><strong>Stratum Praxis</strong><small>Decision Intelligence</small></span></a><div class="head-right"><nav class="mini-nav" aria-label="Primary"><a href="/live-lab.html">Tools</a><a href="/product-router.html">Routes</a><a href="/evidence.html">Evidence</a></nav></div></header>
 <main>
 <section class="hero"><div class="container">
-<p class="eyebrow">// Stratum Praxis · Free diagnosis · No sign-up · 2026</p>
+<p class="eyebrow">For people who run AI agents · Free diagnosis · No sign-up</p>
 <h1>AI Agent Operation Type Diagnosis</h1>
 <p class="hero-text">How you run AI agents is a type, not a talent. Answer 12 questions and see your position on 6 operating axes, the operator type you run like, your opposite type — and the 3 setups worth trying first. Built by Stratum Praxis from operating AI agents across multiple real businesses. Free, about 2 minutes, and your answers never leave this browser tab.</p>
 <div class="button-row"><a class="button button-primary" href="#diagnosis">Start the free diagnosis</a><a class="button button-secondary" href="#types">See the 8 operator types</a></div>
@@ -92,6 +93,7 @@
 <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
 <p class="q-text" id="qText"></p>
 <div class="opt-list" id="optList"></div>
+<div class="quiz-nav"><button class="quiz-back" id="backBtn" type="button">← Back one question</button><span class="quiz-nav-note" id="backNote">You can change any earlier answer.</span></div>
 </div>
 </div>
 
@@ -157,10 +159,7 @@
 </div></section>
 
 </main>
-<footer class="site-footer"><div class="container footer-inner"><p>© 2026 Stratum Praxis</p><div><a href="/">Home</a> · <a href="agent-control-auditor.html">Agent Control Auditor</a> · <a href="ai-agent-cost-roi-calculator.html">AI Agent ROI Calculator</a> · <a href="ai-saas-spend-decision-kit.html">$39 Decision Kit</a> · Listed on <a href="https://dang.ai">Dang.ai</a> <a href="https://lemonlaunch.dev/ai/ai-agent-operation-type-diagnosis" target="_blank" rel="noopener">
-    <img src="https://lemonlaunch.dev/badge/lemonlaunch-badge-light.svg"
-         alt="Featured on LemonLaunch" width="188" height="56" />
-  </a></div></div></footer>
+<footer class="site-footer"><div class="container footer-inner"><p>© 2026 Stratum Praxis</p><div><a href="/">Home</a> · <a href="agent-control-auditor.html">Agent Control Auditor</a> · <a href="ai-agent-cost-roi-calculator.html">AI Agent ROI Calculator</a> · <a href="ai-saas-spend-decision-kit.html">$39 Decision Kit</a> · Listed on <a href="https://dang.ai">Dang.ai</a></div><div class="footer-badges"><a href="https://lemonlaunch.dev/ai/ai-agent-operation-type-diagnosis" target="_blank" rel="noopener"><img src="https://lemonlaunch.dev/badge/lemonlaunch-badge-light.svg" alt="Featured on LemonLaunch" width="188" height="56"></a></div></div></footer>
 <script>
 (function(){
 var AXES=[
@@ -215,18 +214,21 @@ function start(){
 function renderQuestion(){
  var item=QUESTIONS[current];
  $('progressLine').textContent='Question '+(current+1)+' of '+QUESTIONS.length;
- $('progressFill').style.width=((current)/QUESTIONS.length*100)+'%';
+ $('progressFill').style.width=((current+1)/QUESTIONS.length*100)+'%';
  $('qText').textContent=item.q;
  var list=$('optList');list.innerHTML='';
  item.opts.forEach(function(text,idx){
   var b=document.createElement('button');
   b.type='button';b.className='opt-btn';b.textContent=text;
+  if(answers[current]&&answers[current].score===idx){b.classList.add('opt-selected');b.setAttribute('aria-pressed','true')}
   b.addEventListener('click',function(){answer(idx)});
   list.appendChild(b);
  });
+ $('backBtn').disabled=current===0;
+ $('backNote').textContent=current===0?'':'You can change any earlier answer.';
 }
 function answer(idx){
- answers.push({axis:QUESTIONS[current].axis,score:idx});
+ answers[current]={axis:QUESTIONS[current].axis,score:idx};
  current++;
  if(current<QUESTIONS.length){renderQuestion();}else{finish();}
 }
@@ -265,6 +267,7 @@ function finish(){
  $('results').scrollIntoView({behavior:'smooth',block:'start'});
 }
 $('startBtn').addEventListener('click',start);
+$('backBtn').addEventListener('click',function(){if(current>0){current--;renderQuestion();}});
 $('retakeBtn').addEventListener('click',function(){$('diagnosis').scrollIntoView({behavior:'smooth'});start();});
 $('copyBtn').addEventListener('click',async function(){
  if(!lastResult)return;
