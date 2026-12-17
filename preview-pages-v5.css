@@ -365,3 +365,100 @@ body .vp2-reveal,body .reveal{opacity:1!important;transform:none!important;trans
   html{scroll-behavior:auto}
   .button,.btn,.sr-btn,.progress-fill,.vp2-buybar{transition:none}
 }
+
+/* ---------- 2026-12-17b: independent-evaluation fixes ---------- */
+/* one header across the four pages, in the home page's type */
+.site-head{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+  gap:16px;min-height:64px;padding:0 max(24px,calc((100% - 1120px)/2));
+  background:rgba(247,245,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand-copy{display:grid;line-height:1.15}
+.brand-copy strong{font-size:15px;letter-spacing:-.01em}
+.brand-copy small{color:var(--muted);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.mini-nav{display:flex;gap:4px}
+.mini-nav a{padding:8px 10px;border-radius:8px;color:var(--ink2);text-decoration:none;font-size:14px;font-weight:500}
+.mini-nav a:hover{background:var(--wash);color:var(--ink)}
+.sr-nav{gap:14px}
+/* injected network pills (scos-analytics.js) carried dark inline styles;
+   presentation only here — destinations and hooks are untouched */
+#return-gate-entry{max-width:1120px!important;margin:0 auto!important;padding:20px 24px 36px!important;
+  border-top:1px solid var(--line);font-family:var(--font)!important;font-size:13px!important}
+#return-gate-entry a{border:1px solid var(--line2)!important;background:transparent!important;
+  color:var(--ink2)!important;font-weight:500!important;padding:8px 13px!important}
+#return-gate-entry a:hover{border-color:var(--accent)!important;color:var(--accent-dark)!important;background:var(--accent-soft)!important}
+#return-gate-entry a[data-primary-cta]{background:var(--surface)!important;color:var(--ink)!important;font-weight:600!important}
+
+/* diagnosis: back one question, previous choice stays visible */
+.pv-diagnosis .quiz-nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px;
+  padding-top:16px;border-top:1px solid var(--line)}
+.pv-diagnosis .quiz-back{min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:10px;
+  background:transparent;color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.pv-diagnosis .quiz-back:hover:not(:disabled){border-color:var(--accent);color:var(--accent-dark)}
+.pv-diagnosis .quiz-back:disabled{color:var(--muted);border-color:var(--line);cursor:default}
+.pv-diagnosis .quiz-nav-note{color:var(--muted);font-size:13px}
+.pv-diagnosis .opt-btn.opt-selected{border:2px solid var(--accent);background:var(--accent-soft);padding:13px 15px}
+.footer-badges{flex-basis:100%;margin-top:6px}
+.footer-badges img{display:block;height:56px;width:auto}
+
+/* calculator: field hints, aligned CTA rows */
+.sr-field-hint{display:block;margin-top:2px;color:var(--muted);font-size:12px;font-weight:400;line-height:1.5}
+.sr-field label{min-height:3.2em}
+.sr-pricecard a:first-of-type{margin-top:auto}
+.sr-btn-spacer{display:block;height:48px;margin-top:8px}
+.sr-hero-card small{letter-spacing:.06em}
+
+/* kit: the register itself, in text, instead of grey bars */
+.pv-kit .reg{border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:var(--surface);text-align:left}
+.pv-kit .reg-bar{display:flex;align-items:center;gap:12px;padding:11px 16px;background:var(--wash);border-bottom:1px solid var(--line)}
+.pv-kit .reg-bar b{font-size:13px}
+.pv-kit .reg-bar small{margin-left:auto;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.pv-kit .reg-dots{display:flex;gap:5px}
+.pv-kit .reg-dots i{width:8px;height:8px;border-radius:50%;background:var(--line2)}
+.pv-kit .reg-dots i:nth-child(2){background:var(--accent)}
+.pv-kit .reg-head,.pv-kit .reg-row{display:grid;grid-template-columns:1.15fr 1.1fr .65fr 1.15fr;gap:16px;align-items:center;padding:12px 16px}
+.pv-kit .reg-head{color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line)}
+.pv-kit .reg-row{border-bottom:1px solid var(--line);font-size:14px}
+.pv-kit .reg-row b{font-size:14px;line-height:1.4}
+.pv-kit .reg-meta,.pv-kit .reg-next{color:var(--muted);font-size:13px;line-height:1.5}
+.pv-kit .reg-state{display:inline-block;padding:3px 10px;border-radius:99px;font-style:normal;
+  font-size:11px;font-weight:700;letter-spacing:.05em}
+.pv-kit .reg-state.keep{background:var(--accent-soft);color:var(--accent-dark)}
+.pv-kit .reg-state.reduce{background:#e4eef5;color:#175d8a}
+.pv-kit .reg-state.review{background:var(--amber-soft);color:var(--amber)}
+.pv-kit .reg-state.cancel{background:#f9e8e5;color:var(--danger)}
+.pv-kit .reg-foot{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center;
+  padding:14px 16px;background:var(--accent-soft);font-size:13px}
+.pv-kit .reg-foot span{color:var(--ink2)}
+/* buy bar never covers the end of the page: reserve its height, and the
+   script hides it while the final CTA or footer is on screen */
+body.pv-kit{padding-bottom:104px}
+.pv-kit .kit-final{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+.pv-kit .kit-final h2{margin:0;font-size:clamp(24px,3vw,28px);line-height:1.3;letter-spacing:-.015em;max-width:20em}
+.pv-kit .kit-final>div>p{margin:14px 0 0;max-width:38em;color:var(--ink2)}
+.pv-kit .kit-final-card{padding:28px;border:1px solid var(--line2);border-radius:var(--radius-lg);background:var(--surface)}
+.pv-kit .kit-final-card small{color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.1em}
+.pv-kit .kit-final-price{margin-top:8px;font-size:40px;font-weight:700;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.pv-kit .kit-final-card p{margin:14px 0 0;color:var(--muted);font-size:14px;line-height:1.65}
+.pv-kit .kit-final-card ul{margin:16px 0 20px;padding:0;list-style:none;display:grid;gap:8px}
+.pv-kit .kit-final-card li{display:flex;gap:8px;color:var(--ink2);font-size:14px}
+.pv-kit .kit-final-card li::before{content:"✓";color:var(--accent);font-weight:700}
+.pv-kit .kit-final-card .button{width:100%}
+
+@media(max-width:900px){
+  .pv-kit .kit-final{grid-template-columns:1fr;gap:32px}
+  .sr-btn-spacer{display:none}
+  .sr-field label{min-height:0}
+}
+@media(max-width:620px){
+  .site-head{min-height:56px;padding:0 16px}
+  .brand-copy small,.mini-nav{display:none}
+  .sr-pill{display:none}
+  .pv-kit .reg-head{display:none}
+  .pv-kit .reg-row{grid-template-columns:1fr auto;gap:4px 12px;padding:14px 16px}
+  .pv-kit .reg-row b{grid-column:1}
+  .pv-kit .reg-row .reg-meta{grid-column:1}
+  .pv-kit .reg-row>span:nth-child(3){grid-column:2;grid-row:1/3;align-self:center}
+  .pv-kit .reg-next{grid-column:1/-1}
+  #return-gate-entry{padding:18px 20px 32px!important}
+}
+.sr-pricecard.featured{padding:23px} /* 2px border, same inner box */
+@media(max-width:620px){.pv-kit .reg-bar small{display:none}.pv-kit .reg-bar b{white-space:nowrap}}
