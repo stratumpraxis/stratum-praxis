@@ -83,8 +83,8 @@ function renderConsole(){
  $('#metric-b-label').textContent=t('metric2')[mode];$('#metric-b').textContent=metrics[1];
  $('#console-next').textContent=t('next')[mode];
  const href=['/ai-saas-waste-calculator.html','/b2b/','/ai-agent-economics-calculator.html'][mode];$('#console-link').href=href;
- $('.segment button').forEach((b,i)=>{b.textContent=t('tabs')[i];b.setAttribute('aria-selected',String(i===mode))});
- const pt=t('previewTabs')||[]; $('.preview-tabs button').forEach((b,i)=>{if(pt[i])b.textContent=pt[i]});
+ $$('.segment button').forEach((b,i)=>{b.textContent=t('tabs')[i];b.setAttribute('aria-selected',String(i===mode))});
+ const pt=t('previewTabs')||[]; $$('.preview-tabs button').forEach((b,i)=>{if(pt[i])b.textContent=pt[i]});
 }
 function setSignalAction({score=0,spend=0,idle=0,hours=0}={}){
  const a=$('#signal-action'); if(!a)return;
@@ -142,7 +142,7 @@ function boot(){
   try{window.scosCapture?.('home_signal_started',{source:'home_scan',fields:3})}catch{}
  };
  ['#spend','#idle','#hours'].forEach(sel=>{$(sel)?.addEventListener('focus',markSignalStarted,{once:true});$(sel)?.addEventListener('input',markSignalStarted,{once:true})});
- $('.segment button').forEach((b,i)=>b.addEventListener('click',()=>{mode=i;renderConsole()}));
+ $$('.segment button').forEach((b,i)=>b.addEventListener('click',()=>{mode=i;renderConsole()}));
  $$('[data-lang]').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.lang;setText()}));
  $('#calc').addEventListener('click',calc);
  $$('.preview-tabs button').forEach(b=>b.addEventListener('click',()=>{$$('.preview-tabs button').forEach(x=>x.setAttribute('aria-selected','false'));b.setAttribute('aria-selected','true');renderPreview()}));

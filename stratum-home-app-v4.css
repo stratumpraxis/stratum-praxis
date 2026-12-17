@@ -262,3 +262,15 @@ body{background:
   .result-copy h3{font-size:22px}
   .console-score strong{font-size:38px}
 }
+
+/* === Pass 3 — 2026-12-17: labels pass 2 missed, raised to the same
+   #a7bcc6 level as the other auxiliary text; hero marker band now
+   follows the text per line (inline + box-decoration-break) instead of
+   painting the full block width behind the wrapped last line. === */
+.brand-copy small{color:#a7bcc6}
+.mini-nav a{color:#a7bcc6}
+.console-head small{color:#a7bcc6}
+.console-next small{color:#a7bcc6}
+.segment button{color:#a7bcc6}
+.preview-tabs button{color:#a7bcc6}
+.hero h1 em{display:inline;-webkit-box-decoration-break:clone;box-decoration-break:clone}
