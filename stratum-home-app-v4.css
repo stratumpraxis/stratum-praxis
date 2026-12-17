@@ -274,3 +274,14 @@ body{background:
 .segment button{color:#a7bcc6}
 .preview-tabs button{color:#a7bcc6}
 .hero h1 em{display:inline;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* === Pass 4 — 2026-12-17: hero headline rebuilt (Praxis, on-device:
+   "この見た目 すごく嫌です"). Single solid off-white for the whole
+   headline — no two-tone split, no gradient text — and the marker
+   band behind the second line is removed entirely. Type is now the
+   real Inter / Noto Sans JP webfonts at weight 700 with tight
+   tracking, instead of the 840-weight device fallback that rendered
+   as a heavy rounded gothic. Pass 2 sizes are kept. === */
+.hero h1{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-weight:700;letter-spacing:-.028em;line-height:1.12;color:#f6f9fb}
+.hero h1 em{display:inline-block;color:#f6f9fb;background:none;animation:riseIn 900ms var(--spring) 140ms both}
+@media(max-width:620px){.hero h1{letter-spacing:-.02em;line-height:1.16}}
