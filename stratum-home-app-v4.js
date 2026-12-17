@@ -68,6 +68,7 @@ const C={
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 let lang=(()=>{try{const q=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem(KEY),b=(navigator.language||'en').slice(0,2).toLowerCase();return SUP.includes(q)?q:SUP.includes(s)?s:SUP.includes(b)?b:'en'}catch{return'en'}})();
 let mode=0;
+let calculated=false;
 function t(k){return C[lang]?.[k]??C.en[k]??k}
 function setText(){
  document.documentElement.lang=lang;try{localStorage.setItem(KEY,lang)}catch{}
@@ -107,10 +108,13 @@ function setSignalAction({score=0,spend=0,idle=0,hours=0}={}){
   a.href='/live-lab.html';a.dataset.analyticsId='home_signal_to_free_tools';if(label)label.textContent=t('openFree');
  }
 }
-function calc(){
+function computeSignal(){
  const spend=Math.max(0,Number($('#spend').value)||0),idle=Math.max(0,Number($('#idle').value)||0),hours=Math.max(0,Number($('#hours').value)||0);
  const spendScore=spend>=300000?28:spend>=100000?20:spend>=30000?10:4,idleScore=Math.min(34,idle*8),hoursScore=Math.min(38,hours*1.2);
- let score=Math.min(100,Math.round(spendScore+idleScore+hoursScore));
+ const score=Math.min(100,Math.round(spendScore+idleScore+hoursScore));
+ return{spend,idle,hours,score};
+}
+function paintResult({spend,idle,hours,score}){
  $('#signal').textContent=score;$('.ring').style.setProperty('--p',score);
  const band=score>=65?2:score>=32?1:0;$('#signal-title').textContent=[t('resultLow'),t('resultMid'),t('resultHigh')][band];$('#signal-text').textContent=t('resultText')[band];
  setSignalAction({score,spend,idle,hours});
@@ -128,9 +132,12 @@ function calc(){
   actions.appendChild(buy);
  }
  if(buy){buy.hidden=!(score>=32&&score<65&&spend>0&&idle>0);buy.style.display=buy.hidden?'none':'';buy.textContent=lang==='ja'?'支出判断キットを$39で購入 ↗':lang==='es'?'Comprar kit de decisión · $39 ↗':'Buy Spend Decision Kit · $39 ↗';}
- try{window.scosCapture?.('home_signal_calculated',{score,spend,idle,hours,route:$('#signal-action')?.dataset.analyticsId||''})}catch{}
 }
-function renderResult(initial=false){if(initial){$('#signal').textContent='—';$('.ring').style.setProperty('--p',0);$('#signal-title').textContent=t('resultLow');$('#signal-text').textContent=t('resultText')[0];setSignalAction()}}
+function calc(){
+ const r=computeSignal();calculated=true;paintResult(r);
+ try{window.scosCapture?.('home_signal_calculated',{score:r.score,spend:r.spend,idle:r.idle,hours:r.hours,route:$('#signal-action')?.dataset.analyticsId||''})}catch{}
+}
+function renderResult(initial=false){if(!initial)return;if(calculated){paintResult(computeSignal())}else{$('#signal').textContent='—';$('.ring').style.setProperty('--p',0);$('#signal-title').textContent=t('resultLow');$('#signal-text').textContent=t('resultText')[0];setSignalAction()}}
 function renderPreview(){
  const p=['previewSummary','previewMap','previewAction'][Number($('.preview-tabs button[aria-selected="true"]')?.dataset.pane||0)];
  const pp=p+'P';$('#preview-title').textContent=t(p);$('#preview-copy').textContent=t(pp);

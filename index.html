@@ -6,41 +6,20 @@
 <title>Stratum Praxis — AI Spend, Workflow & Agent Decisions</title>
 <meta name="description" content="Measure AI and SaaS spend, workflow friction and agent economics before you buy, automate or scale. Start with free evidence.">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#071016">
+<meta name="theme-color" content="#f7f5f1">
 <link rel="canonical" href="https://stratumpraxis.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Stratum Praxis — Decide before you spend more on AI">
 <meta property="og:description" content="AI spend, workflow and agent decision tools. Free evidence first, paid depth only when justified.">
 <meta property="og:url" content="https://stratumpraxis.com/">
 <meta property="og:image" content="https://stratumpraxis.com/media/og/stratum-praxis-og-default.png">
-<link rel="stylesheet" href="/stratum-home-app-v4.css?v=20261217b">
+<link rel="stylesheet" href="/stratum-home-v5.css?v=20261217">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;700&display=swap">
-<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/scos-analytics.js" defer></script>
-<script src="/stratum-home-app-v4.js?v=20261217a" defer></script>
+<script src="/stratum-home-app-v4.js?v=20261217b" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Stratum Praxis","url":"https://stratumpraxis.com/","description":"B2B AI spend, workflow and agent decision intelligence."}</script>
-
-<style>
-/* === Visual pass 2026-12-12: product visuals, anchors, reveal, sticky buy bar === */
-.vp-shot{margin:14px 0 4px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(160deg,#0d1f2a,#08141d);padding:10px;box-shadow:var(--hairline)}
-.vp-shot svg{display:block;width:100%;height:auto}
-.vp-cap{margin:9px 0 0;color:#93a6b1;font-size:13px;line-height:1.6;min-height:0}
-.tier p.vp-anchor{margin:12px 0 0;padding:11px 12px;border:1px solid rgba(140,233,210,.25);border-radius:12px;background:rgba(140,233,210,.06);color:#c9e8dd;font-size:14px;line-height:1.6;min-height:0}
-.vp-anchor b{color:var(--mint)}
-.js .vp-reveal{opacity:0;transform:translateY(16px);transition:opacity 520ms ease,transform 520ms var(--spring)}
-.js .vp-reveal.vp-in{opacity:1;transform:none}
-.vp-buybar{position:fixed;left:50%;bottom:14px;z-index:130;width:min(680px,calc(100% - 24px));transform:translate(-50%,160%);display:flex;align-items:center;gap:12px;padding:10px 10px 10px 16px;border:1px solid var(--line2);border-radius:16px;background:rgba(9,22,30,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:var(--shadow-lift);transition:transform 320ms var(--spring)}
-.vp-buybar.show{transform:translate(-50%,0)}
-.vp-buybar-t{min-width:0;flex:1}
-.vp-buybar-t b{display:block;font-size:14px;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.vp-buybar-t small{display:block;color:#93a6b1;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.vp-buybar .btn{min-height:44px;flex:0 0 auto}
-.vp-x{flex:0 0 auto;width:34px;height:34px;border:0;border-radius:9px;background:transparent;color:#93a6b1;font-size:17px;cursor:pointer}
-@media(max-width:620px){.vp-buybar-t small{display:none}}
-@media(prefers-reduced-motion:reduce){.js .vp-reveal{opacity:1;transform:none;transition:none}.vp-buybar{transition:none}}
-</style>
 </head>
 <body data-page="stratum-home-app-v4">
 <header class="site-head">
@@ -55,7 +34,7 @@
 <section class="hero"><div class="wrap hero-grid">
   <div>
     <p class="kicker" data-t="kicker">AI SPEND · WORKFLOW · AGENTS</p>
-    <h1><span data-t="titleA">See where AI leaks.</span><br><em data-t="titleB">Decide what to fix next.</em></h1>
+    <h1><span data-t="titleA">See where AI leaks.</span><span><em data-t="titleB">Decide what to fix next.</em></span></h1>
     <p class="hero-copy" data-t="lead">Measure spend, workflow friction and agent economics before another renewal, automation project or expansion decision.</p>
     <div class="hero-actions"><a class="btn primary" href="#scan" data-analytics-id="home_hero_start_signal"><span data-t="primary">Start free scan</span><b>→</b></a><a class="btn ghost" href="#preview" data-analytics-id="home_hero_preview_output"><span data-t="secondary">Preview the output</span><b>↘</b></a></div>
     <div class="hero-facts"><span><i></i><b data-t="f1">No signup</b></span><span><i></i><b data-t="f2">No invented ROI</b></span><span><i></i><b data-t="f3">Fixed-scope escalation</b></span></div>
@@ -75,10 +54,9 @@
   </aside>
 </div>
 <div class="wrap trustbar"><div><small>ENTRY</small><b>FREE</b></div><div><small>SELF-SERVE</small><b>$39</b></div><div><small>SPECIALIST</small><b>$499</b></div><div><small>METHOD</small><b>Evidence first</b></div></div>
-  <a class="scroll-cue" href="#scan" aria-label="Scroll to the free scan"><span aria-hidden="true"></span></a>
 </section>
 
-<section class="section reveal" id="scan"><div class="wrap">
+<section class="section" id="scan"><div class="wrap">
   <div class="section-head"><div><p class="kicker" data-t="tryK">TRY IT NOW</p><h2 data-t="tryTitle">Get an evidence signal in under a minute.</h2></div><p data-t="tryNote">Use your own numbers. The result is directional, not a guaranteed saving or ROI.</p></div>
   <div class="try-grid">
     <article class="scan"><h3>Quick Signal Scan</h3><p>AI / SaaS spend + tool overlap + manual work</p><div class="scan-fields">
@@ -90,9 +68,9 @@
   </div>
 </div></section>
 
-<section class="section reveal" id="preview"><div class="wrap">
+<section class="section" id="preview"><div class="wrap">
   <div class="section-head"><div><p class="kicker" data-t="previewK">OUTPUT PREVIEW</p><h2 data-t="previewTitle">See the artifact before you pay.</h2></div><p data-t="previewNote">A paid layer should buy a concrete decision artifact, not more browsing.</p></div>
-  <figure class="flow" role="img" aria-label="Method flow: measure spend, flag overlap and low use, decide from evidence, then act on the next step" style="margin:0 0 14px"><div class="node" aria-hidden="true"><small>STEP 1 · MEASURE</small><b>Measure spend, friction and agent economics</b></div><div class="link" aria-hidden="true"></div><div class="node" aria-hidden="true"><small>STEP 2 · FLAG</small><b>Flag overlap, low use and weak utilization</b></div><div class="link" aria-hidden="true"></div><div class="node" aria-hidden="true"><small>STEP 3 · DECIDE</small><b>Decide from evidence, assumptions visible</b></div><div class="link" aria-hidden="true"></div><div class="node" aria-hidden="true"><small>STEP 4 · ACT</small><b>Take the one recommended next step</b></div></figure>
+  <figure class="flow" role="img" aria-label="Method flow: measure spend, flag overlap and low use, decide from evidence, then act on the next step"><div class="node" aria-hidden="true"><small>STEP 1 · MEASURE</small><b>Measure spend, friction and agent economics</b></div><div class="node" aria-hidden="true"><small>STEP 2 · FLAG</small><b>Flag overlap, low use and weak utilization</b></div><div class="node" aria-hidden="true"><small>STEP 3 · DECIDE</small><b>Decide from evidence, assumptions visible</b></div><div class="node" aria-hidden="true"><small>STEP 4 · ACT</small><b>Take the one recommended next step</b></div></figure>
   <div class="preview-wrap">
     <div class="preview-tabs" role="tablist"><button type="button" data-pane="0" aria-selected="true" data-t="previewTabs">Summary</button><button type="button" data-pane="1" aria-selected="false">Decision map</button><button type="button" data-pane="2" aria-selected="false">30-day actions</button></div>
     <div class="preview-stage">
@@ -101,31 +79,20 @@
   </div>
 </div></section>
 
-<section class="section reveal"><div class="wrap">
+<section class="section"><div class="wrap">
   <div class="section-head"><div><p class="kicker" data-t="pathK">ONLY THREE STEPS</p><h2 data-t="pathTitle">Free → $39 → $499.</h2></div><p data-t="pathNote">Start free. Buy self-service depth when useful. Use specialist review only when the decision is material.</p></div>
   <div class="path">
-    <article class="tier"><small>01 · FREE</small><h3 data-t="tier1">Free evidence</h3><div class="price">$0</div><figure class="vp-shot" style="margin:14px 0 4px"><svg viewBox="0 0 320 148" role="img" aria-label="Preview: the free calculators — a spend signal calculator" focusable="false"><rect x="1" y="1" width="318" height="146" rx="12" fill="#0a1821" stroke="rgba(185,218,229,.25)"/><path d="M1 13 a12 12 0 0 1 12 -12 h294 a12 12 0 0 1 12 12 v13 h-318 z" fill="#0e2231"/><circle cx="17" cy="14" r="3.4" fill="#2b4757"/><circle cx="31" cy="14" r="3.4" fill="#8ce9d2"/><circle cx="45" cy="14" r="3.4" fill="#2b4757"/><rect x="102" y="30" width="116" height="106" rx="14" fill="#0d1f2a" stroke="rgba(185,218,229,.3)"/><rect x="116" y="42" width="88" height="24" rx="6" fill="#06141d"/><rect x="150" y="50" width="46" height="9" rx="4.5" fill="rgba(140,233,210,.85)"/><circle cx="132" cy="84" r="6" fill="rgba(185,218,229,.28)"/><circle cx="160" cy="84" r="6" fill="rgba(185,218,229,.28)"/><circle cx="188" cy="84" r="6" fill="rgba(185,218,229,.28)"/><circle cx="132" cy="101" r="6" fill="rgba(185,218,229,.28)"/><circle cx="160" cy="101" r="6" fill="rgba(185,218,229,.28)"/><circle cx="188" cy="101" r="6" fill="rgba(185,218,229,.28)"/><circle cx="132" cy="118" r="6" fill="rgba(185,218,229,.28)"/><circle cx="160" cy="118" r="6" fill="rgba(185,218,229,.28)"/><circle cx="188" cy="118" r="6" fill="rgba(185,218,229,.28)"/><rect x="116" y="128" width="88" height="0" fill="none"/></svg><figcaption class="vp-cap">The free scan runs in your browser — calculators and diagnostics, no signup.</figcaption></figure><p data-t="tier1p">Calculators and diagnostics that can legitimately end with no purchase.</p><ul><li>Waste Calculator</li><li>Workflow Diagnostic</li><li>Agent Economics</li><li><a href="/ai-hensachi.html?utm_source=site&utm_medium=internal&utm_campaign=hensachi-202612">AI Readiness Score — 15-question check</a></li></ul><a class="btn" href="/live-lab.html"><span data-t="cta1">Open free tools</span><b>→</b></a></article>
-    <article class="tier"><small>02 · SELF-SERVICE</small><h3 data-t="tier2">Decision Kit</h3><div class="price">$39</div><figure class="vp-shot" style="margin:14px 0 4px"><svg viewBox="0 0 320 148" role="img" aria-label="Preview: the Decision Kit register — every tool gets a decision state" focusable="false"><rect x="1" y="1" width="318" height="146" rx="12" fill="#0a1821" stroke="rgba(185,218,229,.25)"/><path d="M1 13 a12 12 0 0 1 12 -12 h294 a12 12 0 0 1 12 12 v13 h-318 z" fill="#0e2231"/><circle cx="17" cy="14" r="3.4" fill="#2b4757"/><circle cx="31" cy="14" r="3.4" fill="#8ce9d2"/><circle cx="45" cy="14" r="3.4" fill="#2b4757"/><rect x="14" y="59" width="110" height="9" rx="4.5" fill="rgba(185,218,229,.35)"/><rect x="190" y="59" width="52" height="9" rx="4.5" fill="rgba(185,218,229,.22)"/><rect x="254" y="56" width="50" height="15" rx="7.5" fill="rgba(140,233,210,.14)"/><text x="279.0" y="63.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="700" fill="#8ce9d2">KEEP</text><rect x="14" y="81" width="92" height="9" rx="4.5" fill="rgba(185,218,229,.35)"/><rect x="190" y="81" width="52" height="9" rx="4.5" fill="rgba(185,218,229,.22)"/><rect x="254" y="78" width="50" height="15" rx="7.5" fill="rgba(144,210,255,.14)"/><text x="279.0" y="85.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="700" fill="#90d2ff">REVIEW</text><rect x="14" y="103" width="100" height="9" rx="4.5" fill="rgba(185,218,229,.35)"/><rect x="190" y="103" width="52" height="9" rx="4.5" fill="rgba(185,218,229,.22)"/><rect x="254" y="100" width="50" height="15" rx="7.5" fill="rgba(241,203,114,.14)"/><text x="279.0" y="107.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="700" fill="#f1cb72">CANCEL</text><rect x="14" y="125" width="80" height="9" rx="4.5" fill="rgba(185,218,229,.35)"/><rect x="190" y="125" width="52" height="9" rx="4.5" fill="rgba(185,218,229,.22)"/><rect x="254" y="122" width="50" height="15" rx="7.5" fill="rgba(140,233,210,.14)"/><text x="279.0" y="129.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="700" fill="#8ce9d2">KEEP</text></svg><figcaption class="vp-cap">Inside the kit: a decision register — every tool gets a state and a next step.</figcaption></figure><p data-t="tier2p">A reusable system for teams that can make the decision internally.</p><ul><li>Spend inventory</li><li>Decision matrix</li><li>Renewal cadence</li></ul><a class="btn" href="https://buy.stripe.com/cNi00kgfq7j5ewUfkf6Zy06" data-product="ai_saas_spend_decision_kit" data-analytics-id="home_kit_checkout"><span data-t="cta2">Buy $39 kit</span><b>→</b></a></article>
-    <article class="tier featured"><small>03 · SPECIALIST</small><h3 data-t="tier3">Specialist Audit</h3><div class="price">$499</div><figure class="vp-shot" style="margin:14px 0 4px"><svg viewBox="0 0 320 148" role="img" aria-label="Preview: the Specialist Audit output — a ranked written decision document" focusable="false"><rect x="1" y="1" width="318" height="146" rx="12" fill="#0a1821" stroke="rgba(185,218,229,.25)"/><path d="M1 13 a12 12 0 0 1 12 -12 h294 a12 12 0 0 1 12 12 v13 h-318 z" fill="#0e2231"/><circle cx="17" cy="14" r="3.4" fill="#2b4757"/><circle cx="31" cy="14" r="3.4" fill="#8ce9d2"/><circle cx="45" cy="14" r="3.4" fill="#2b4757"/><rect x="92" y="32" width="136" height="106" rx="9" fill="#0d1f2a" stroke="rgba(185,218,229,.28)"/><rect x="106" y="44" width="66" height="8" rx="4.0" fill="rgba(230,242,246,.8)"/><rect x="106" y="58" width="96" height="7" rx="3.5" fill="rgba(185,218,229,.3)"/><circle cx="114" cy="80" r="7.5" fill="rgba(140,233,210,.16)"/><text x="114" y="80" text-anchor="middle" dominant-baseline="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#8ce9d2">1</text><rect x="128" y="76" width="84" height="9" rx="4.5" fill="rgba(185,218,229,.35)"/><circle cx="114" cy="98" r="7.5" fill="rgba(140,233,210,.16)"/><text x="114" y="98" text-anchor="middle" dominant-baseline="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#8ce9d2">2</text><rect x="128" y="94" width="68" height="9" rx="4.5" fill="rgba(185,218,229,.35)"/><circle cx="114" cy="116" r="7.5" fill="rgba(140,233,210,.16)"/><text x="114" y="116" text-anchor="middle" dominant-baseline="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#8ce9d2">3</text><rect x="128" y="112" width="52" height="9" rx="4.5" fill="rgba(185,218,229,.35)"/></svg><figcaption class="vp-cap">The audit output: a ranked, written decision — not another dashboard login.</figcaption></figure><p data-t="tier3p">A fixed-scope written decision for a material spend or workflow question.</p><ul><li>Current-state map</li><li>Decision ranking</li><li>30-day action path</li></ul><a class="btn primary" href="/product-router.html"><span data-t="cta3">Buy $499 audit</span><b>→</b></a></article>
+    <article class="tier"><small>01 · FREE</small><h3 data-t="tier1">Free evidence</h3><div class="price">$0</div><p data-t="tier1p">Calculators and diagnostics that can legitimately end with no purchase.</p><ul><li>Waste Calculator</li><li>Workflow Diagnostic</li><li>Agent Economics</li><li><a href="/ai-hensachi.html?utm_source=site&utm_medium=internal&utm_campaign=hensachi-202612">AI Readiness Score — 15-question check</a></li></ul><a class="btn" href="/live-lab.html"><span data-t="cta1">Open free tools</span><b>→</b></a></article>
+    <article class="tier"><small>02 · SELF-SERVICE</small><h3 data-t="tier2">Decision Kit</h3><div class="price">$39</div><p data-t="tier2p">A reusable system for teams that can make the decision internally.</p><ul><li>Spend inventory</li><li>Decision matrix</li><li>Renewal cadence</li></ul><a class="btn" href="https://buy.stripe.com/cNi00kgfq7j5ewUfkf6Zy06" data-product="ai_saas_spend_decision_kit" data-analytics-id="home_kit_checkout"><span data-t="cta2">Buy $39 kit</span><b>→</b></a></article>
+    <article class="tier featured"><small>03 · SPECIALIST</small><h3 data-t="tier3">Specialist Audit</h3><div class="price">$499</div><p data-t="tier3p">A fixed-scope written decision for a material spend or workflow question.</p><ul><li>Current-state map</li><li>Decision ranking</li><li>30-day action path</li></ul><a class="btn primary" href="/product-router.html"><span data-t="cta3">Buy $499 audit</span><b>→</b></a></article>
   </div>
 </div></section>
 
-<section class="final reveal"><div class="wrap final-card"><div><h2 data-t="finalTitle">Do not buy more AI until the next dollar has a job.</h2><p data-t="finalText">Start with evidence. Escalate only when the signal is strong enough.</p></div><a class="btn primary" href="#scan"><span data-t="finalCta">Run the free scan</span><b>↑</b></a></div></section>
+<section class="final"><div class="wrap final-card"><div><h2 data-t="finalTitle">Do not buy more AI until the next dollar has a job.</h2><p data-t="finalText">Start with evidence. Escalate only when the signal is strong enough.</p></div><a class="btn primary" href="#scan"><span data-t="finalCta">Run the free scan</span><b>↑</b></a></div></section>
 </main>
 
 <footer><div class="wrap foot"><div>© 2026 Stratum Praxis</div><div><a href="/evidence.html">Evidence</a> · <a href="/systems/">Systems Library</a> · <a href="/workflow-automation-comparison.html" data-analytics-id="home_footer_comparison">Compare Make, Zapier and n8n pricing</a> · <a href="/eu-ai-act-article-50-checklist.html" data-analytics-id="home_footer_eu_act">EU AI Act Article 50 checklist</a> · <a href="/agent-operation-type-diagnosis.html" data-analytics-id="home_footer_diagnosis">AI Agent Operation Type Diagnosis</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="mailto:stratumpraxis@gmail.com">Contact</a> · <a href="https://stratumpraxis.gumroad.com/?utm_source=stratumpraxis_site&utm_medium=footer&utm_campaign=gumroad_store">Gumroad Store</a> · <a href="https://stratumpraxis.gumroad.com/l/djgmmi">Free Checklist</a> · Listed on <a href="https://dang.ai">Dang.ai</a> · 42</div></div></footer>
 <button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
-<script>
-/* Reveal failsafe (2026-12-17): independent of the main app script. Sections
-   start as .reveal (opacity:0) and are shown by the app script's observer;
-   if that script fails before installing it, this fallback still shows the
-   content. Adding .in twice is harmless, so this never conflicts. */
-(function(){var els=[...document.querySelectorAll('.reveal')];if(!els.length)return;var show=function(e){e.classList.add('in')};
-if(!('IntersectionObserver' in window)){els.forEach(show);return}
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -6%'});
-els.forEach(function(e){io.observe(e)});
-setTimeout(function(){els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)show(e)})},3000);})();
-</script>
 <script>
 (function(){var b=document.getElementById('toTop');if(b){addEventListener('scroll',function(){b.classList.toggle('show',scrollY>640)},{passive:true});b.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'})});}var c=document.getElementById('calc'),r=document.querySelector('.result');if(c&&r){c.addEventListener('click',function(){r.classList.remove('flash');void r.offsetWidth;r.classList.add('flash');});}})();
 </script>
