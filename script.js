@@ -75,7 +75,7 @@ if (toolsGrid && !toolsGrid.querySelector('[data-funnel="practical-skills"]')) {
   practicalCard.className = "resource-card";
   practicalCard.href = "ai-practical-check.html";
   practicalCard.dataset.funnel = "practical-skills";
-  practicalCard.innerHTML = '<span>Free · 20 questions · Japanese</span><h3>AI Practical Skills Check v2</h3><p>Score instruction design, verification, execution, automation and monetization, then route to the matching optional ¥980 report.</p><strong>Take the free skills check →</strong>';
+  practicalCard.innerHTML = '<span>Free · 20 questions · Japanese</span><h3>AI Practical Skills Check v2</h3><p>Score instruction design, verification, execution, automation and monetization, then route to the matching optional $7 report.</p><strong>Take the free skills check →</strong>';
   toolsGrid.prepend(practicalCard);
 }
 
