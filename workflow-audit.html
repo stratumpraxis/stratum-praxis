@@ -110,6 +110,24 @@ fEu:'EU AI法 第50条チェックリスト'
 /* the app's JA steps left step 02 with only "Map" and mixed English headings;
    give every step a Japanese heading of the same weight */
 var FLOW_JA=[['01','受付','定常ワークフローを1つ。'],['02','現状マップ','現状と、失敗が起きる箇所を整理します。'],['03','優先順位','影響・工数・リスクで候補を順位づけします。'],['04','納品','書面の判断 ＋ 30日の道筋。']];
+/* The app's own JA data-t copy still carries general English words mid-sentence.
+   Product and service names stay in English (Workflow Audit / AI Workflow Audit,
+   Stratum Praxis, Stripe, ROI); general words and the four ranking axes use the
+   Japanese this page already uses elsewhere (影響・工数・戻しやすさ・リスク in the
+   deliverables grid, 判断成果物 in the preview heading). Same meaning, no new claim. */
+var JA_T={
+heroP:'コスト・遅延・再作業・調整負荷が大きい定常ワークフロー向け。購入前に成果物の実物構造を確認できます。',
+whatP:'$499で買うのはオープンエンドのコンサルではなく、具体的な判断成果物です。',
+methodT:'提案より先に根拠',
+methodP:'まず現行ワークフローを地図にし、確認済み事実と仮定を分離します。サンプルは例示と明示し、影響・工数・戻しやすさ・リスクで候補を順位化し、人の判断を残す箇所も示します。',
+afterP:'判断成果物と30日アクションプランを納品します。実装するか、再設計するか、止めるかは購入者が判断し、購入だけで継続課金や会議必須にはなりません。',
+faqP:'定常ワークフローが重要な判断対象になった時だけ専門監査を使います。',
+faqA1:'現行ワークフロー、担当、システム、引き継ぎ、繰り返す摩擦、自動化候補、工数、戻しやすさ、リスク、人が判断を残す箇所を確認します。',
+faqQ2:'最初に監査すべきワークフローは？',
+faqA2:'コスト・遅延・再作業・調整負荷が大きく、対象業務を具体的に1つ名指しできる定常ワークフローです。',
+faqA3:'必須ではありません。原則非同期で進め、根拠が不足する箇所は仮定として分離して扱います。',
+faqA4:'判断成果物と30日アクションプランをチーム側に残します。実装は任意で、継続課金や追加契約は自動発生しません。'
+};
 var orig=[];
 document.querySelectorAll('[data-t2]').forEach(function(el){orig.push([el,el.innerHTML])});
 function apply(){
@@ -119,8 +137,9 @@ function apply(){
   var src=document.querySelector('.hero [data-inquiry-link]');
   if(src)document.querySelectorAll('[data-inquiry-link]').forEach(function(a){a.href=src.href});
   if(!ja)return;
+  document.querySelectorAll('[data-t]').forEach(function(el){if(JA_T[el.dataset.t]!=null)el.textContent=JA_T[el.dataset.t]});
   var h1=document.querySelector('[data-t="heroT"]');
-  if(h1)h1.innerHTML='Workflowを1つ。<br>判断を1つ。';
+  if(h1)h1.innerHTML='ワークフローを1つ。<br>判断を1つ。';
   var flow=document.getElementById('flow');
   if(flow)flow.innerHTML=FLOW_JA.map(function(x){return '<div><small>'+x[0]+'</small><b>'+x[1]+'</b><p>'+x[2]+'</p></div>'}).join('');
   var tabs=document.querySelectorAll('.tabs button');
