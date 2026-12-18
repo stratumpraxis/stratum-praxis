@@ -1,0 +1,10 @@
+{
+  "brand": "Stratum",
+  "content_id": "stratum-bluesky-akh-bluesky-01",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "text": "I issued the same API token twice, same error twice. The key wasn't wrong: my agent's cloud browser and my phone are different computers. Now the human does two things.",
+  "cta": "The Agent Key Handover, $19",
+  "destination": "https://stratumpraxis.gumroad.com/l/agent-key-handover?utm_source=bluesky&utm_campaign=akh1",
+  "status": "QUEUED"
+}
