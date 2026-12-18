@@ -18,6 +18,11 @@
   gtag('js', new Date());
   gtag('config', 'G-QXTYRB4TWY');
 </script>
+<link rel="stylesheet" href="/stratum-revenue-ui-2026.css?v=20261005c" data-sp-revenue-ui="build">
+<script src="/stratum-revenue-ui-2026.js?v=20261005c" defer data-sp-revenue-ui="build"></script>
+<link rel="stylesheet" href="/stratum-motion-ui-2026.css?v=20261005a" data-sp-motion-ui="build">
+<script src="/stratum-motion-ui-2026.js?v=20261005a" defer data-sp-motion-ui="build"></script>
+<script src="/stratum-i18n-runtime-2026.js?v=20261005a" defer data-sp-i18n="build"></script>
 </head><body><main class="wrap">
 <div class="brand">STRATUM PRAXIS / SOLO COMPANY OS</div>
 <h1>Can one person operate like a company?</h1>
@@ -40,7 +45,7 @@
 <hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
 <h2>Turn the score into an operating system.</h2>
 <p>Solo Company OS gives you a reusable workflow for Research → Decision → Build → Sell → Measure → Improve, with human approval at critical boundaries.</p>
-<a data-analytics-id="solo_company_score_checkout_1" class="cta" id="checkout" href="https://buy.stripe.com/3cI3cwgfq1YLgF21tp6Zy0z">Get Solo Company OS — $49</a>
+<a data-analytics-id="solo_company_score_checkout_1" class="cta" id="checkout" href="#checkout-temporarily-unavailable">Get Solo Company OS — $49</a>
 <p class="note">One-time purchase. Built for solopreneurs, freelancers, creators, side-hustlers and small business owners.</p>
 </section>
 <div class="footer">Stratum Praxis — systems for practical AI operations. This diagnostic is educational and does not promise income or business outcomes.</div>
@@ -53,4 +58,5 @@ window.addEventListener('load',()=>{window.scosCapture&&scosCapture('scos_score_
 form.addEventListener('change',()=>{if(!started){started=true;window.scosCapture&&scosCapture('scos_score_start',{funnel:'solo_company_os'})}});
 document.getElementById('calc').onclick=()=>{const data=new FormData(form);if([...form.querySelectorAll('input[type=radio]')].filter(x=>x.checked).length<12){alert('Please answer all 12 questions.');return}const scores={};for(const d of Object.keys(dims)){let s=0;dims[d].forEach((_,j)=>s+=Number(data.get(d+j)));scores[d]=Math.round(s/10*100)}const total=Math.round(Object.values(scores).reduce((a,b)=>a+b,0)/6);document.getElementById('total').textContent=total;const weak=Object.entries(scores).sort((a,b)=>a[1]-b[1])[0];lastScore=total;lastWeakest=weak[0];const copy={Research:'For the next offer, gather 10 concrete demand signals before building anything.',Decision:'Create one scoring sheet and require every new idea to beat your current best opportunity.',Build:'Shrink the next deliverable until a buyer can experience value within one work session.',Sell:'Rewrite the offer around one buyer, one painful problem, one outcome and one next step.',Measure:'Add a minimal funnel dashboard: visits → CTA clicks → checkout → purchases.',Improve:'Schedule one weekly bottleneck review. Improve only the weakest stage before adding more.'};document.getElementById('move').textContent=copy[weak[0]];document.getElementById('summary').textContent=total>=80?'Strong operating base. Your next gains will come from tightening the weakest function, not adding more tools.':total>=60?'You already have useful pieces, but one weak function is limiting the whole system.':'You do not need more AI tools yet. You need a smaller, connected operating loop.';const bars=document.getElementById('bars');bars.innerHTML='';for(const [d,s] of Object.entries(scores)){bars.innerHTML+=`<div class="row"><b>${d}</b><div class="bar"><span style="width:${s}%"></span></div><span>${s}</span></div>`}document.getElementById('result').style.display='block';document.getElementById('result').scrollIntoView({behavior:'smooth'});window.scosCapture&&scosCapture('scos_score_complete',{funnel:'solo_company_os',score:total,weakest:weak[0],research:scores.Research,decision:scores.Decision,build:scores.Build,sell:scores.Sell,measure:scores.Measure,improve:scores.Improve})};
 document.getElementById('checkout').addEventListener('click',()=>{window.scosCapture&&scosCapture('scos_checkout_click',{funnel:'solo_company_os',price_usd:49,score:lastScore,weakest:lastWeakest})});
-</script></body></html>
+</script><script src="/checkout-hold.js" defer></script>
+</body></html>

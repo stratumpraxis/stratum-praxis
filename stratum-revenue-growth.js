@@ -1,7 +1,7 @@
 /* Stratum Praxis — recurring value path translations */
 (() => {
   'use strict';
-  const DECISION_KIT_CHECKOUT='https://buy.stripe.com/cNi00kgfq7j5ewUfkf6Zy06';
+  const DECISION_KIT_CHECKOUT='#checkout-temporarily-unavailable';
   const C={
     en:{
       loopLabel:'SPEND ROUTE · AFTER THE AUDIT',loopTitle:'If the issue is software spend, the route can continue after the $499 audit.',loopNote:'This section applies to the Spend Audit path: recover mutually verified savings when execution support is justified, then keep the stack from drifting back.',
@@ -56,7 +56,7 @@
 /* High-intent B2B path: keep discovery routes, but let ready buyers reach checkout in one click. */
 (() => {
   'use strict';
-  const WORKFLOW_AUDIT_CHECKOUT='https://buy.stripe.com/14A00kgfqavh4Wkgoj6Zy02';
+  const WORKFLOW_AUDIT_CHECKOUT='#checkout-temporarily-unavailable';
   const LABELS={
     en:{hero:'Start the $499 workflow audit',band:'Start the audit — $499 →',mobile:'Start $499 audit'},
     ja:{hero:'$499 Workflow Auditを開始',band:'Auditを開始 — $499 →',mobile:'$499 Auditを開始'},
@@ -138,7 +138,7 @@
 /* Social revenue bridge: existing social traffic gets a lower-friction paid option above the fold. */
 (() => {
   'use strict';
-  const CHECKOUT='https://buy.stripe.com/cNi00kgfq7j5ewUfkf6Zy06';
+  const CHECKOUT='#checkout-temporarily-unavailable';
   const SOCIAL_SOURCES=new Set([
     'tiktok','tiktok.com',
     'bluesky','bsky','bsky.app',
