@@ -20,6 +20,19 @@
 <script src="/scos-analytics.js" defer></script>
 <script src="/stratum-home-app-v4.js?v=20261217b" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Stratum Praxis","url":"https://stratumpraxis.com/","description":"B2B AI spend, workflow and agent decision intelligence."}</script>
+<link rel="stylesheet" href="/stratum-revenue-ui-2026.css?v=20261005c" data-sp-revenue-ui="build">
+<script src="/stratum-revenue-ui-2026.js?v=20261005c" defer data-sp-revenue-ui="build"></script>
+<link rel="stylesheet" href="/stratum-motion-ui-2026.css?v=20261005a" data-sp-motion-ui="build">
+<script src="/stratum-motion-ui-2026.js?v=20261005a" defer data-sp-motion-ui="build"></script>
+<script src="/stratum-i18n-runtime-2026.js?v=20261005a" defer data-sp-i18n="build"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QXTYRB4TWY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QXTYRB4TWY');
+</script>
 </head>
 <body data-page="stratum-home-app-v4">
 <header class="site-head">
@@ -83,7 +96,7 @@
   <div class="section-head"><div><p class="kicker" data-t="pathK">ONLY THREE STEPS</p><h2 data-t="pathTitle">Free → $39 → $499.</h2></div><p data-t="pathNote">Start free. Buy self-service depth when useful. Use specialist review only when the decision is material.</p></div>
   <div class="path">
     <article class="tier"><small>01 · FREE</small><h3 data-t="tier1">Free evidence</h3><div class="price">$0</div><p data-t="tier1p">Calculators and diagnostics that can legitimately end with no purchase.</p><ul><li>Waste Calculator</li><li>Workflow Diagnostic</li><li>Agent Economics</li><li><a href="/ai-hensachi.html?utm_source=site&utm_medium=internal&utm_campaign=hensachi-202612">AI Readiness Score — 15-question check</a></li></ul><a class="btn" href="/live-lab.html"><span data-t="cta1">Open free tools</span><b>→</b></a></article>
-    <article class="tier"><small>02 · SELF-SERVICE</small><h3 data-t="tier2">Decision Kit</h3><div class="price">$39</div><p data-t="tier2p">A reusable system for teams that can make the decision internally.</p><ul><li>Spend inventory</li><li>Decision matrix</li><li>Renewal cadence</li></ul><a class="btn" href="https://buy.stripe.com/cNi00kgfq7j5ewUfkf6Zy06" data-product="ai_saas_spend_decision_kit" data-analytics-id="home_kit_checkout"><span data-t="cta2">Buy $39 kit</span><b>→</b></a></article>
+    <article class="tier"><small>02 · SELF-SERVICE</small><h3 data-t="tier2">Decision Kit</h3><div class="price">$39</div><p data-t="tier2p">A reusable system for teams that can make the decision internally.</p><ul><li>Spend inventory</li><li>Decision matrix</li><li>Renewal cadence</li></ul><a class="btn" href="#checkout-temporarily-unavailable" data-product="ai_saas_spend_decision_kit" data-analytics-id="home_kit_checkout"><span data-t="cta2">Buy $39 kit</span><b>→</b></a></article>
     <article class="tier featured"><small>03 · SPECIALIST</small><h3 data-t="tier3">Specialist Audit</h3><div class="price">$499</div><p data-t="tier3p">A fixed-scope written decision for a material spend or workflow question.</p><ul><li>Current-state map</li><li>Decision ranking</li><li>30-day action path</li></ul><a class="btn primary" href="/product-router.html"><span data-t="cta3">Buy $499 audit</span><b>→</b></a></article>
   </div>
 </div></section>
@@ -96,4 +109,5 @@
 <script>
 (function(){var b=document.getElementById('toTop');if(b){addEventListener('scroll',function(){b.classList.toggle('show',scrollY>640)},{passive:true});b.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'})});}var c=document.getElementById('calc'),r=document.querySelector('.result');if(c&&r){c.addEventListener('click',function(){r.classList.remove('flash');void r.offsetWidth;r.classList.add('flash');});}})();
 </script>
+<script src="/checkout-hold.js" defer></script>
 </body></html>

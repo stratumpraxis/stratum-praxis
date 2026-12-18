@@ -20,6 +20,14 @@
 <script src="/scos-analytics.js" defer></script>
 <script src="/stratum-home-app-v4.js?v=20261217c" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Stratum Praxis","url":"https://stratumpraxis.com/","description":"B2B AI spend, workflow and agent decision intelligence."}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QXTYRB4TWY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QXTYRB4TWY');
+</script>
 </head>
 <body data-page="stratum-home-app-v4">
 <header class="site-head">
@@ -84,7 +92,7 @@
   <div class="path">
     <article class="tier"><small>01 · FREE</small><h3 data-t="tier1">Free evidence</h3><div class="price">$0</div><p data-t="tier1p">Calculators and diagnostics that can legitimately end with no purchase.</p><ul><li>Waste Calculator</li><li>Workflow Diagnostic</li><li>Agent Economics</li><li><a href="/ai-hensachi.html?utm_source=site&utm_medium=internal&utm_campaign=hensachi-202612">AI Readiness Score — 15-question check</a></li></ul><a class="btn" href="/live-lab.html"><span data-t="cta1">Open free tools</span><b>→</b></a></article>
     <article class="tier"><small>02 · TEAM AGENTS</small><h3 data-t="tier2">Team Mini Readiness Audit</h3><div class="price">$29</div><p data-t="tier2p">For one case only: you are about to give Google Workspace agents their own accounts. If that is not on your roadmap, skip it.</p><ul><li>Who owns each mini, by name</li><li>What always needs a human yes</li><li>First 14 days, measured</li></ul><a class="btn" href="https://stratumpraxis.gumroad.com/l/team-mini-readiness-audit" data-product="team_mini_readiness_audit" data-analytics-id="home_team_mini_checkout"><span data-t="cta2">Get the $29 worksheet</span><b>→</b></a></article>
-    <article class="tier featured"><small>03 · SELF-SERVICE</small><h3 data-t="tier3">Decision Kit</h3><div class="price">$39</div><p data-t="tier3p">A reusable system for teams that can make the spend decision internally.</p><ul><li>Spend inventory</li><li>Decision matrix</li><li>Renewal cadence</li></ul><a class="btn primary" href="https://buy.stripe.com/cNi00kgfq7j5ewUfkf6Zy06" data-product="ai_saas_spend_decision_kit" data-analytics-id="home_kit_checkout"><span data-t="cta3">Buy $39 kit</span><b>→</b></a></article>
+    <article class="tier featured"><small>03 · SELF-SERVICE</small><h3 data-t="tier3">Decision Kit</h3><div class="price">$39</div><p data-t="tier3p">A reusable system for teams that can make the spend decision internally.</p><ul><li>Spend inventory</li><li>Decision matrix</li><li>Renewal cadence</li></ul><a class="btn primary" href="#checkout-temporarily-unavailable" data-product="ai_saas_spend_decision_kit" data-analytics-id="home_kit_checkout"><span data-t="cta3">Buy $39 kit</span><b>→</b></a></article>
   </div>
 </div></section>
 
@@ -96,4 +104,5 @@
 <script>
 (function(){var b=document.getElementById('toTop');if(b){addEventListener('scroll',function(){b.classList.toggle('show',scrollY>640)},{passive:true});b.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'})});}var c=document.getElementById('calc'),r=document.querySelector('.result');if(c&&r){c.addEventListener('click',function(){r.classList.remove('flash');void r.offsetWidth;r.classList.add('flash');});}})();
 </script>
+<script src="/checkout-hold.js" defer></script>
 </body></html>
