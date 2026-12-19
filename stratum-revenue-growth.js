@@ -1,7 +1,7 @@
 /* Stratum Praxis — recurring value path translations */
 (() => {
   'use strict';
-  const DECISION_KIT_CHECKOUT='#checkout-temporarily-unavailable';
+  const DECISION_KIT_CHECKOUT='https://buy.stripe.com/14AbJ2aV61YLewU9ZV6Zy10';
   const C={
     en:{
       loopLabel:'SPEND ROUTE · AFTER THE AUDIT',loopTitle:'If the issue is software spend, the route can continue after the $499 audit.',loopNote:'This section applies to the Spend Audit path: recover mutually verified savings when execution support is justified, then keep the stack from drifting back.',
@@ -138,7 +138,7 @@
 /* Social revenue bridge: existing social traffic gets a lower-friction paid option above the fold. */
 (() => {
   'use strict';
-  const CHECKOUT='#checkout-temporarily-unavailable';
+  const CHECKOUT='https://buy.stripe.com/14AbJ2aV61YLewU9ZV6Zy10';
   const SOCIAL_SOURCES=new Set([
     'tiktok','tiktok.com',
     'bluesky','bsky','bsky.app',

@@ -124,7 +124,7 @@ function paintResult({spend,idle,hours,score}){
  if(actions&&!buy){
   buy=document.createElement('a');
   buy.id='signal-self-serve-buy';buy.className='btn';
-  buy.href='#checkout-temporarily-unavailable';
+  buy.href='https://buy.stripe.com/14AbJ2aV61YLewU9ZV6Zy10';
   buy.target='_blank';buy.rel='noopener noreferrer';
   buy.dataset.product='ai_saas_spend_decision_kit';
   buy.dataset.analyticsId='home_signal_self_serve_checkout_39';
