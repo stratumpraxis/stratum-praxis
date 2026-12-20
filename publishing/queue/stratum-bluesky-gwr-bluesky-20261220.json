@@ -1,0 +1,10 @@
+{
+  "brand": "Stratum",
+  "content_id": "stratum-bluesky-gwr-bluesky-20261220",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "text": "Our remote-work radar sat stale for 25 days behind a green status. It's running again since Dec 17, with a watchdog on the live data. On Dec 19 it held 545 verified Japan-eligible postings, free to read.",
+  "cta": "The free board",
+  "destination": "https://global-work-radar.pages.dev/?utm_source=bluesky&utm_campaign=1220-gwr",
+  "status": "QUEUED"
+}
