@@ -1,0 +1,15 @@
+{
+  "brand": "Stratum",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "platform_accepted": true,
+  "account_verified": true,
+  "post_id": "at://did:plc:helrocueswayw2lqbo5zqm4p/app.bsky.feed.post/3n55y32mpxt2r",
+  "cid": "bafyreide5dr5ztxshae2wlsjol5xgx5hffljzso6wpqpgssczqqmqc2g7a",
+  "public_url": "https://bsky.app/profile/stratumpraxis.bsky.social/post/3n55y32mpxt2r",
+  "destination": "https://stratumpraxis.gumroad.com/l/agent-key-handover?utm_source=bluesky&utm_campaign=1221-key",
+  "content_id": "stratum-bluesky-akh-bluesky-20261221",
+  "media_type": "text",
+  "video_bytes": null,
+  "published_at": "2026-12-21T07:07:16.985Z"
+}
