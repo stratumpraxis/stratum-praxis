@@ -1,0 +1,10 @@
+{
+  "brand": "Stratum",
+  "content_id": "stratum-bluesky-akh-bluesky-20261221",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "text": "Almost nothing on a key-creation page is secret, so the agent fills in name, scopes and expiry first. The human keeps two actions: click Create, then copy and paste inside one machine.",
+  "cta": "Details",
+  "destination": "https://stratumpraxis.gumroad.com/l/agent-key-handover?utm_source=bluesky&utm_campaign=1221-key",
+  "status": "QUEUED"
+}
