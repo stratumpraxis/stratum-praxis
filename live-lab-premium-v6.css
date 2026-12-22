@@ -1,7 +1,7 @@
 /* Stratum Live Lab — Premium Exploration Surface v6
    Role: exploration / evidence / tool discovery. Independent visual language.
    No product, price, checkout or revenue-route changes. */
-:root{--lab-bg:#03090b;--lab-panel:#ffffff;--lab-panel-2:#efede7;--lab-ink:#101820;--lab-muted:#55636c;--lab-line:rgba(16,24,32,.12);--lab-cyan:#69e8dc;--lab-lime:#9cff61;--lab-gold:#7c5200;--lab-violet:#aaa1ff;--lab-ease:cubic-bezier(.22,.86,.24,1)}
+:root{--lab-bg:#f7f5f1;--lab-panel:#ffffff;--lab-panel-2:#efede7;--lab-ink:#101820;--lab-muted:#55636c;--lab-line:rgba(16,24,32,.12);--lab-cyan:#69e8dc;--lab-lime:#9cff61;--lab-gold:#7c5200;--lab-violet:#aaa1ff;--lab-ease:cubic-bezier(.22,.86,.24,1)}
 html{background:var(--lab-bg)}
 body[data-page="live_lab_v4"]{background:radial-gradient(circle at 12% 0%,rgba(105,232,220,.07),transparent 26rem),radial-gradient(circle at 92% 18%,rgba(156,255,97,.05),transparent 24rem),linear-gradient(180deg,#efede7,#efede7 52%,#efede7);color:var(--lab-ink)}
 body[data-page="live_lab_v4"]::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(rgba(105,232,220,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(105,232,220,.018) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(#000,transparent 72%)}

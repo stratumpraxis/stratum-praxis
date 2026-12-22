@@ -1,6 +1,6 @@
 /* Stratum Praxis — Buyer Workspace Operator UI 2026-09
    Presentation-only override. Verification gates, buyer routing and analytics remain unchanged. */
-:root{--bwo-bg:#0b100f;--bwo-bg2:#101715;--bwo-paper:#f1efe7;--bwo-paper2:#e8e5db;--bwo-card:#faf8f1;--bwo-ink:#101513;--bwo-muted:#55636c;--bwo-line:rgba(16,21,19,.13);--bwo-line-dark:rgba(16,24,32,.12);--bwo-signal:#b7ff5a;--bwo-teal:#79bba3;--bwo-ease:cubic-bezier(.2,.8,.2,1)}
+:root{--bwo-bg:#f7f5f1;--bwo-bg2:#101715;--bwo-paper:#f1efe7;--bwo-paper2:#e8e5db;--bwo-card:#faf8f1;--bwo-ink:#101513;--bwo-muted:#55636c;--bwo-line:rgba(16,21,19,.13);--bwo-line-dark:rgba(16,24,32,.12);--bwo-signal:#b7ff5a;--bwo-teal:#79bba3;--bwo-ease:cubic-bezier(.2,.8,.2,1)}
 html{background:var(--bwo-bg)!important}
 body[data-page="buyer_workspace"]{background:radial-gradient(circle at 7% 3%,rgba(121,187,163,.12),transparent 28rem),radial-gradient(circle at 94% 17%,rgba(183,255,90,.05),transparent 24rem),linear-gradient(rgba(16,24,32,.02) 1px,transparent 1px),linear-gradient(90deg,rgba(16,24,32,.02) 1px,transparent 1px),var(--bwo-bg)!important;background-size:auto,auto,72px 72px,72px 72px,auto!important;color:var(--bwo-ink)!important;font-family:"Aptos","Segoe UI Variable","SF Pro Display","Hiragino Sans","Yu Gothic UI",system-ui,-apple-system,sans-serif!important}
 body[data-page="buyer_workspace"] ::selection{background:var(--bwo-signal);color:#0b100f}

@@ -1,9 +1,9 @@
 /* Visual reference layer for Lingua Flow v2.
    Mirrors the current diagnostic direction without modifying production. */
 :root {
-  --lf-bg-start:#091421;
-  --lf-bg-mid:#17143f;
-  --lf-bg-end:#220f3e;
+  --lf-bg-start:#f7f5f1;
+  --lf-bg-mid:#f7f5f1;
+  --lf-bg-end:#f7f5f1;
   --lf-card:#ffffff;
   --lf-card-border:rgba(153,146,255,.24);
   --lf-selected:#6f68f6;

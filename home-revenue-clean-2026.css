@@ -1,7 +1,7 @@
 /* Stratum Praxis Home Clean 2026
    Homepage-only reset after legacy Office/Command UI removal. */
 body[data-page="stratum_revenue_home_v2"]{
-  --home-bg:#071018;
+  --home-bg:#f7f5f1;
   --home-panel:#ffffff;
   --home-line:rgba(16,24,32,.12);
   --home-text:#101820;

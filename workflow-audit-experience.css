@@ -1,7 +1,7 @@
 /* Stratum Praxis — Workflow Audit Decision Brief UI 2026-09
    Presentation-only layer for the $499 workflow decision product and its sample.
    Checkout, scope, price, delivery promises and routing stay in HTML/JS. */
-:root{--wa-bg:#0b100f;--wa-bg2:#101715;--wa-paper:#f1efe7;--wa-paper2:#e8e5db;--wa-card:#faf8f1;--wa-ink:#101513;--wa-muted:#55636c;--wa-line:rgba(16,21,19,.13);--wa-line-dark:rgba(16,24,32,.12);--wa-signal:#b7ff5a;--wa-teal:#79bba3;--wa-warm:#f0a076;--wa-danger:#d9995d;--wa-ease:cubic-bezier(.2,.8,.2,1)}
+:root{--wa-bg:#f7f5f1;--wa-bg2:#101715;--wa-paper:#f1efe7;--wa-paper2:#e8e5db;--wa-card:#faf8f1;--wa-ink:#101513;--wa-muted:#55636c;--wa-line:rgba(16,21,19,.13);--wa-line-dark:rgba(16,24,32,.12);--wa-signal:#b7ff5a;--wa-teal:#79bba3;--wa-warm:#f0a076;--wa-danger:#d9995d;--wa-ease:cubic-bezier(.2,.8,.2,1)}
 
 html{background:var(--wa-bg)}
 body[data-page="workflow_audit_v4"]{background:var(--wa-bg)!important;color:var(--wa-ink);font-family:"Aptos","Segoe UI Variable","SF Pro Display","Hiragino Sans","Yu Gothic UI",system-ui,-apple-system,sans-serif}

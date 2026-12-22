@@ -4,7 +4,7 @@
    Command UI v5 is loaded by the production presentation loader; do not reimport legacy visual layers here. */
 
 :root{
-  --sp-inbound-bg:var(--sp-bg-2,#101715);
+  --sp-inbound-bg:#f7f5f1;
   --sp-inbound-paper:var(--sp-paper,#f1efe7);
   --sp-inbound-surface:var(--sp-surface,#faf8f1);
   --sp-inbound-ink:var(--sp-ink,#101513);

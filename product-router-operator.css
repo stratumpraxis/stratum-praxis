@@ -1,6 +1,6 @@
 /* Stratum Praxis — Revenue Route OS Operator Skin 2026-09
    Visual-only override. Product routes, prices, buyer access and analytics remain unchanged. */
-:root{--ops-bg:#0b100f;--ops-bg2:#101715;--ops-paper:#f1efe7;--ops-paper2:#e8e5db;--ops-ink:#101513;--ops-muted:#55636c;--ops-line:rgba(16,21,19,.13);--ops-line-dark:rgba(16,24,32,.12);--ops-signal:#b7ff5a;--ops-teal:#79bba3;--ops-warm:#f0a076;--ops-ease:cubic-bezier(.2,.8,.2,1)}
+:root{--ops-bg:#f7f5f1;--ops-bg2:#101715;--ops-paper:#f1efe7;--ops-paper2:#e8e5db;--ops-ink:#101513;--ops-muted:#55636c;--ops-line:rgba(16,21,19,.13);--ops-line-dark:rgba(16,24,32,.12);--ops-signal:#b7ff5a;--ops-teal:#79bba3;--ops-warm:#f0a076;--ops-ease:cubic-bezier(.2,.8,.2,1)}
 html{background:var(--ops-bg)}
 body[data-page="revenue_route_os_v2"]{background:var(--ops-bg);color:var(--ops-ink);font-family:"Aptos","Segoe UI Variable","SF Pro Display","Hiragino Sans","Yu Gothic UI",system-ui,-apple-system,sans-serif}
 body[data-page="revenue_route_os_v2"]::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 8% 4%,rgba(121,187,163,.12),transparent 28rem),radial-gradient(circle at 92% 16%,rgba(183,255,90,.05),transparent 26rem),linear-gradient(rgba(16,24,32,.02) 1px,transparent 1px),linear-gradient(90deg,rgba(16,24,32,.02) 1px,transparent 1px);background-size:auto,auto,72px 72px,72px 72px;pointer-events:none}

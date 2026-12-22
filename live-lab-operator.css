@@ -1,6 +1,6 @@
 /* Stratum Praxis — Live Lab Operator UI 2026-09
    Visual-only layer for free evidence routes. Route ownership and next actions remain in catalog JS. */
-:root{--lab-bg:#0b100f;--lab-bg2:#101715;--lab-paper:#f1efe7;--lab-paper2:#e8e5db;--lab-card:#faf8f1;--lab-ink:#101513;--lab-muted:#55636c;--lab-line:rgba(16,21,19,.13);--lab-line-dark:rgba(16,24,32,.12);--lab-signal:#b7ff5a;--lab-teal:#79bba3;--lab-ease:cubic-bezier(.2,.8,.2,1)}
+:root{--lab-bg:#f7f5f1;--lab-bg2:#101715;--lab-paper:#f1efe7;--lab-paper2:#e8e5db;--lab-card:#faf8f1;--lab-ink:#101513;--lab-muted:#55636c;--lab-line:rgba(16,21,19,.13);--lab-line-dark:rgba(16,24,32,.12);--lab-signal:#b7ff5a;--lab-teal:#79bba3;--lab-ease:cubic-bezier(.2,.8,.2,1)}
 html{background:var(--lab-bg)}
 body[data-page="live_lab_v4"]{background:var(--lab-bg)!important;color:var(--lab-ink);font-family:"Aptos","Segoe UI Variable","SF Pro Display","Hiragino Sans","Yu Gothic UI",system-ui,-apple-system,sans-serif}
 body[data-page="live_lab_v4"]::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(circle at 7% 3%,rgba(121,187,163,.12),transparent 28rem),radial-gradient(circle at 94% 18%,rgba(183,255,90,.05),transparent 25rem),linear-gradient(rgba(16,24,32,.02) 1px,transparent 1px),linear-gradient(90deg,rgba(16,24,32,.02) 1px,transparent 1px);background-size:auto,auto,72px 72px,72px 72px}

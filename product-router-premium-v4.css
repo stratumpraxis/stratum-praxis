@@ -2,7 +2,7 @@
    Role: compare / recommend / decide / hand off. Independent from Hub and Live Lab.
    Visual hierarchy is instrument-like warm paper + dark decision canvas.
    No product, price, checkout or buyer-access changes. */
-:root{--pr-bg:#0b100f;--pr-paper:#f0efe8;--pr-paper-2:#e8e6dd;--pr-ink:#101613;--pr-muted:#55636c;--pr-dark:#0c1512;--pr-lime:#9cf056;--pr-cyan:#68cfd0;--pr-violet:#9e94ef;--pr-gold:#7c5200;--pr-line:rgba(16,22,19,.12);--pr-ease:cubic-bezier(.2,.84,.23,1)}
+:root{--pr-bg:#f7f5f1;--pr-paper:#f0efe8;--pr-paper-2:#e8e6dd;--pr-ink:#101613;--pr-muted:#55636c;--pr-dark:#0c1512;--pr-lime:#9cf056;--pr-cyan:#68cfd0;--pr-violet:#9e94ef;--pr-gold:#7c5200;--pr-line:rgba(16,22,19,.12);--pr-ease:cubic-bezier(.2,.84,.23,1)}
 body[data-page="revenue_route_os_v2"]{background:radial-gradient(circle at 12% 0%,rgba(104,207,208,.09),transparent 28rem),linear-gradient(180deg,#efede7,#efede7 62%,#efede7)!important;color:var(--pr-ink)!important}
 body[data-page="revenue_route_os_v2"] .office-header{width:min(1320px,calc(100% - 24px))!important;min-height:62px!important;margin:10px auto 0!important;padding:8px 12px!important;border-radius:18px!important;border:1px solid rgba(16,24,32,.10)!important;background:rgba(239,237,231,0.9)!important;color:#101820;box-shadow:0 16px 50px rgba(0,0,0,.22)!important;backdrop-filter:blur(18px)!important}
 body[data-page="revenue_route_os_v2"] .brand,body[data-page="revenue_route_os_v2"] .brand-copy strong,body[data-page="revenue_route_os_v2"] .office-nav a,body[data-page="revenue_route_os_v2"] .header-tools{color:#f5f5ee!important}body[data-page="revenue_route_os_v2"] .brand-copy small{color:#8da098!important}
