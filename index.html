@@ -33,7 +33,7 @@
 <header class="site-head">
   <a class="brand" href="/" aria-label="Stratum Praxis home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-copy"><strong>Stratum Praxis</strong><small data-t="brandSub">Decision Intelligence</small></span></a>
   <div class="head-right">
-    <nav class="mini-nav" aria-label="Primary"><a href="/live-lab.html">Tools</a><a href="/product-router.html">Routes</a><a href="/kits.html" data-analytics-id="home_footer_kits">Self-serve kits</a> · <a href="/evidence.html">Evidence</a><a href="/freelancer-tools.html">Freelancer Tools</a></nav>
+    <nav class="mini-nav" aria-label="Primary"><a href="/live-lab.html">Tools</a><a href="/product-router.html">Routes</a><a href="/kits.html" data-analytics-id="home_footer_kits">Self-serve kits</a><a href="/evidence.html">Evidence</a><a href="/freelancer-tools.html">Freelancer Tools</a></nav>
     <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="ja" aria-pressed="false">JA</button><button type="button" data-lang="es" aria-pressed="false">ES</button></div>
   </div>
 </header>
@@ -50,7 +50,7 @@
 
   <aside class="console" aria-label="Interactive decision console">
     <div class="console-head"><small data-t="console">DECISION CONSOLE</small><span class="live"><i></i><b data-t="live">LIVE</b></span></div>
-    <div class="segment" role="tablist"><button type="button" aria-selected="true"></button><button type="button" aria-selected="false"></button><button type="button" aria-selected="false"></button></div>
+    <div class="segment" role="tablist"><button type="button" role="tab" aria-selected="true"></button><button type="button" role="tab" aria-selected="false"></button><button type="button" role="tab" aria-selected="false"></button></div>
     <div class="console-body">
       <span class="console-label" id="console-state">Spend control</span>
       <div class="console-score"><strong id="console-score">42</strong><span id="console-desc">Renewal and overlap exposure</span></div>
@@ -68,9 +68,9 @@
   <div class="section-head"><div><p class="kicker" data-t="tryK">TRY IT NOW</p><h2 data-t="tryTitle">Get an evidence signal in under a minute.</h2></div><p data-t="tryNote">Use your own numbers. The result is directional, not a guaranteed saving or ROI.</p></div>
   <div class="try-grid">
     <article class="scan"><h3>Quick Signal Scan</h3><p>AI / SaaS spend + tool overlap + manual work</p><div class="scan-fields">
-      <div class="field"><label data-t="spend">Monthly AI / SaaS spend</label><input id="spend" type="number" min="0" step="1000" value="100000" inputmode="numeric"></div>
-      <div class="field"><label data-t="idle">Low-use or duplicate tools</label><input id="idle" type="number" min="0" step="1" value="2" inputmode="numeric"></div>
-      <div class="field"><label data-t="hours">Manual hours left / month</label><input id="hours" type="number" min="0" step="1" value="20" inputmode="numeric"></div>
+      <div class="field"><label for="spend" data-t="spend">Monthly AI / SaaS spend</label><input id="spend" type="number" min="0" step="1000" value="100000" inputmode="numeric"></div>
+      <div class="field"><label for="idle" data-t="idle">Low-use or duplicate tools</label><input id="idle" type="number" min="0" step="1" value="2" inputmode="numeric"></div>
+      <div class="field"><label for="hours" data-t="hours">Manual hours left / month</label><input id="hours" type="number" min="0" step="1" value="20" inputmode="numeric"></div>
     </div><button class="btn primary" id="calc" type="button"><span data-t="calc">Calculate signal</span><b>→</b></button></article>
     <article class="result"><div class="result-top"><small data-t="resultLabel">YOUR SIGNAL</small><span>Directional</span></div><div class="result-main"><div class="ring"><b id="signal">—</b><small>/100</small></div><div class="result-copy"><h3 id="signal-title">Monitor first</h3><p id="signal-text">No paid step is necessary yet.</p></div></div><div class="result-actions"><a class="btn primary" id="signal-action" href="/live-lab.html" data-analytics-id="home_signal_to_free_tools"><span data-t="openFree">Open free tool</span><b>→</b></a><a class="btn" href="/product-router.html" data-analytics-id="home_signal_route_map">See route map ↗</a></div></article>
   </div>
@@ -80,7 +80,7 @@
   <div class="section-head"><div><p class="kicker" data-t="previewK">OUTPUT PREVIEW</p><h2 data-t="previewTitle">See the artifact before you pay.</h2></div><p data-t="previewNote">A paid layer should buy a concrete decision artifact, not more browsing.</p></div>
   <figure class="flow" role="img" aria-label="Method flow: measure spend, flag overlap and low use, decide from evidence, then act on the next step"><div class="node" aria-hidden="true"><small>STEP 1 · MEASURE</small><b>Measure spend, friction and agent economics</b></div><div class="node" aria-hidden="true"><small>STEP 2 · FLAG</small><b>Flag overlap, low use and weak utilization</b></div><div class="node" aria-hidden="true"><small>STEP 3 · DECIDE</small><b>Decide from evidence, assumptions visible</b></div><div class="node" aria-hidden="true"><small>STEP 4 · ACT</small><b>Take the one recommended next step</b></div></figure>
   <div class="preview-wrap">
-    <div class="preview-tabs" role="tablist"><button type="button" data-pane="0" aria-selected="true" data-t="previewTabs">Summary</button><button type="button" data-pane="1" aria-selected="false">Decision map</button><button type="button" data-pane="2" aria-selected="false">30-day actions</button></div>
+    <div class="preview-tabs" role="tablist"><button type="button" role="tab" data-pane="0" aria-selected="true" data-t="previewTabs">Summary</button><button type="button" role="tab" data-pane="1" aria-selected="false">Decision map</button><button type="button" role="tab" data-pane="2" aria-selected="false">30-day actions</button></div>
     <div class="preview-stage">
       <div class="preview-pane active"><div class="report-head"><div><small>STRATUM DECISION ARTIFACT</small><h3 id="preview-title">Decision summary</h3></div><span class="status">ILLUSTRATIVE</span></div><div class="report-grid"><div class="report-box"><small>PRIMARY ISSUE</small><b>Overlap + weak utilization</b><p id="preview-copy">One-page management view with the issue, evidence and recommended next step.</p></div><div class="report-box"><small>RECOMMENDATION</small><b>Review 3 contracts first</b><p>Keep assumptions visible. Do not invent savings.</p></div></div><div class="table"><div class="row head"><span>ITEM</span><span>STATE</span><span>NEXT</span></div><div class="row"><span>AI search tools</span><span class="tag">OVERLAP</span><span>MERGE</span></div><div class="row"><span>Meeting AI</span><span>LOW USE</span><span>REVIEW</span></div><div class="row"><span>Automation layer</span><span>CORE</span><span>KEEP</span></div></div></div>
     </div>
