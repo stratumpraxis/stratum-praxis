@@ -1,0 +1,180 @@
+/* Stratum Praxis — shared theme layer (2026-12-22)
+   Dark neon base + user-switchable light theme and motion on/off.
+   Loaded last in <head> on every page. Choice persists via localStorage
+   (sp-theme / sp-motion) and is applied by sp-theme.js + an early inline script.
+   This file only adds ambience, theme overrides and the toggle UI;
+   page structure, links, prices and measurement are untouched. */
+
+:root{
+  --sp-neon:#1fe0ae;
+  --sp-neon2:#54e0ff;
+  --sp-neon3:#9d8cff;
+}
+
+/* ---------- dark ambience (default) ---------- */
+html[data-theme="dark"] body,
+html:not([data-theme="light"]) body{
+  background-image:
+    radial-gradient(1100px 520px at 85% -10%, rgba(157,140,255,.13), rgba(157,140,255,0) 60%),
+    radial-gradient(900px 480px at -10% 0%, rgba(31,224,174,.09), rgba(31,224,174,0) 55%),
+    radial-gradient(760px 520px at 50% 118%, rgba(58,182,245,.07), rgba(58,182,245,0) 60%);
+  background-attachment:fixed;
+  background-repeat:no-repeat;
+}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  html[data-theme="dark"] h1,
+  html:not([data-theme="light"]) h1{
+    background-image:linear-gradient(94deg,#f2f8ff 5%,#8df0d2 48%,#a9c8ff 82%,#c4b5ff 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:transparent;
+  }
+  html[data-theme="dark"] h1 em,
+  html[data-theme="dark"] h1 strong,
+  html[data-theme="dark"] h1 span,
+  html:not([data-theme="light"]) h1 em,
+  html:not([data-theme="light"]) h1 strong,
+  html:not([data-theme="light"]) h1 span{
+    -webkit-text-fill-color:transparent;
+  }
+}
+html[data-theme="dark"] .btn.primary,
+html:not([data-theme="light"]) .btn.primary{
+  background:linear-gradient(92deg,#1fe0ae,#54e0ff)!important;
+  color:#04140f!important;
+  border-color:rgba(84,224,255,.0)!important;
+  box-shadow:0 0 22px rgba(31,224,174,.25), inset 0 0 0 1px rgba(31,224,174,.30);
+}
+/* toggled-on pills that used the (now light) ink variable as background */
+html[data-theme="dark"] button[aria-pressed="true"],
+html[data-theme="dark"] button[aria-selected="true"],
+html:not([data-theme="light"]) button[aria-pressed="true"],
+html:not([data-theme="light"]) button[aria-selected="true"]{
+  background:rgba(31,224,174,.20)!important;
+  color:#8df0d2!important;
+}
+html[data-theme="light"] .btn.primary{
+  background:#0b1524!important;
+  color:#f5f8ff!important;
+}
+html[data-theme="dark"] ::selection,
+html:not([data-theme="light"]) ::selection{
+  background:rgba(31,224,174,.35);
+}
+
+/* home decision console — neon glass (top page template) */
+body[data-page="stratum-home-app-v4"] .console{
+  border:1px solid rgba(84,224,255,.28)!important;
+  background:linear-gradient(160deg, rgba(19,30,51,.92), rgba(9,14,26,.95))!important;
+  box-shadow:0 0 0 1px rgba(31,224,174,.07), 0 24px 60px rgba(0,0,0,.5), 0 0 44px rgba(84,224,255,.10)!important;
+  backdrop-filter:blur(6px);
+}
+body[data-page="stratum-home-app-v4"] #console-meter{
+  background:linear-gradient(90deg,#1fe0ae,#54e0ff,#9d8cff)!important;
+  box-shadow:0 0 12px rgba(84,224,255,.55);
+}
+body[data-page="stratum-home-app-v4"] .console-score strong{
+  background-image:linear-gradient(92deg,#f2f8ff,#8df0d2 55%,#a9c8ff);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  color:transparent;
+}
+html[data-theme="light"] body[data-page="stratum-home-app-v4"] .console{
+  background:linear-gradient(160deg, rgba(255,255,255,.94), rgba(233,240,252,.95))!important;
+  border-color:#c3d2ea!important;
+  box-shadow:0 18px 44px rgba(30,50,90,.14)!important;
+}
+html[data-theme="light"] body[data-page="stratum-home-app-v4"] .console-score strong{
+  background-image:linear-gradient(92deg,#0b1524,#0a9d7c 55%,#0f7fc4);
+}
+
+/* ---------- light theme overrides ---------- */
+html[data-theme="light"]{
+  --bg:#edf1f9; --background:#edf1f9; --base:#edf1f9; --paper:#f7f9fd; --sp-bg:#edf1f9; --sp-paper:#f7f9fd;
+  --surface:#ffffff; --panel:#ffffff; --panel-2:#e6ecf6; --card:#ffffff; --wash:#e6ecf6; --soft:#e6ecf6;
+  --v7-bg:#edf1f9; --v7-panel:#ffffff; --v8-bg:#edf1f9; --v8-panel:#ffffff; --v8-panel-2:#e6ecf6;
+  --ink:#0b1524; --text:#0b1524; --fg:#0b1524; --sp-ink:#0b1524; --v7-ink:#0b1524; --v8-ink:#0b1524;
+  --muted:#5d6f88; --sub:#5d6f88; --v7-muted:#5d6f88; --v8-muted:#5d6f88;
+  --line:#ccd6e6; --border:#ccd6e6; --sp-line:#ccd6e6; --v7-line:#ccd6e6; --v8-line:#ccd6e6;
+  --accent:#0a9d7c; --v8-gold:#9a6b00; --v8-cyan:#0f7fc4; --v8-lime:#4d9d00; --v8-violet:#6a5ae0;
+}
+html[data-theme="light"] body{
+  background-color:#edf1f9;
+  background-image:
+    radial-gradient(1100px 520px at 85% -10%, rgba(106,90,224,.08), rgba(106,90,224,0) 60%),
+    radial-gradient(900px 480px at -10% 0%, rgba(10,157,124,.07), rgba(10,157,124,0) 55%);
+  color:#0b1524;
+}
+
+/* ---------- motion ---------- */
+@keyframes spRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes spPulse{0%,100%{opacity:1}50%{opacity:.35}}
+html[data-motion="dynamic"] main>section{
+  animation:spRise .7s cubic-bezier(.2,.82,.22,1) both;
+}
+html[data-motion="dynamic"] main>section:nth-of-type(2){animation-delay:.06s}
+html[data-motion="dynamic"] main>section:nth-of-type(3){animation-delay:.12s}
+html[data-motion="dynamic"] main>section:nth-of-type(4){animation-delay:.18s}
+html[data-motion="dynamic"] main>section:nth-of-type(5){animation-delay:.24s}
+html[data-motion="dynamic"] main>section:nth-of-type(n+6){animation-delay:.3s}
+html[data-motion="dynamic"] .live i,
+html[data-motion="dynamic"] .live-dot{
+  animation:spPulse 1.6s ease-in-out infinite;
+}
+html[data-motion="still"] *,
+html[data-motion="still"] *::before,
+html[data-motion="still"] *::after{
+  animation-duration:.01ms!important;
+  animation-iteration-count:1!important;
+  transition-duration:.01ms!important;
+  scroll-behavior:auto!important;
+}
+@media (prefers-reduced-motion: reduce){
+  html:not([data-motion="dynamic"]) *,
+  html:not([data-motion="dynamic"]) *::before,
+  html:not([data-motion="dynamic"]) *::after{
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.01ms!important;
+  }
+}
+
+/* ---------- toggle UI ---------- */
+.sp-theme-toggle{
+  position:fixed;left:14px;bottom:14px;z-index:2147483000;
+  display:flex;align-items:center;gap:4px;
+  padding:5px 6px;border-radius:999px;
+  background:rgba(9,15,27,.82);
+  border:1px solid rgba(120,160,255,.30);
+  box-shadow:0 8px 28px rgba(0,0,0,.45), 0 0 18px rgba(84,224,255,.10);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:11px;line-height:1;color:#c9d6ea;
+  max-width:calc(100vw - 28px);flex-wrap:wrap;
+}
+.sp-theme-toggle .sp-tt-label{
+  font-size:9px;letter-spacing:.08em;text-transform:uppercase;
+  color:#7e93b5;padding:0 2px 0 6px;user-select:none;
+}
+.sp-theme-toggle button{
+  appearance:none;border:1px solid transparent;background:transparent;
+  color:#c9d6ea;font:inherit;font-size:11px;cursor:pointer;
+  padding:5px 9px;border-radius:999px;min-height:26px;
+}
+.sp-theme-toggle button:hover{border-color:rgba(120,160,255,.45)}
+.sp-theme-toggle button:focus-visible{outline:2px solid #54e0ff;outline-offset:1px}
+.sp-theme-toggle button[aria-pressed="true"]{
+  background:rgba(31,224,174,.16);border-color:rgba(31,224,174,.45);color:#8df0d2;
+}
+html[data-theme="light"] .sp-theme-toggle{
+  background:rgba(255,255,255,.88);border-color:#c3d2ea;color:#33445c;
+  box-shadow:0 8px 28px rgba(30,50,90,.16);
+}
+html[data-theme="light"] .sp-theme-toggle button{color:#33445c}
+html[data-theme="light"] .sp-theme-toggle .sp-tt-label{color:#7c8fb0}
+html[data-theme="light"] .sp-theme-toggle button[aria-pressed="true"]{
+  background:rgba(10,157,124,.12);border-color:rgba(10,157,124,.45);color:#0a7a5f;
+}
+@media print{.sp-theme-toggle{display:none!important}}

@@ -3,13 +3,13 @@
    Principles: redesign/FOUNDATION.md. Light paper theme, one accent,
    no gradients, no glow, content visible without JS. */
 :root{
-  --paper:#f7f5f1; --surface:#ffffff; --wash:#efede7;
-  --ink:#101820; --ink2:#3d4a54; --muted:#55636c;
-  --line:#e3dfd5; --line2:#c9c3b4;
-  --accent:#0b6e57; --accent-dark:#08543f; --accent-soft:#e3f0ea;
-  --blue:#175d8a; --blue-soft:#e4eef5;
-  --amber:#7c5200; --amber-soft:#faf0da;
-  --danger:#b3372a;
+  --paper:#070c16; --surface:#0d1524; --wash:#0a111f;
+  --ink:#e9eff8; --ink2:#c3cede; --muted:#8b9cb8;
+  --line:#22314f; --line2:#2a354a;
+  --accent:#1fe0ae; --accent-dark:#0e9f7d; --accent-soft:#0b2019;
+  --blue:#3ab6f5; --blue-soft:#09151e;
+  --amber:#ffcf5c; --amber-soft:#261b02;
+  --danger:#ff6b81;
   --radius:12px; --radius-lg:16px;
   --font:"Inter","Noto Sans JP",-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
 }
@@ -26,7 +26,7 @@ h1,h2,h3{margin:0;font-weight:700;color:var(--ink)}
 /* ---------- header ---------- */
 .site-head{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
   gap:16px;min-height:64px;padding:0 max(24px,calc((100% - 1120px)/2));
-  background:rgba(247,245,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  background:rgba(7,12,22,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .mark{display:flex;align-items:flex-end;gap:3px;width:28px;height:28px;padding:5px;
   border:1px solid var(--line2);border-radius:8px;background:var(--surface)}
@@ -42,7 +42,7 @@ h1,h2,h3{margin:0;font-weight:700;color:var(--ink)}
 .lang{display:flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:9px;background:var(--surface)}
 .lang button{min-width:34px;height:28px;border:0;border-radius:6px;background:transparent;color:var(--muted);
   font-size:12px;font-weight:600;cursor:pointer;font-family:inherit}
-.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.lang button[aria-pressed="true"]{background:linear-gradient(92deg,#1fe0ae,#54e0ff);color:#04140f}
 
 /* ---------- buttons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;
@@ -51,7 +51,7 @@ h1,h2,h3{margin:0;font-weight:700;color:var(--ink)}
   transition:background 140ms ease,border-color 140ms ease}
 .btn b{font-weight:600}
 .btn:hover{border-color:var(--ink2)}
-.btn.primary{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.primary{background:linear-gradient(92deg,#1fe0ae,#54e0ff);border-color:var(--ink);color:#04140f}
 .btn.primary:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
 .btn.ghost{background:transparent}
 
@@ -100,7 +100,7 @@ h1,h2,h3{margin:0;font-weight:700;color:var(--ink)}
 .console-next small{display:block;color:var(--muted);font-size:11px;letter-spacing:.06em}
 .console-next b{display:block;margin-top:2px;font-size:14px}
 .console-next a{display:grid;place-items:center;width:40px;height:40px;border-radius:9px;flex:0 0 auto;
-  background:var(--ink);color:#fff;text-decoration:none;font-size:16px;font-weight:700}
+  background:linear-gradient(92deg,#1fe0ae,#54e0ff);color:#04140f;text-decoration:none;font-size:16px;font-weight:700}
 
 /* trustbar: one ruled row, not a wall of boxes */
 .trustbar{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;
@@ -157,7 +157,7 @@ h1,h2,h3{margin:0;font-weight:700;color:var(--ink)}
 .preview-tabs{display:flex;gap:4px;padding:10px;border-bottom:1px solid var(--line);overflow-x:auto}
 .preview-tabs button{flex:0 0 auto;min-height:38px;padding:0 14px;border:0;border-radius:8px;background:transparent;
   color:var(--ink2);font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
-.preview-tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+.preview-tabs button[aria-selected="true"]{background:linear-gradient(92deg,#1fe0ae,#54e0ff);color:#04140f}
 .preview-stage{padding:24px}
 .preview-pane{display:none}
 .preview-pane.active{display:block}
