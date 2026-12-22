@@ -4,15 +4,15 @@ const C={
  en:{
   brandSub:'Decision Intelligence',kicker:'AI SPEND · WORKFLOW · AGENTS',
   titleA:'See where AI leaks.',titleB:'Decide what to fix next.',
-  lead:'Measure spend, workflow friction and agent economics before another renewal, automation project or expansion decision.',
+  lead:'For small teams paying for AI and SaaS: measure spend, workflow friction and agent economics before another renewal, automation project or expansion decision.',
   primary:'Start free scan',secondary:'Preview the output',f1:'No signup',f2:'No invented ROI',f3:'Self-serve, no calls',
   console:'DECISION CONSOLE · DEMO',live:'SAMPLE DATA',tabs:['Spend','Workflow','Agent'],
   state:['Spend control','Workflow fit','Agent economics'],desc:['Renewal and overlap exposure','Automation opportunity','Unit cost and control'],
   metric1:['Monthly exposure','Manual load','Cost / outcome'],metric2:['Review state','Automation fit','Authority state'],next:['Waste Calculator','Workflow Diagnostic','Agent Economics Calculator'],
   tryK:'TRY IT NOW',tryTitle:'Get an evidence signal in under a minute.',tryNote:'Use your own numbers. The result is directional, not a guaranteed saving or ROI.',
-  spend:'Monthly AI / SaaS spend',idle:'Low-use or duplicate tools',hours:'Manual hours left / month',calc:'Calculate signal',
-  resultLabel:'YOUR SIGNAL',resultLow:'Monitor first',resultMid:'Review now',resultHigh:'Worth a closer look',resultText:['No paid step is necessary yet. Keep the review cadence.','There is enough friction to inspect the top contracts or workflow.','The signal is strong enough to justify a structured review.'],
-  openFree:'Open free tool',actionWorkflowAudit:'Run the free Workflow Diagnostic',actionSpendAudit:'See the $39 Decision Kit',actionRouteMap:'Review the route map',previewK:'OUTPUT PREVIEW',previewTitle:'See the artifact before you pay.',previewNote:'A paid layer should buy a concrete decision artifact, not more browsing.',
+  spend:'Monthly AI / SaaS spend (USD)',idle:'Low-use or duplicate tools',hours:'Manual hours left / month',calc:'Calculate signal',
+  resultLabel:'YOUR SIGNAL',resultLow:'Monitor first',resultMid:'Review now',resultHigh:'Worth a closer look',resultText:['No paid step is necessary yet. Keep the review cadence.','There is enough friction to inspect the top contracts or workflow.','The signal is strong enough to justify a structured review.'],resultIdle:'Your signal appears here',resultIdleText:'Enter your three numbers and press Calculate signal. Directional only — not a guaranteed saving or ROI.',
+  openFree:'Open free tool',actionWorkflowAudit:'Run the free Workflow Diagnostic',actionSpendAudit:'See the $39 Decision Kit',actionRouteMap:'Review the route map',previewK:'OUTPUT PREVIEW',previewTitle:'See the artifact before you pay.',previewNote:'A paid layer should buy a concrete decision artifact, not more browsing. The free scan stops at a signal; the $39 Decision Kit turns it into a scored decision register and a 30-day action plan.',
   previewTabs:['Summary','Decision map','30-day actions'],
   pathK:'FREE FIRST',pathTitle:'Free, then $29 or $39 — by decision.',pathNote:'Nothing here needs a call or a booking. Buy the kit that matches the decision in front of you, or buy nothing yet.',
   tier1:'Free evidence',tier1p:'Calculators and diagnostics that can legitimately end with no purchase.',tier2:'Team Mini Readiness Audit',tier2p:'For one case only: you are about to give Google Workspace agents their own accounts. If that is not on your roadmap, skip it.',tier3:'Decision Kit',tier3p:'A reusable system for teams that can make the spend decision internally.',
@@ -25,15 +25,15 @@ const C={
  ja:{
   brandSub:'意思決定インテリジェンス',kicker:'AI支出 · WORKFLOW · AGENT',
   titleA:'AIの漏れを見つける。',titleB:'次に直す場所を決める。',
-  lead:'AI・SaaS支出、業務摩擦、Agent採算を測り、更新・自動化・追加投資の前に判断できる状態へ。',
+  lead:'AI・SaaSにお金を払っている小規模チーム向け。支出、業務摩擦、Agent採算を測り、更新・自動化・追加投資の前に判断できる状態へ。',
   primary:'無料スキャンを始める',secondary:'成果物を先に見る',f1:'登録不要',f2:'架空ROIなし',f3:'自分で完結・通話なし',
   console:'DECISION CONSOLE · デモ',live:'サンプル値',tabs:['支出','Workflow','Agent'],
   state:['支出コントロール','Workflow適合','Agent採算'],desc:['更新・重複・低利用','自動化すべきか','成功1件あたりコスト'],
   metric1:['月間支出','手作業負荷','成功1件コスト'],metric2:['見直し状態','自動化適合','権限状態'],next:['Waste Calculator','Workflow診断','Agent採算Calculator'],
   tryK:'今ここで試す',tryTitle:'1分以内でEvidence Signalを出す。',tryNote:'自分の数字だけを使います。削減額やROIを保証する診断ではありません。',
-  spend:'月間AI / SaaS支出',idle:'低利用・重複ツール数',hours:'残っている手作業時間 / 月',calc:'Signalを計算',
-  resultLabel:'YOUR SIGNAL',resultLow:'まず監視',resultMid:'見直し推奨',resultHigh:'詳しく見る価値あり',resultText:['今すぐ有料へ進む必要はありません。定期見直しを続けてください。','上位契約またはWorkflowを確認する価値があります。','自分で構造化して点検する根拠が十分あります。'],
-  openFree:'無料ツールを開く',actionWorkflowAudit:'無料Workflow診断を使う',actionSpendAudit:'$39 Decision Kitを見る',actionRouteMap:'最適ルートを確認',previewK:'成果物プレビュー',previewTitle:'払う前に、届くものを見る。',previewNote:'Paid Layerで買うのは「説明」ではなく、具体的なDecision Artifactです。',
+  spend:'月間AI / SaaS支出（USD）',idle:'低利用・重複ツール数',hours:'残っている手作業時間 / 月',calc:'Signalを計算',
+  resultLabel:'YOUR SIGNAL',resultLow:'まず監視',resultMid:'見直し推奨',resultHigh:'詳しく見る価値あり',resultText:['今すぐ有料へ進む必要はありません。定期見直しを続けてください。','上位契約またはWorkflowを確認する価値があります。','自分で構造化して点検する根拠が十分あります。'],resultIdle:'ここに結果が出ます',resultIdleText:'3つの数字を入れて「Signalを計算」を押してください。結果は目安で、削減額やROIの保証ではありません。',
+  openFree:'無料ツールを開く',actionWorkflowAudit:'無料Workflow診断を使う',actionSpendAudit:'$39 Decision Kitを見る',actionRouteMap:'最適ルートを確認',previewK:'成果物プレビュー',previewTitle:'払う前に、届くものを見る。',previewNote:'Paid Layerで買うのは「説明」ではなく、具体的なDecision Artifactです。無料スキャンはSignalまで。$39 Decision Kitは、それをスコア付きの判断記録と30日アクションプランに変えます。',
   previewTabs:['要約','判断マップ','30日アクション'],
   pathK:'まず無料',pathTitle:'無料の次は、判断で $29 か $39。',pathNote:'通話も予約も要りません。目の前の判断に合う道具だけを買うか、まだ何も買わなくて大丈夫です。',
   tier1:'無料Evidence',tier1p:'Calculatorと診断。購入せず終了しても正解です。',tier2:'Team Mini Readiness Audit',tier2p:'対象は1つだけ。Google WorkspaceのAgentに専用アカウントを持たせる直前です。予定がなければ飛ばしてください。',tier3:'Decision Kit',tier3p:'支出の判断を社内でできるチーム向けの、再利用可能な仕組み。',
@@ -46,15 +46,15 @@ const C={
  es:{
   brandSub:'Inteligencia de decisión',kicker:'GASTO AI · WORKFLOW · AGENTES',
   titleA:'Encuentra dónde se fuga AI.',titleB:'Decide qué arreglar después.',
-  lead:'Mide gasto AI y SaaS, fricción de workflow y economía de agentes antes de renovar, automatizar o ampliar.',
+  lead:'Para equipos pequeños que pagan por AI y SaaS: mide el gasto, la fricción de workflow y la economía de agentes antes de renovar, automatizar o ampliar.',
   primary:'Iniciar análisis gratis',secondary:'Ver el resultado antes',f1:'Sin registro',f2:'Sin ROI inventado',f3:'Autoservicio, sin llamadas',
   console:'CONSOLA DE DECISIÓN · DEMO',live:'DATOS DE EJEMPLO',tabs:['Gasto','Workflow','Agente'],
   state:['Control de gasto','Fit de workflow','Economía del agente'],desc:['Renovación y solapamiento','Oportunidad de automatización','Coste y control'],
   metric1:['Exposición mensual','Carga manual','Coste / resultado'],metric2:['Estado de revisión','Fit de automatización','Estado de autoridad'],next:['Waste Calculator','Diagnóstico Workflow','Calculadora de agente'],
   tryK:'PRUÉBALO',tryTitle:'Obtén una señal en menos de un minuto.',tryNote:'Usa tus propios números. No es una garantía de ahorro o ROI.',
-  spend:'Gasto AI / SaaS mensual',idle:'Herramientas duplicadas o poco usadas',hours:'Horas manuales / mes',calc:'Calcular señal',
-  resultLabel:'TU SEÑAL',resultLow:'Primero monitoriza',resultMid:'Revisar ahora',resultHigh:'Vale una mirada cercana',resultText:['No hace falta pagar todavía. Mantén la revisión.','Hay suficiente fricción para revisar contratos o workflow.','La señal justifica una revisión estructurada.'],
-  openFree:'Abrir herramienta gratis',actionWorkflowAudit:'Diagnóstico de workflow gratis',actionSpendAudit:'Ver el Decision Kit de $39',actionRouteMap:'Revisar rutas',previewK:'VISTA DEL RESULTADO',previewTitle:'Mira el artefacto antes de pagar.',previewNote:'La capa pagada compra una decisión concreta, no más navegación.',
+  spend:'Gasto AI / SaaS mensual (USD)',idle:'Herramientas duplicadas o poco usadas',hours:'Horas manuales / mes',calc:'Calcular señal',
+  resultLabel:'TU SEÑAL',resultLow:'Primero monitoriza',resultMid:'Revisar ahora',resultHigh:'Vale una mirada cercana',resultText:['No hace falta pagar todavía. Mantén la revisión.','Hay suficiente fricción para revisar contratos o workflow.','La señal justifica una revisión estructurada.'],resultIdle:'Tu señal aparece aquí',resultIdleText:'Introduce tus tres números y pulsa Calcular señal. Es orientativo: no garantiza ahorro ni ROI.',
+  openFree:'Abrir herramienta gratis',actionWorkflowAudit:'Diagnóstico de workflow gratis',actionSpendAudit:'Ver el Decision Kit de $39',actionRouteMap:'Revisar rutas',previewK:'VISTA DEL RESULTADO',previewTitle:'Mira el artefacto antes de pagar.',previewNote:'La capa pagada compra una decisión concreta, no más navegación. El análisis gratis llega hasta una señal; el Decision Kit de $39 la convierte en un registro de decisiones puntuado y un plan de acción de 30 días.',
   previewTabs:['Resumen','Mapa','30 días'],
   pathK:'GRATIS PRIMERO',pathTitle:'Gratis; luego $29 o $39, según la decisión.',pathNote:'Nada aquí requiere una llamada ni una reserva. Compra la herramienta que encaje con tu decisión, o no compres nada todavía.',
   tier1:'Evidencia gratis',tier1p:'Calculadoras y diagnósticos que pueden terminar sin compra.',tier2:'Team Mini Readiness Audit',tier2p:'Solo para un caso: estás a punto de dar cuentas propias a agentes de Google Workspace. Si no está en tu plan, sáltalo.',tier3:'Decision Kit',tier3p:'Sistema reutilizable para equipos que deciden el gasto internamente.',
@@ -137,7 +137,7 @@ function calc(){
  const r=computeSignal();calculated=true;paintResult(r);
  try{window.scosCapture?.('home_signal_calculated',{score:r.score,spend:r.spend,idle:r.idle,hours:r.hours,route:$('#signal-action')?.dataset.analyticsId||''})}catch{}
 }
-function renderResult(initial=false){if(!initial)return;if(calculated){paintResult(computeSignal())}else{$('#signal').textContent='—';$('.ring').style.setProperty('--p',0);$('#signal-title').textContent=t('resultLow');$('#signal-text').textContent=t('resultText')[0];setSignalAction()}}
+function renderResult(initial=false){if(!initial)return;if(calculated){paintResult(computeSignal())}else{$('#signal').textContent='—';$('.ring').style.setProperty('--p',0);$('#signal-title').textContent=t('resultIdle');$('#signal-text').textContent=t('resultIdleText');setSignalAction()}}
 function renderPreview(){
  const p=['previewSummary','previewMap','previewAction'][Number($('.preview-tabs button[aria-selected="true"]')?.dataset.pane||0)];
  const pp=p+'P';$('#preview-title').textContent=t(p);$('#preview-copy').textContent=t(pp);
