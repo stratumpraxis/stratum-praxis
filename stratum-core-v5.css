@@ -86,7 +86,7 @@ body[data-page="product_router_v4"] .intent-button{min-height:62px!important;bor
 body[data-page="live_lab_v4"] .intent-button.active,
 body[data-page="product_router_v4"] .intent-button.active{background:#fff!important;box-shadow:0 8px 22px rgba(35,33,28,.055)!important}
 body[data-page="live_lab_v4"] .intent-button.active i,
-body[data-page="product_router_v4"] .intent-button.active i{background:var(--sp5-mint)!important}
+body[data-page="product_router_v4"] .intent-button.active i{background:var(--sp5-mint)!important;}
 
 body[data-page="live_lab_v4"] .recommend-card,
 body[data-page="product_router_v4"] .recommend-card{
@@ -118,11 +118,11 @@ body[data-page="product_router_v4"] .inventory{border-radius:25px!important;back
 body[data-page="live_lab_v4"] .inventory-row,
 body[data-page="product_router_v4"] .inventory-row{min-height:82px!important;padding:12px 16px!important}
 body[data-page="live_lab_v4"] .inventory-row:hover,
-body[data-page="product_router_v4"] .inventory-row:hover{background:#fff!important}
+body[data-page="product_router_v4"] .inventory-row:hover{background:#fff!important;}
 body[data-page="live_lab_v4"] .inventory-row.is-recommended,
-body[data-page="product_router_v4"] .inventory-row.is-recommended{background:rgba(207,231,221,.32)!important}
+body[data-page="product_router_v4"] .inventory-row.is-recommended{background:rgba(207,231,221,.32)!important;}
 body[data-page="live_lab_v4"] .escalation-box,
-body[data-page="product_router_v4"] .escalation-box{padding:22px!important;border-radius:22px!important;background:linear-gradient(135deg,rgba(255,255,255,.70),rgba(232,224,239,.52))!important}
+body[data-page="product_router_v4"] .escalation-box{padding:22px!important;border-radius:22px!important;background:linear-gradient(135deg,rgba(255,255,255,.70),rgba(232,224,239,.52))!important;}
 
 /* Audit page */
 body[data-page="workflow_audit_v4"] .workspace-shell{width:min(1180px,calc(100% - 44px))}
@@ -143,13 +143,13 @@ body[data-page="workflow_audit_v4"] .audit-summary::after{
   content:"";position:absolute;right:-9%;bottom:-30%;width:52%;height:54%;border-radius:50% 50% 0 0;background:radial-gradient(ellipse at 15% 80%,#e98158 0 19%,transparent 19.5%),radial-gradient(ellipse at 48% 95%,#d1bd2a 0 28%,transparent 28.5%),radial-gradient(ellipse at 82% 84%,#b9abc9 0 25%,transparent 25.5%);opacity:.38;pointer-events:none}
 body[data-page="workflow_audit_v4"] .audit-summary h1{font-size:clamp(46px, 6.2vw, 40px)!important;line-height:.94!important;letter-spacing:-.064em!important;font-weight:650!important;max-width:850px}
 body[data-page="workflow_audit_v4"] .audit-summary .lead{font-size:13px!important;line-height:1.75!important;max-width:720px}
-body[data-page="workflow_audit_v4"] .audit-brief{border-radius:28px!important;background:linear-gradient(160deg,#efede7,#efede7)!important;color:#f8f5ef!important}
+body[data-page="workflow_audit_v4"] .audit-brief{border-radius:28px!important;background:linear-gradient(160deg,#efede7,#efede7)!important;color:#101820;}
 body[data-page="workflow_audit_v4"] .brief-price strong{font-size:58px!important;letter-spacing:-.06em!important}
-body[data-page="workflow_audit_v4"] .audit-band{border-radius:22px!important;overflow:hidden;background:rgba(251,248,241,.72)!important}
+body[data-page="workflow_audit_v4"] .audit-band{border-radius:22px!important;overflow:hidden;background:rgba(251,248,241,.72)!important;}
 body[data-page="workflow_audit_v4"] .section-heading h2{font-size:clamp(31px, 4.2vw, 40px)!important;line-height:1!important;letter-spacing:-.05em!important}
 body[data-page="workflow_audit_v4"] .deliverable-grid article{border-radius:22px!important;background:rgba(255,255,255,.70)!important;min-height:182px!important}
-body[data-page="workflow_audit_v4"] .process-grid article{border-radius:20px!important;background:rgba(255,255,255,.62)!important}
-body[data-page="workflow_audit_v4"] .audit-final{border-radius:30px!important;background:linear-gradient(125deg,#ebe4d8,#f8f5ee 57%,#dcebe5)!important}
+body[data-page="workflow_audit_v4"] .process-grid article{border-radius:20px!important;background:rgba(255,255,255,.62)!important;}
+body[data-page="workflow_audit_v4"] .audit-final{border-radius:30px!important;background:linear-gradient(125deg,#ebe4d8,#f8f5ee 57%,#dcebe5)!important;}
 
 body[data-page="live_lab_v4"] .office-footer,
 body[data-page="product_router_v4"] .office-footer,

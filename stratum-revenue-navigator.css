@@ -114,7 +114,7 @@
   color:#1b201e;
   text-decoration:none;
 }
-.rh-route-slide[data-category="product"] .rh-route-links a,.rh-route-slide[data-category="revenue"] .rh-route-links a{border-color:rgba(16,24,32,.09);background:rgba(255,255,255,.055);color:#f5f3ed}
+.rh-route-slide[data-category="product"] .rh-route-links a,.rh-route-slide[data-category="revenue"] .rh-route-links a{border-color:rgba(16,24,32,.09);background:rgba(255,255,255,.055);color:#101820;}
 .rh-route-links a:hover{border-color:rgba(70,132,109,.3)}
 .rh-route-links span{min-width:0}
 .rh-route-links b{display:block;font-size:11px;line-height:1.3}

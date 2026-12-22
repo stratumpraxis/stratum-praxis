@@ -6,7 +6,7 @@ body[data-page="stratum_revenue_home_v2"] .hub-handoff-copy small{display:block;
 body[data-page="stratum_revenue_home_v2"] .hub-handoff-copy strong{display:block;margin-top:3px;color:#101820;font-size:11px;line-height:1.2}
 body[data-page="stratum_revenue_home_v2"] .hub-handoff-actions{display:flex;gap:6px;justify-content:flex-end}
 body[data-page="stratum_revenue_home_v2"] .hub-handoff-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 11px;border:1px solid rgba(16,24,32,.07);border-radius:9px;background:rgba(16,24,32,.03);color:#101820;font-size:11px;font-weight:850;text-decoration:none;white-space:nowrap}
-body[data-page="stratum_revenue_home_v2"] .hub-handoff-actions a:first-child{border-color:rgba(var(--px-accent-rgb),.18);color:var(--px-accent);background:rgba(var(--px-accent-rgb),.045)}
+body[data-page="stratum_revenue_home_v2"] .hub-handoff-actions a:first-child{border-color:rgba(var(--px-accent-rgb),.18);color:var(--px-accent);background:rgba(var(--px-accent-rgb),.045);}
 body[data-page="stratum_revenue_home_v2"] .hub-handoff-actions a:focus-visible{outline:2px solid #c9ffa8;outline-offset:3px}
 
 /* The old six-slide site navigator is now secondary discovery, never the first decision surface. */

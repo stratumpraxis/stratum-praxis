@@ -425,7 +425,7 @@ html.sp-revenue-ui .office-header .brand-symbol svg{
   width:17px!important;height:17px!important;fill:none!important;stroke:#dce8ed!important;stroke-width:1.6!important;
 }
 html.sp-revenue-ui .office-header .brand-copy{display:grid!important;line-height:1.02!important}
-html.sp-revenue-ui .office-header .brand-copy strong{font-size:14px!important;font-weight:820!important;letter-spacing:-.015em!important;color:#f4f9fb!important}
+html.sp-revenue-ui .office-header .brand-copy strong{font-size:14px!important;font-weight:820!important;letter-spacing:-.015em!important;color:#101820;}
 html.sp-revenue-ui .office-header .brand-copy small{margin-top:5px!important;font-size:11px!important;letter-spacing:.08em!important;color:#80949f!important;text-transform:uppercase!important}
 html.sp-revenue-ui .office-header .office-nav{
   justify-self:center!important;display:flex!important;align-items:center!important;gap:3px!important;
@@ -446,7 +446,7 @@ html.sp-revenue-ui .office-header .b2b-badge{
   border:1px solid rgba(16,24,32,.09)!important;border-radius:9px!important;background:#efede7!important;color:#8fa4ae!important;
   font-size:11px!important;font-weight:850!important;letter-spacing:.08em!important;box-shadow:none!important;
 }
-html.sp-revenue-ui .office-header .b2b-badge i{width:6px!important;height:6px!important;border-radius:50%!important;background:var(--sp-accent)!important}
+html.sp-revenue-ui .office-header .b2b-badge i{width:6px!important;height:6px!important;border-radius:50%!important;background:var(--sp-accent)!important;}
 html.sp-revenue-ui .office-header .lang-switch{
   display:flex!important;gap:2px!important;padding:2px!important;border:1px solid rgba(16,24,32,.09)!important;
   border-radius:10px!important;background:#efede7!important;box-shadow:none!important;

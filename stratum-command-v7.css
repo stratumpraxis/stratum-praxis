@@ -144,9 +144,9 @@ body[data-page="stratum_revenue_home_v2"] .rh-proofbar>div{position:relative!imp
 body[data-page="stratum_revenue_home_v2"] .rh-proofbar>div::before{
   content:"";position:absolute;left:11px;top:10px;width:5px;height:5px;border-radius:50%;background:var(--v7-cyan);box-shadow:0 0 12px currentColor
 }
-body[data-page="stratum_revenue_home_v2"] .rh-proofbar>div:nth-child(2)::before{background:var(--v7-lime)}
-body[data-page="stratum_revenue_home_v2"] .rh-proofbar>div:nth-child(3)::before{background:#efc96d}
-body[data-page="stratum_revenue_home_v2"] .rh-proofbar>div:nth-child(4)::before{background:#aaa1ff}
+body[data-page="stratum_revenue_home_v2"] .rh-proofbar>div:nth-child(2)::before{background:var(--v7-lime);}
+body[data-page="stratum_revenue_home_v2"] .rh-proofbar>div:nth-child(3)::before{background:#efc96d;}
+body[data-page="stratum_revenue_home_v2"] .rh-proofbar>div:nth-child(4)::before{background:#aaa1ff;}
 body[data-page="stratum_revenue_home_v2"] .rh-proofbar small{padding-left:10px!important}
 
 @media(max-width:720px){
