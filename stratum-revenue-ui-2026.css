@@ -2,19 +2,19 @@
    Conversion-first shared layer. Loaded after page CSS.
    Scope: public stratumpraxis.com surfaces only. */
 html.sp-revenue-ui{
-  --sp-bg:#081119;
-  --sp-surface:#0d1922;
-  --sp-surface-2:#111f2a;
+  --sp-bg:#f7f5f1;
+  --sp-surface:#ffffff;
+  --sp-surface-2:#efede7;
   --sp-paper:#f7f8f5;
   --sp-ink:#071018;
-  --sp-text:#f6fafc;
-  --sp-muted:#98aab5;
-  --sp-line:rgba(173,205,219,.18);
-  --sp-line-strong:rgba(173,224,240,.34);
-  --sp-accent:#82e6cf;
-  --sp-accent-2:#b9f5e8;
-  --sp-blue:#83cfff;
-  --sp-warning:#f3c969;
+  --sp-text:#101820;
+  --sp-muted:#55636c;
+  --sp-line:rgba(16,24,32,.12);
+  --sp-line-strong:rgba(16,24,32,.12);
+  --sp-accent:#0b6e57;
+  --sp-accent-2:#0b6e57;
+  --sp-blue:#175d8a;
+  --sp-warning:#7c5200;
   --sp-danger:#ff9d90;
   --sp-radius:18px;
   --sp-radius-lg:26px;
