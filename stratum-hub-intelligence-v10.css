@@ -1,13 +1,13 @@
 /* Stratum Hub — intent handoff intelligence v10 */
-body[data-page="stratum_revenue_home_v2"] .hub-handoff{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;margin:10px 0 0;padding:10px;border:1px solid rgba(96,232,219,.12);border-radius:14px;background:rgba(239,237,231,0.76);box-shadow:inset 0 1px rgba(16,24,32,.02)}
+body[data-page="stratum_revenue_home_v2"] .hub-handoff{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;margin:10px 0 0;padding:10px;border:1px solid rgba(96,232,219,.12);border-radius:14px;background:rgba(10,17,31,0.76);box-shadow:inset 0 1px rgba(16,24,32,.02)}
 body[data-page="stratum_revenue_home_v2"] .hub-handoff-copy{display:flex;align-items:center;gap:10px;min-width:0}
 body[data-page="stratum_revenue_home_v2"] .hub-handoff-mark{display:grid;place-items:center;flex:0 0 auto;width:30px;height:30px;border-radius:9px;background:rgba(var(--px-accent-rgb),.08);color:var(--px-accent);font-size:12px;font-weight:900}
-body[data-page="stratum_revenue_home_v2"] .hub-handoff-copy small{display:block;color:#6f857e;font-size:6.5px;font-weight:900;letter-spacing:.12em}
-body[data-page="stratum_revenue_home_v2"] .hub-handoff-copy strong{display:block;margin-top:3px;color:#101820;font-size:11px;line-height:1.2}
+body[data-page="stratum_revenue_home_v2"] .hub-handoff-copy small{display:block;color:#d1d9d6;font-size:6.5px;font-weight:900;letter-spacing:.12em}
+body[data-page="stratum_revenue_home_v2"] .hub-handoff-copy strong{display:block;margin-top:3px;color:#e9eff8;font-size:11px;line-height:1.2}
 body[data-page="stratum_revenue_home_v2"] .hub-handoff-actions{display:flex;gap:6px;justify-content:flex-end}
-body[data-page="stratum_revenue_home_v2"] .hub-handoff-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 11px;border:1px solid rgba(16,24,32,.07);border-radius:9px;background:rgba(16,24,32,.03);color:#101820;font-size:11px;font-weight:850;text-decoration:none;white-space:nowrap}
+body[data-page="stratum_revenue_home_v2"] .hub-handoff-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 11px;border:1px solid rgba(170,195,240,.07);border-radius:9px;background:rgba(170,195,240,.03);color:#e9eff8;font-size:11px;font-weight:850;text-decoration:none;white-space:nowrap}
 body[data-page="stratum_revenue_home_v2"] .hub-handoff-actions a:first-child{border-color:rgba(var(--px-accent-rgb),.18);color:var(--px-accent);background:rgba(var(--px-accent-rgb),.045);}
-body[data-page="stratum_revenue_home_v2"] .hub-handoff-actions a:focus-visible{outline:2px solid #c9ffa8;outline-offset:3px}
+body[data-page="stratum_revenue_home_v2"] .hub-handoff-actions a:focus-visible{outline:2px solid #286800;outline-offset:3px}
 
 /* The old six-slide site navigator is now secondary discovery, never the first decision surface. */
 body[data-page="stratum_revenue_home_v2"] .rh-route-navigator{margin-top:18px!important;filter:saturate(.88)}

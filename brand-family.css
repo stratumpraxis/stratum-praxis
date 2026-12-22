@@ -2,12 +2,12 @@
    Shared visual DNA only. Product logic, pricing, checkout and analytics stay untouched. */
 
 body.sp-brand-family {
-  --sp-ink:#171922;
-  --sp-paper:#f5f3ee;
-  --sp-mint:#0b6e57;
+  --sp-ink:#e8e9ef;
+  --sp-paper:#18150d;
+  --sp-mint:#1fe0ae;
   --sp-mint-strong:#53b992;
-  --sp-lavender:#e8defe;
-  --sp-blue:#175d8a;
+  --sp-lavender:#0c0027;
+  --sp-blue:#3ab6f5;
   --sp-line:rgba(23,25,34,.12);
   --sp-ease:cubic-bezier(.2,.8,.2,1);
   --sp-reveal-ease:cubic-bezier(.22,.78,.23,1);
@@ -49,8 +49,7 @@ body.sp-brand-family :is(.resource-card,.hero-side,.metric):hover {
   opacity:0;
   transform:translate3d(0,18px,0) scale(.992);
   filter:blur(5px);
-  transition:
-    opacity .68s var(--sp-reveal-ease) var(--sp-reveal-delay,0ms),
+  transition:opacity .68s var(--sp-reveal-ease) var(--sp-reveal-delay,0ms),
     transform .76s var(--sp-reveal-ease) var(--sp-reveal-delay,0ms),
     filter .72s var(--sp-reveal-ease) var(--sp-reveal-delay,0ms);
   will-change:opacity,transform,filter;
@@ -73,8 +72,8 @@ body.sp-brand-family :is(.section,.method,.context)::before {
   height:54px;
   pointer-events:none;
   opacity:.22;
-  background:linear-gradient(180deg,rgba(201,242,223,.16),rgba(232,222,254,.07),transparent);
-  mask-image:linear-gradient(to bottom,#000,transparent);
+  background:linear-gradient(180deg,rgba(13,21,36,.16),rgba(13,21,36,.07),transparent);
+  mask-image:linear-gradient(to bottom,#000000,transparent);
 }
 
 /* Stratum signature: a restrained signal edge rather than generic particles/glow. */
@@ -106,28 +105,28 @@ body.sp-brand-family :is(.result,.results,.result-card)::after {
 
 /* Phase 2 representative page — AI Agent Economics Calculator only. */
 body[data-funnel="ai_agent_economics_calculator"].sp-brand-family{
-  --aec-bg:#f4f1ea;
-  --aec-paper:#fffdf8;
-  --aec-ink:#17202b;
-  --aec-muted:#55636c;
-  --aec-line:#e3dfd5;
-  --aec-blue:#245f78;
-  --aec-teal:#0f7562;
-  --aec-amber:#a96f1e;
-  background:linear-gradient(180deg,#f7f4ee 0%,#f1eee7 58%,#f6f3ed 100%)!important;
+  --aec-bg:#1a160c;
+  --aec-paper:#0d1524;
+  --aec-ink:#e4eaf1;
+  --aec-muted:#8b9cb8;
+  --aec-line:#22314f;
+  --aec-blue:#3ab6f5;
+  --aec-teal:#ccf9f0;
+  --aec-amber:#ffcf5c;
+  background:linear-gradient(180deg,#1a150b 0%,#1a160e 58%,#1a150b 100%)!important;
   color:var(--aec-ink)!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .sp-signal-edge{
-  background:linear-gradient(90deg,var(--aec-blue),var(--aec-teal),#d4c39e)!important;
+  background:linear-gradient(90deg,var(--aec-blue),var(--aec-teal),#2d2411)!important;
   opacity:.78;
 }
 body[data-funnel="ai_agent_economics_calculator"] .top{
-  background:rgba(250,248,243,.93)!important;
+  background:rgba(13,21,36,.93)!important;
   border-bottom:1px solid rgba(23,32,43,.09)!important;
   box-shadow:0 8px 28px rgba(23,32,43,.035)!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .top .brand{color:var(--aec-ink)!important}
-body[data-funnel="ai_agent_economics_calculator"] .top .nav a{color:#67727d!important}
+body[data-funnel="ai_agent_economics_calculator"] .top .nav a{color:#d3d7db!important}
 body[data-funnel="ai_agent_economics_calculator"] .hero{
   padding:78px 0 42px!important;
 }
@@ -150,7 +149,7 @@ body[data-funnel="ai_agent_economics_calculator"] h1{
   margin:14px 0 20px!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .lead{
-  color:#5f6873!important;
+  color:#d5d9dd!important;
   font-size:clamp(17px, 1.7vw, 20px)!important;
   line-height:1.58!important;
   max-width:720px!important;
@@ -159,7 +158,7 @@ body[data-funnel="ai_agent_economics_calculator"] .proof{gap:8px!important;margi
 body[data-funnel="ai_agent_economics_calculator"] .pill{
   background:rgba(255,255,255,.78)!important;
   border:1px solid var(--aec-line)!important;
-  color:#6e7882!important;
+  color:#d2d5d9!important;
   padding:8px 11px!important;
   font-size:11px!important;
 }
@@ -168,7 +167,7 @@ body[data-funnel="ai_agent_economics_calculator"] .hero-visual{
   padding:30px!important;
   border:1px solid rgba(23,32,43,.11)!important;
   border-radius:24px!important;
-  background:linear-gradient(150deg,#fffdf8 0%,#eef3f4 100%)!important;
+  background:linear-gradient(150deg,#0d1524 0%,#0c1119 100%)!important;
   box-shadow:0 24px 68px rgba(36,45,56,.11)!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .hero-visual::before{
@@ -193,7 +192,7 @@ body[data-funnel="ai_agent_economics_calculator"] .hero-visual strong{
   letter-spacing:-.05em!important;
   max-width:320px;
 }
-body[data-funnel="ai_agent_economics_calculator"] .hero-visual p{color:#6d7781!important;max-width:300px!important}
+body[data-funnel="ai_agent_economics_calculator"] .hero-visual p{color:#d2d6d9!important;max-width:300px!important}
 body[data-funnel="ai_agent_economics_calculator"] .mini-route{
   margin-top:32px!important;
   color:#76828c!important;
@@ -211,7 +210,7 @@ body[data-funnel="ai_agent_economics_calculator"] .layout{
   padding:18px 0 84px!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .panel{
-  background:rgba(255,253,248,.97)!important;
+  background:rgba(13,21,36,.97)!important;
   border:1px solid rgba(23,32,43,.10)!important;
   border-radius:22px!important;
   padding:28px!important;
@@ -222,7 +221,7 @@ body[data-funnel="ai_agent_economics_calculator"] .panel h2{
   font-size:26px!important;
   line-height:1.08!important;
 }
-body[data-funnel="ai_agent_economics_calculator"] .sub{color:#6d7781!important;font-size:13px!important;line-height:1.7!important}
+body[data-funnel="ai_agent_economics_calculator"] .sub{color:#d2d6d9!important;font-size:13px!important;line-height:1.7!important}
 body[data-funnel="ai_agent_economics_calculator"] .section-title{
   color:var(--aec-blue)!important;
   font-size:11px!important;
@@ -234,10 +233,10 @@ body[data-funnel="ai_agent_economics_calculator"] .field{
   padding:13px!important;
   border:1px solid rgba(23,32,43,.08)!important;
   border-radius:14px!important;
-  background:#faf8f3!important;
+  background:#1a1509!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .field label{
-  color:#273440!important;
+  color:#e0e6ec!important;
   font-size:12px!important;
   line-height:1.35!important;
   margin-bottom:7px!important;
@@ -245,9 +244,9 @@ body[data-funnel="ai_agent_economics_calculator"] .field label{
 body[data-funnel="ai_agent_economics_calculator"] .field small{color:#89919a!important;font-size:11px!important;line-height:1.45!important}
 body[data-funnel="ai_agent_economics_calculator"] .field input{
   min-height:48px!important;
-  background:#fff!important;
+  background:#0d1524!important;
   color:var(--aec-ink)!important;
-  border:1px solid #cbc7bd!important;
+  border:1px solid #293348!important;
   border-radius:10px!important;
   padding:12px!important;
   font-weight:700!important;
@@ -260,82 +259,82 @@ body[data-funnel="ai_agent_economics_calculator"] .btn{
   min-height:48px!important;
   border-radius:10px!important;
   background:var(--aec-ink)!important;
-  color:#101820;
+  color:#e9eff8;
   font-size:13px!important;
   box-shadow:0 10px 24px rgba(23,32,43,.10)!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .btn.secondary{
-  background:#fff!important;
+  background:#0d1524!important;
   color:var(--aec-ink)!important;
   border:1px solid var(--aec-line)!important;
   box-shadow:none!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .results{
   top:84px!important;
-  background:linear-gradient(160deg,#efede7 0%,#efede7 100%)!important;
-  color:#101820;
+  background:linear-gradient(160deg,#0a111f 0%,#0a111f 100%)!important;
+  color:#e9eff8;
   border-color:#17202b!important;
   box-shadow:0 22px 54px rgba(23,32,43,.18)!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .results h2,
-body[data-funnel="ai_agent_economics_calculator"] .results .result-kicker{color:#101820;}
+body[data-funnel="ai_agent_economics_calculator"] .results .result-kicker{color:#e9eff8;}
 body[data-funnel="ai_agent_economics_calculator"] .result-kicker .signal-dot{
-  background:#8bd7bf!important;
+  background:#0e3327!important;
   box-shadow:0 0 16px rgba(139,215,191,.35)!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .headline-metric{
-  border:1px solid rgba(16,24,32,.14)!important;
-  background:rgba(16,24,32,.07)!important;
+  border:1px solid rgba(170,195,240,.14)!important;
+  background:rgba(170,195,240,.07)!important;
   border-radius:16px!important;
   padding:22px!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .headline-metric span{color:#9bc9d8!important}
-body[data-funnel="ai_agent_economics_calculator"] .headline-metric b{color:#101820;font-size:clamp(44px, 5vw, 40px)!important}
+body[data-funnel="ai_agent_economics_calculator"] .headline-metric b{color:#e9eff8;font-size:clamp(44px, 5vw, 40px)!important}
 body[data-funnel="ai_agent_economics_calculator"] .metric{
   background:rgba(255,255,255,.055)!important;
-  border:1px solid rgba(16,24,32,.10)!important;
+  border:1px solid rgba(170,195,240,.10)!important;
   box-shadow:none!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .metric span{color:#9aaab4!important}
-body[data-funnel="ai_agent_economics_calculator"] .metric b{color:#101820;}
+body[data-funnel="ai_agent_economics_calculator"] .metric b{color:#e9eff8;}
 body[data-funnel="ai_agent_economics_calculator"] .cost-stack{
-  border:1px solid rgba(16,24,32,.10)!important;
+  border:1px solid rgba(170,195,240,.10)!important;
   background:rgba(255,255,255,.035)!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .cost-stack-head,
 body[data-funnel="ai_agent_economics_calculator"] .bar-row,
 body[data-funnel="ai_agent_economics_calculator"] .comparison p,
 body[data-funnel="ai_agent_economics_calculator"] .formula{color:#9baab4!important}
-body[data-funnel="ai_agent_economics_calculator"] .bar{background:rgba(16,24,32,.10)!important;}
-body[data-funnel="ai_agent_economics_calculator"] .bar-ai i{background:#7ab0c4!important;}
-body[data-funnel="ai_agent_economics_calculator"] .bar-review i{background:#77bda7!important;}
-body[data-funnel="ai_agent_economics_calculator"] .bar-fixed i{background:#c5a36c!important;}
-body[data-funnel="ai_agent_economics_calculator"] .comparison{border-top-color:rgba(16,24,32,.11)!important}
-body[data-funnel="ai_agent_economics_calculator"] .comparison strong{color:#101820;}
+body[data-funnel="ai_agent_economics_calculator"] .bar{background:rgba(170,195,240,.10)!important;}
+body[data-funnel="ai_agent_economics_calculator"] .bar-ai i{background:#142c35!important;}
+body[data-funnel="ai_agent_economics_calculator"] .bar-review i{background:#17352b!important;}
+body[data-funnel="ai_agent_economics_calculator"] .bar-fixed i{background:#392b13!important;}
+body[data-funnel="ai_agent_economics_calculator"] .comparison{border-top-color:rgba(170,195,240,.11)!important}
+body[data-funnel="ai_agent_economics_calculator"] .comparison strong{color:#e9eff8;}
 body[data-funnel="ai_agent_economics_calculator"] .signal{
-  background:rgba(16,24,32,.07)!important;
-  border-color:rgba(16,24,32,.12)!important;
+  background:rgba(170,195,240,.07)!important;
+  border-color:rgba(170,195,240,.12)!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .signal.good{color:#9de1ca!important}
 body[data-funnel="ai_agent_economics_calculator"] .signal.warn{color:#e2bf85!important}
 body[data-funnel="ai_agent_economics_calculator"] .audit{
-  background:#fffdf8!important;
+  background:#0d1524!important;
   color:var(--aec-ink)!important;
   border-radius:14px!important;
   padding:18px!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .audit h3{color:var(--aec-ink)!important}
-body[data-funnel="ai_agent_economics_calculator"] .audit p{color:#69737d!important}
+body[data-funnel="ai_agent_economics_calculator"] .audit p{color:#d3d7da!important}
 body[data-funnel="ai_agent_economics_calculator"] .audit a{
   width:100%;
   text-align:center;
   background:var(--aec-ink)!important;
-  color:#101820;
+  color:#e9eff8;
   border-radius:10px!important;
   padding:13px 15px!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .audit small{color:#858e97!important}
-body[data-funnel="ai_agent_economics_calculator"] .formula{border-top-color:rgba(16,24,32,.10)!important}
+body[data-funnel="ai_agent_economics_calculator"] .formula{border-top-color:rgba(170,195,240,.10)!important}
 body[data-funnel="ai_agent_economics_calculator"] .formula code{color:#c6d2d9!important}
 body[data-funnel="ai_agent_economics_calculator"] .context{
   max-width:900px!important;
@@ -343,26 +342,26 @@ body[data-funnel="ai_agent_economics_calculator"] .context{
 }
 body[data-funnel="ai_agent_economics_calculator"] .context h2{color:var(--aec-ink)!important}
 body[data-funnel="ai_agent_economics_calculator"] .context p,
-body[data-funnel="ai_agent_economics_calculator"] .context li{color:#68727c!important}
+body[data-funnel="ai_agent_economics_calculator"] .context li{color:#d3d7da!important}
 body[data-funnel="ai_agent_economics_calculator"] .spx-route-stage-inner{
-  background:linear-gradient(145deg,#fffdf8,#eef3f4)!important;
+  background:linear-gradient(145deg,#0d1524,#0c1119)!important;
   border-color:rgba(23,32,43,.11)!important;
   box-shadow:0 20px 58px rgba(36,45,56,.09)!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .spx-route-stage h2{color:var(--aec-ink)!important}
-body[data-funnel="ai_agent_economics_calculator"] .spx-route-stage p{color:#69747d!important}
+body[data-funnel="ai_agent_economics_calculator"] .spx-route-stage p{color:#d3d7da!important}
 body[data-funnel="ai_agent_economics_calculator"] .spx-route-links a{
-  background:#fff!important;
+  background:#0d1524!important;
   border-color:var(--aec-line)!important;
   color:var(--aec-ink)!important;
 }
 body[data-funnel="ai_agent_economics_calculator"] .spx-route-links span span{color:#7a858e!important}
 body[data-funnel="ai_agent_economics_calculator"] .spx-paid-card{
   background:var(--aec-ink)!important;
-  color:#101820;
+  color:#e9eff8;
   border-color:var(--aec-ink)!important;
 }
-body[data-funnel="ai_agent_economics_calculator"] .spx-paid-card strong{color:#101820;}
+body[data-funnel="ai_agent_economics_calculator"] .spx-paid-card strong{color:#e9eff8;}
 body[data-funnel="ai_agent_economics_calculator"] .spx-paid-card span span{color:#bac5cc!important}
 @media(max-width:900px){
   body[data-funnel="ai_agent_economics_calculator"] .hero-grid,

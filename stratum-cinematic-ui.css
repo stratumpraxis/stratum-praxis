@@ -1,8 +1,8 @@
 /* Stratum Praxis — Cinematic UI v1
    Spatial storytelling, data-flow vectors and state morphs for the highest-value decision surfaces. */
 :root{
-  --spc-accent:#0b6e57;
-  --spc-accent-2:#0b6e57;
+  --spc-accent:#1fe0ae;
+  --spc-accent-2:#1fe0ae;
   --spc-ease:cubic-bezier(.22,.82,.2,1);
   --spc-ease-out:cubic-bezier(.16,1,.3,1);
 }
