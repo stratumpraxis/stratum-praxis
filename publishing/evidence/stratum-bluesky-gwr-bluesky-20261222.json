@@ -1,0 +1,15 @@
+{
+  "brand": "Stratum",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "platform_accepted": true,
+  "account_verified": true,
+  "post_id": "at://did:plc:helrocueswayw2lqbo5zqm4p/app.bsky.feed.post/3n5a2wbui6d2h",
+  "cid": "bafyreihyeaickm3ssfqvndf6cff4rn6lq4rvof6nslrx7lrpmlxdatejp4",
+  "public_url": "https://bsky.app/profile/stratumpraxis.bsky.social/post/3n5a2wbui6d2h",
+  "destination": "https://global-work-radar.pages.dev/?utm_source=bluesky&utm_campaign=1222-gwr",
+  "content_id": "stratum-bluesky-gwr-bluesky-20261222",
+  "media_type": "text",
+  "video_bytes": null,
+  "published_at": "2026-12-22T03:03:37.512Z"
+}
