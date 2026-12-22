@@ -5,10 +5,10 @@
   --sp5-paper:#f4f0e8;
   --sp5-paper-hi:#fbf8f1;
   --sp5-ink:#171a19;
-  --sp5-muted:#686f6c;
+  --sp5-muted:#55636c;
   --sp5-line:rgba(25,29,27,.10);
   --sp5-line-strong:rgba(25,29,27,.17);
-  --sp5-mint:#cfe7dd;
+  --sp5-mint:#0b6e57;
   --sp5-mint-deep:#709b8b;
   --sp5-peach:#efb89b;
   --sp5-lilac:#c9bdd8;
@@ -19,8 +19,7 @@
 body[data-page="live_lab_v4"],
 body[data-page="product_router_v4"],
 body[data-page="workflow_audit_v4"]{
-  background:
-    radial-gradient(circle at 4% 0%,rgba(207,231,221,.42),transparent 31rem),
+  background:radial-gradient(circle at 4% 0%,rgba(207,231,221,.42),transparent 31rem),
     radial-gradient(circle at 96% 16%,rgba(239,184,155,.16),transparent 30rem),
     var(--sp5-paper);
   color:var(--sp5-ink);
@@ -61,7 +60,7 @@ body[data-page="product_router_v4"] .page-topline{align-items:end;gap:48px;paddi
 body[data-page="live_lab_v4"] .page-topline h1,
 body[data-page="product_router_v4"] .page-topline h1{
   max-width:860px;
-  font-size:clamp(44px,6.2vw,76px)!important;
+  font-size:clamp(44px, 6.2vw, 40px)!important;
   line-height:.94!important;
   letter-spacing:-.064em!important;
   font-weight:650!important;
@@ -107,7 +106,7 @@ body[data-page="product_router_v4"] .recommend-card::after{
 body[data-page="live_lab_v4"] .recommend-body,
 body[data-page="product_router_v4"] .recommend-body{padding:30px!important;gap:30px!important}
 body[data-page="live_lab_v4"] .recommend-body h2,
-body[data-page="product_router_v4"] .recommend-body h2{font-size:clamp(28px,4vw,45px)!important;line-height:1!important;letter-spacing:-.048em!important}
+body[data-page="product_router_v4"] .recommend-body h2{font-size:clamp(28px, 4vw, 40px)!important;line-height:1!important;letter-spacing:-.048em!important}
 body[data-page="live_lab_v4"] .recommend-body p,
 body[data-page="product_router_v4"] .recommend-body p{font-size:10.5px!important;line-height:1.7!important}
 body[data-page="live_lab_v4"] .action-btn,
@@ -142,12 +141,12 @@ body[data-page="workflow_audit_v4"] .audit-summary{
 }
 body[data-page="workflow_audit_v4"] .audit-summary::after{
   content:"";position:absolute;right:-9%;bottom:-30%;width:52%;height:54%;border-radius:50% 50% 0 0;background:radial-gradient(ellipse at 15% 80%,#e98158 0 19%,transparent 19.5%),radial-gradient(ellipse at 48% 95%,#d1bd2a 0 28%,transparent 28.5%),radial-gradient(ellipse at 82% 84%,#b9abc9 0 25%,transparent 25.5%);opacity:.38;pointer-events:none}
-body[data-page="workflow_audit_v4"] .audit-summary h1{font-size:clamp(46px,6.2vw,78px)!important;line-height:.94!important;letter-spacing:-.064em!important;font-weight:650!important;max-width:850px}
+body[data-page="workflow_audit_v4"] .audit-summary h1{font-size:clamp(46px, 6.2vw, 40px)!important;line-height:.94!important;letter-spacing:-.064em!important;font-weight:650!important;max-width:850px}
 body[data-page="workflow_audit_v4"] .audit-summary .lead{font-size:13px!important;line-height:1.75!important;max-width:720px}
-body[data-page="workflow_audit_v4"] .audit-brief{border-radius:28px!important;background:linear-gradient(160deg,#19201e,#26322e)!important;color:#f8f5ef!important}
+body[data-page="workflow_audit_v4"] .audit-brief{border-radius:28px!important;background:linear-gradient(160deg,#efede7,#efede7)!important;color:#f8f5ef!important}
 body[data-page="workflow_audit_v4"] .brief-price strong{font-size:58px!important;letter-spacing:-.06em!important}
 body[data-page="workflow_audit_v4"] .audit-band{border-radius:22px!important;overflow:hidden;background:rgba(251,248,241,.72)!important}
-body[data-page="workflow_audit_v4"] .section-heading h2{font-size:clamp(31px,4.2vw,48px)!important;line-height:1!important;letter-spacing:-.05em!important}
+body[data-page="workflow_audit_v4"] .section-heading h2{font-size:clamp(31px, 4.2vw, 40px)!important;line-height:1!important;letter-spacing:-.05em!important}
 body[data-page="workflow_audit_v4"] .deliverable-grid article{border-radius:22px!important;background:rgba(255,255,255,.70)!important;min-height:182px!important}
 body[data-page="workflow_audit_v4"] .process-grid article{border-radius:20px!important;background:rgba(255,255,255,.62)!important}
 body[data-page="workflow_audit_v4"] .audit-final{border-radius:30px!important;background:linear-gradient(125deg,#ebe4d8,#f8f5ee 57%,#dcebe5)!important}
@@ -175,7 +174,7 @@ body[data-page="workflow_audit_v4"] .office-footer{margin-top:28px;border-top-co
   body[data-page="workflow_audit_v4"] .workspace-shell{width:min(100% - 24px,1180px)}
   body[data-page="live_lab_v4"] .page-topline h1,
   body[data-page="product_router_v4"] .page-topline h1,
-  body[data-page="workflow_audit_v4"] .audit-summary h1{font-size:clamp(39px,12vw,58px)!important}
+  body[data-page="workflow_audit_v4"] .audit-summary h1{font-size:clamp(39px, 12vw, 40px)!important}
   body[data-page="live_lab_v4"] .recommend-body,
   body[data-page="product_router_v4"] .recommend-body{grid-template-columns:1fr!important;padding:22px!important}
   body[data-page="live_lab_v4"] .recommend-body .action-btn,

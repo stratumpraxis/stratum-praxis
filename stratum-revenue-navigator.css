@@ -20,7 +20,7 @@
 .rh-route-nav-kicker{
   margin:0 0 8px;
   color:#77817d;
-  font-size:9px;
+  font-size:11px;
   font-weight:850;
   letter-spacing:.14em;
   text-transform:uppercase;
@@ -28,7 +28,7 @@
 .rh-route-nav-head h2{
   margin:0;
   max-width:760px;
-  font-size:clamp(30px,4vw,48px);
+  font-size:clamp(30px, 4vw, 40px);
   line-height:.99;
   letter-spacing:-.052em;
   font-weight:625;
@@ -42,7 +42,7 @@
   line-height:1.7;
 }
 .rh-route-controls{display:flex;align-items:center;gap:8px;flex:0 0 auto}
-.rh-route-count{min-width:42px;text-align:center;color:#7d8581;font-size:9px;font-weight:800;letter-spacing:.08em}
+.rh-route-count{min-width:42px;text-align:center;color:#7d8581;font-size:11px;font-weight:800;letter-spacing:.08em}
 .rh-route-control{
   width:42px;height:42px;
   display:grid;place-items:center;
@@ -81,12 +81,12 @@
   box-shadow:0 12px 30px rgba(38,36,31,.045);
 }
 .rh-route-slide[data-category="product"],.rh-route-slide[data-category="revenue"]{
-  background:#1a201e;
-  color:#f7f5ef;
+  background:#efede7;
+  color:#101820;
   border-color:#1a201e;
 }
 .rh-route-slide-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.rh-route-slide-top span{font-size:9px;font-weight:850;color:#8a918e;letter-spacing:.12em}
+.rh-route-slide-top span{font-size:11px;font-weight:850;color:#8a918e;letter-spacing:.12em}
 .rh-route-slide-top small{
   padding:6px 8px;
   border-radius:999px;
@@ -114,13 +114,13 @@
   color:#1b201e;
   text-decoration:none;
 }
-.rh-route-slide[data-category="product"] .rh-route-links a,.rh-route-slide[data-category="revenue"] .rh-route-links a{border-color:rgba(255,255,255,.09);background:rgba(255,255,255,.055);color:#f5f3ed}
+.rh-route-slide[data-category="product"] .rh-route-links a,.rh-route-slide[data-category="revenue"] .rh-route-links a{border-color:rgba(16,24,32,.09);background:rgba(255,255,255,.055);color:#f5f3ed}
 .rh-route-links a:hover{border-color:rgba(70,132,109,.3)}
 .rh-route-links span{min-width:0}
-.rh-route-links b{display:block;font-size:10px;line-height:1.3}
-.rh-route-links small{display:block;margin-top:3px;color:#858c89;font-size:8px;line-height:1.35}
+.rh-route-links b{display:block;font-size:11px;line-height:1.3}
+.rh-route-links small{display:block;margin-top:3px;color:#858c89;font-size:11px;line-height:1.35}
 .rh-route-slide[data-category="product"] .rh-route-links small,.rh-route-slide[data-category="revenue"] .rh-route-links small{color:#97a39e}
-.rh-route-links em{flex:0 0 auto;font-style:normal;font-size:8px;font-weight:850;color:#567065}
+.rh-route-links em{flex:0 0 auto;font-style:normal;font-size:11px;font-weight:850;color:#567065}
 .rh-route-slide[data-category="product"] .rh-route-links em,.rh-route-slide[data-category="revenue"] .rh-route-links em{color:#b6d8cb}
 .rh-revenue-loop{
   display:grid;
@@ -144,9 +144,9 @@
   text-decoration:none;
 }
 .rh-revenue-loop a:last-child{border-right:0}
-.rh-revenue-loop a:not(:last-child)::after{content:"→";position:absolute;right:-7px;top:50%;z-index:2;transform:translateY(-50%);width:14px;height:18px;display:grid;place-items:center;background:#f4f0e8;color:#929895;font-size:9px}
+.rh-revenue-loop a:not(:last-child)::after{content:"→";position:absolute;right:-7px;top:50%;z-index:2;transform:translateY(-50%);width:14px;height:18px;display:grid;place-items:center;background:#f4f0e8;color:#929895;font-size:11px}
 .rh-revenue-loop small{color:#89908d;font-size:7px;font-weight:850;letter-spacing:.11em;text-transform:uppercase}
-.rh-revenue-loop strong{margin-top:5px;font-size:10px;line-height:1.3}
+.rh-revenue-loop strong{margin-top:5px;font-size:11px;line-height:1.3}
 @media(max-width:980px){
   .rh-route-slide{flex-basis:calc((100% - 12px)/2)}
   .rh-revenue-loop{grid-template-columns:1fr 1fr 1fr}
@@ -157,8 +157,8 @@
 @media(max-width:720px){
   .rh-route-navigator{margin-bottom:40px;padding:21px 17px;border-radius:25px}
   .rh-route-nav-head{align-items:flex-start;margin-bottom:15px}
-  .rh-route-nav-head h2{font-size:clamp(29px,9vw,41px)}
-  .rh-route-nav-lead{font-size:10px}
+  .rh-route-nav-head h2{font-size:clamp(29px, 9vw, 40px)}
+  .rh-route-nav-lead{font-size:11px}
   .rh-route-control{width:38px;height:38px}
   .rh-route-count{display:none}
   .rh-route-slide{flex-basis:88%;min-width:270px;min-height:340px;padding:20px}

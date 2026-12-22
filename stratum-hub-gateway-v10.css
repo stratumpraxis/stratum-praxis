@@ -8,7 +8,7 @@ body[data-page="stratum_revenue_home_v2"]{--hub-signal:#9dff66;--hub-cyan:#63e6d
 body[data-page="stratum_revenue_home_v2"] .rh-hero{min-height:min(690px,76vh)!important}
 body[data-page="stratum_revenue_home_v2"] .rh-hero::before{filter:drop-shadow(0 0 64px rgba(var(--px-accent-rgb),.14)) blur(.1px)!important}
 body[data-page="stratum_revenue_home_v2"] .rh-hero::after{opacity:.72!important}
-body[data-page="stratum_revenue_home_v2"] .rh-eyebrow{display:inline-flex!important;align-items:center!important;gap:8px!important;padding:7px 9px!important;border:1px solid rgba(255,255,255,.07)!important;border-radius:999px!important;background:rgba(255,255,255,.025)!important;color:#90a39d!important}
+body[data-page="stratum_revenue_home_v2"] .rh-eyebrow{display:inline-flex!important;align-items:center!important;gap:8px!important;padding:7px 9px!important;border:1px solid rgba(16,24,32,.07)!important;border-radius:999px!important;background:rgba(255,255,255,.025)!important;color:#90a39d!important}
 body[data-page="stratum_revenue_home_v2"] .rh-eyebrow i{width:5px!important;height:5px!important;background:var(--px-accent)!important;box-shadow:0 0 0 6px rgba(var(--px-accent-rgb),.07)!important}
 body[data-page="stratum_revenue_home_v2"] .rh-trustline{opacity:.82!important}
 

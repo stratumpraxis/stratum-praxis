@@ -5,15 +5,15 @@
 
 :root{
   --v8-bg:#020708;
-  --v8-panel:#071214;
-  --v8-panel-2:#0a1718;
-  --v8-ink:#f7fbf8;
-  --v8-muted:#81958f;
+  --v8-panel:#ffffff;
+  --v8-panel-2:#efede7;
+  --v8-ink:#101820;
+  --v8-muted:#55636c;
   --v8-lime:#98ff5c;
   --v8-cyan:#5de5d7;
-  --v8-gold:#efc96d;
+  --v8-gold:#7c5200;
   --v8-violet:#aaa1ff;
-  --v8-line:rgba(101,232,211,.14);
+  --v8-line:rgba(16,24,32,.12);
   --v8-soft:rgba(255,255,255,.035);
   --v8-ease:cubic-bezier(.2,.82,.22,1);
 }
@@ -43,7 +43,7 @@ body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-p
   padding:8px!important;
   border:1px solid var(--v8-line)!important;
   border-radius:20px!important;
-  background:linear-gradient(145deg,rgba(4,16,18,.78),rgba(2,9,11,.9))!important;
+  background:linear-gradient(145deg,rgba(239,237,231,0.78),rgba(239,237,231,0.9))!important;
 }
 body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-path-title"] .rh-step{
   min-width:0!important;
@@ -63,9 +63,8 @@ body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-p
 /* Professional escalation becomes a compact decision handoff. */
 body[data-page="stratum_revenue_home_v2"] .rh-audit-band{
   border:1px solid rgba(239,201,109,.18)!important;
-  background:
-    radial-gradient(circle at 86% 20%,rgba(239,201,109,.09),transparent 13rem),
-    linear-gradient(145deg,#081211,#061010)!important;
+  background:radial-gradient(circle at 86% 20%,rgba(239,201,109,.09),transparent 13rem),
+    linear-gradient(145deg,#efede7,#efede7)!important;
   overflow:hidden!important;
 }
 body[data-page="stratum_revenue_home_v2"] .rh-audit-band::before{
@@ -86,7 +85,7 @@ body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="post-audi
 body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="post-audit-loop-title"] .rh-step{
   border-radius:16px!important;
   border-color:rgba(255,255,255,.055)!important;
-  background:linear-gradient(150deg,rgba(255,255,255,.026),rgba(255,255,255,.01))!important;
+  background:linear-gradient(150deg,rgba(255,255,255,.026),rgba(16,24,32,.01))!important;
 }
 body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="post-audit-loop-title"] .rh-step:nth-child(1){border-color:rgba(93,229,215,.14)!important}
 body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="post-audit-loop-title"] .rh-step:nth-child(2){border-color:rgba(239,201,109,.14)!important}
@@ -188,13 +187,13 @@ body[data-page="stratum_revenue_home_v2"] :is(.rh-step,.rh-audit-band) a:active{
   }
   body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-path-title"] .rh-step::before{
     content:"";display:block;width:28px;height:28px;border-radius:9px;margin:10px 0 0;
-    border:1px solid rgba(255,255,255,.06);background:radial-gradient(circle at 50% 50%,rgba(93,229,215,.48) 0 2px,transparent 3px),rgba(255,255,255,.02);
+    border:1px solid rgba(16,24,32,.06);background:radial-gradient(circle at 50% 50%,rgba(93,229,215,.48) 0 2px,transparent 3px),rgba(16,24,32,.02);
   }
   body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-path-title"] .rh-step:nth-child(2)::before{background:radial-gradient(circle at 50% 50%,rgba(152,255,92,.65) 0 2px,transparent 3px),rgba(152,255,92,.035)}
   body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-path-title"] .rh-step:nth-child(3)::before{background:radial-gradient(circle at 50% 50%,rgba(239,201,109,.65) 0 2px,transparent 3px),rgba(239,201,109,.03)}
   body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-path-title"] .rh-step>a{
     margin-top:auto!important;min-height:36px!important;padding:0 8px!important;border-radius:10px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;font-size:0!important;
-    background:rgba(255,255,255,.028)!important;border:1px solid rgba(255,255,255,.05)!important;
+    background:rgba(255,255,255,.028)!important;border:1px solid rgba(16,24,32,.05)!important;
   }
   body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-path-title"] .rh-step>a span{font-size:0!important}
   html[lang="en"] body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-path-title"] .rh-step:nth-child(1)>a span::after{content:"Start"}
@@ -207,7 +206,7 @@ body[data-page="stratum_revenue_home_v2"] :is(.rh-step,.rh-audit-band) a:active{
   html[lang="es"] body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-path-title"] .rh-step:nth-child(2)>a span::after{content:"Comprar"}
   html[lang="es"] body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-path-title"] .rh-step:nth-child(3)>a span::after{content:"Ver"}
   body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-path-title"] .rh-step>a span::after{
-    font-size:8px!important;color:#dce8e3!important;font-weight:820!important;
+    font-size:11px!important;color:#dce8e3!important;font-weight:820!important;
   }
   body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="revenue-path-title"] .rh-step>a>b{font-size:11px!important}
 
@@ -277,8 +276,8 @@ body[data-page="stratum_revenue_home_v2"] :is(.rh-step,.rh-audit-band) a:active{
     margin-top:auto!important;min-height:32px!important;padding:0 7px!important;border-radius:9px!important;font-size:0!important;display:flex!important;align-items:center!important;justify-content:space-between!important;
   }
   body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="post-audit-loop-title"] .rh-step>a span{font-size:0!important}
-  body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="post-audit-loop-title"] .rh-step>a span>b{font-size:8px!important}
-  body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="post-audit-loop-title"] .rh-step>a>b{font-size:10px!important}
+  body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="post-audit-loop-title"] .rh-step>a span>b{font-size:11px!important}
+  body[data-page="stratum_revenue_home_v2"] .rh-section[aria-labelledby="post-audit-loop-title"] .rh-step>a>b{font-size:11px!important}
 
   /* Deliverables: recognition > recall, compact scan grid. */
   body[data-page="stratum_revenue_home_v2"] .rh-deliverables{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}
