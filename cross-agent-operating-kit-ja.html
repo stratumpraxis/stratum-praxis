@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja">
-<head>
+<head><script>(function(){try{var d=document.documentElement,t=localStorage.getItem('sp-theme')||'dark',m=localStorage.getItem('sp-motion');if(!m)m=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)?'still':'dynamic';d.setAttribute('data-theme',t);d.setAttribute('data-motion',m);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cross-Agent Operating Kit Personal | 複数AI運用の引き継ぎ・Human Gate・Evidenceを実装</title>
@@ -9,7 +9,7 @@
 <script defer src="/scos-analytics.js"></script>
 <script defer src="/cross-agent-attribution.js"></script>
 <style>
-:root{--b:#f7f5f1;--p:#101722;--l:#263248;--t:#f5f7fb;--m:#a9b3c2;--c:#70d9ff}*{box-sizing:border-box}body{margin:0;background:#f7f5f1;color:var(--t);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}.w{width:min(900px,calc(100% - 32px));margin:auto}.hero{padding:72px 0 46px}.ey{font-size:11px;letter-spacing:.14em;color:var(--c);font-weight:800}.hero h1{font-size:clamp(36px, 7vw, 40px);line-height:1.08;letter-spacing:-.035em;margin:.25em 0}.lead{font-size:19px;color:var(--m)}.btn{display:inline-flex;min-height:54px;align-items:center;justify-content:center;padding:0 22px;border-radius:12px;text-decoration:none;font-weight:900;background:#f4f7fb;color:#08101a;margin:18px 0}.fine{font-size:12px;color:#8995a6}.section{padding:44px 0;border-top:1px solid #182234}.section h2{font-size:clamp(28px, 5vw, 40px);line-height:1.15}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.card{border:1px solid var(--l);border-radius:18px;background:#efede7;padding:20px}.card b{display:block;margin-bottom:6px}.muted{color:var(--m)}.box{border:1px solid #3a4c68;border-radius:22px;padding:24px;background:#efede7;}.price{font-size:48px;font-weight:900;line-height:1}.check{padding-left:22px}.check li{margin:8px 0}@media(max-width:680px){.grid{grid-template-columns:1fr}.hero{padding-top:48px}}
+:root{--b:#070c16;--p:#e5ebf3;--l:#dde3ed;--t:#090e1a;--m:#151c2b;--c:#002e3f}*{box-sizing:border-box}body{margin:0;background:#070c16;color:var(--t);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}.w{width:min(900px,calc(100% - 32px));margin:auto}.hero{padding:72px 0 46px}.ey{font-size:11px;letter-spacing:.14em;color:var(--c);font-weight:800}.hero h1{font-size:clamp(36px, 7vw, 40px);line-height:1.08;letter-spacing:-.035em;margin:.25em 0}.lead{font-size:19px;color:var(--m)}.btn{display:inline-flex;min-height:54px;align-items:center;justify-content:center;padding:0 22px;border-radius:12px;text-decoration:none;font-weight:900;background:#08101a;color:#e5edf7;margin:18px 0}.fine{font-size:12px;color:#8995a6}.section{padding:44px 0;border-top:1px solid #182234}.section h2{font-size:clamp(28px, 5vw, 40px);line-height:1.15}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.card{border:1px solid var(--l);border-radius:18px;background:#0a111f;padding:20px}.card b{display:block;margin-bottom:6px}.muted{color:var(--m)}.box{border:1px solid #3a4c68;border-radius:22px;padding:24px;background:#0a111f;}.price{font-size:48px;font-weight:900;line-height:1}.check{padding-left:22px}.check li{margin:8px 0}@media(max-width:680px){.grid{grid-template-columns:1fr}.hero{padding-top:48px}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QXTYRB4TWY"></script>
@@ -19,7 +19,7 @@
   gtag('js', new Date());
   gtag('config', 'G-QXTYRB4TWY');
 </script>
-</head>
+<link rel="stylesheet" href="/sp-theme.css?v=20261222n1"><script src="/sp-theme.js?v=20261222n1" defer></script></head>
 <body data-funnel="cross_agent_operating_kit">
 <main class="w">
 <section class="hero">

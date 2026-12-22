@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="ja">
-<head>
+<head><script>(function(){try{var d=document.documentElement,t=localStorage.getItem('sp-theme')||'dark',m=localStorage.getItem('sp-motion');if(!m)m=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)?'still':'dynamic';d.setAttribute('data-theme',t);d.setAttribute('data-motion',m);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AI偏差値診断（AI活用スコア）— 支出・組み込み・選定の3軸で測る15問 | Stratum Praxis</title>
 <meta name="description" content="無料・登録不要の自己点検ツール。AIに払いすぎていないか、使いこなせているかを、支出の見える化／業務への組み込み／選定と検証の3軸・15問（約3分）で測り、AI活用スコア（平均50・偏差値方式）で表示します。回答は端末内で処理され、送信・保存されません。">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#f7f5f1">
+<meta name="theme-color" content="#070c16">
 <link rel="canonical" href="https://stratumpraxis.com/ai-hensachi.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI偏差値診断（AI活用スコア）— 3軸で測る15問">
@@ -25,7 +25,7 @@
 .hz-opts label{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line,#2a3b47);border-radius:999px;padding:.35rem.8rem;cursor:pointer;font-size:.9rem}
 .hz-opts input{accent-color:#3ecf8e}
 .hz-opts label:has(input:checked){border-color:#3ecf8e;font-weight:700}
-.hz-q.missing{border-color:#e74c3c}
+.hz-q.missing{border-color:#7d1a0f}
 .hz-progress{font-size:.9rem;margin:.8rem 0}
 .hz-bar{height:8px;border:1px solid var(--line,#2a3b47);border-radius:999px;overflow:hidden}
 .hz-bar i{display:block;height:100%;background:#3ecf8e;width:0;transition:width.3s ease}
@@ -37,7 +37,7 @@
 .hz-axisbox{border:1px solid var(--line,#2a3b47);border-radius:.6rem;padding:.8rem}
 .hz-axisbox.hz-axisval{font-size:1.6rem;font-weight:800;font-variant-numeric:tabular-nums}
 .hz-axisbar{height:6px;border-radius:999px;background:rgba(127,127,127,.25);margin-top:.4rem;overflow:hidden}
-.hz-axisbar i{display:block;height:100%;background:#5aa9e6;}
+.hz-axisbar i{display:block;height:100%;background:#062843;}
 .hz-cardimg{max-width:100%;height:auto;border:1px solid var(--line,#2a3b47);border-radius:.6rem;margin:1rem 0}
 .hz-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0}
 .hz-actions.btn{cursor:pointer}
@@ -45,7 +45,7 @@
 .hz-marker{animation:hz-drop.9s cubic-bezier(.2,.8,.3,1).2s both}
 @media (prefers-reduced-motion: reduce){.hz-marker{animation:none}.hz-bar i{transition:none}}
 </style>
-</head>
+<link rel="stylesheet" href="/sp-theme.css?v=20261222n1"><script src="/sp-theme.js?v=20261222n1" defer></script></head>
 <body data-page="ai-hensachi">
 <header class="site-head">
 <a class="brand" href="/" aria-label="Stratum Praxis home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-copy"><strong>Stratum Praxis</strong><small>Decision Intelligence</small></span></a>
@@ -239,28 +239,28 @@ if(line) lines.push(line); return lines;
 var lastResult=null;
 function drawCard(r){
 var cv=document.getElementById('hz-canvas'), ctx=cv.getContext('2d');
-ctx.fillStyle='#071016'; ctx.fillRect(0,0,1200,630);
-ctx.fillStyle='#3ecf8e'; ctx.fillRect(0,0,1200,10);
-ctx.fillStyle='#9fb4c0'; ctx.font='600 26px sans-serif'; ctx.fillText('AI偏差値診断（AI活用スコア） · Stratum Praxis',56,72);
-ctx.fillStyle='#ffffff'; ctx.font='800 190px sans-serif'; ctx.fillText(String(r.score),56,290);
-ctx.font='700 44px sans-serif'; ctx.fillStyle='#e6c85a'; ctx.fillText(r.band.name,330,205);
-ctx.font='400 28px sans-serif'; ctx.fillStyle='#cfe0ea';
+ctx.fillstyle='#071016'; ctx.fillRect(0,0,1200,630);
+ctx.fillstyle='#3ecf8e'; ctx.fillRect(0,0,1200,10);
+ctx.fillstyle='#9fb4c0'; ctx.font='600 26px sans-serif'; ctx.fillText('AI偏差値診断（AI活用スコア） · Stratum Praxis',56,72);
+ctx.fillstyle='#ffffff'; ctx.font='800 190px sans-serif'; ctx.fillText(String(r.score),56,290);
+ctx.font='700 44px sans-serif'; ctx.fillstyle='#e6c85a'; ctx.fillText(r.band.name,330,205);
+ctx.font='400 28px sans-serif'; ctx.fillstyle='#cfe0ea';
 ctx.fillText('モデル上の割合：このスコア帯は '+r.band.share,330,262);
 // curve mini
 var ox=56, oy=470, ow=520, oh=110;
-ctx.strokeStyle='#3ecf8e'; ctx.fillStyle='rgba(62,207,142,.18)'; ctx.beginPath();
+ctx.strokestyle='#3ecf8e'; ctx.fillstyle='rgba(62,207,142,.18)'; ctx.beginPath();
 for(var x=15;x<=85;x+=1){ var px=ox+(x-15)/70*ow, py=oy-(pdf(x)/pdf(50))*oh; if(x===15) ctx.moveTo(px,oy); else ctx.lineTo(px,py);}
 ctx.lineTo(ox+ow,oy); ctx.lineTo(ox,oy); ctx.closePath(); ctx.fill(); ctx.stroke();
 var mx=ox+(r.score-15)/70*ow;
-ctx.strokeStyle='#e6c85a'; ctx.lineWidth=4; ctx.beginPath(); ctx.moveTo(mx,oy-oh-24); ctx.lineTo(mx,oy); ctx.stroke();
-ctx.fillStyle='#e6c85a'; ctx.beginPath(); ctx.arc(mx,oy-oh-24,8,0,7); ctx.fill();
+ctx.strokestyle='#e6c85a'; ctx.lineWidth=4; ctx.beginPath(); ctx.moveTo(mx,oy-oh-24); ctx.lineTo(mx,oy); ctx.stroke();
+ctx.fillstyle='#e6c85a'; ctx.beginPath(); ctx.arc(mx,oy-oh-24,8,0,7); ctx.fill();
 // axis scores + strongest line
-ctx.fillStyle='#ffffff'; ctx.font='700 30px sans-serif';
+ctx.fillstyle='#ffffff'; ctx.font='700 30px sans-serif';
 ctx.fillText('A 支出 '+r.ax.a+'　B 組み込み '+r.ax.b+'　C 選定 '+r.ax.c,620,420);
-ctx.font='400 27px sans-serif'; ctx.fillStyle='#cfe0ea';
+ctx.font='400 27px sans-serif'; ctx.fillstyle='#cfe0ea';
 var lines=wrapText(ctx,r.strongShort,524);
 lines.slice(0,4).forEach(function(ln,i){ ctx.fillText(ln,620,470+i*38);});
-ctx.font='400 22px sans-serif'; ctx.fillStyle='#8fa5b3';
+ctx.font='400 22px sans-serif'; ctx.fillstyle='#8fa5b3';
 ctx.fillText('※モデルスコアです。実際の利用者全体の統計ではありません。',56,592);
 document.getElementById('hz-cardimg').src=cv.toDataURL('image/png');
 }
