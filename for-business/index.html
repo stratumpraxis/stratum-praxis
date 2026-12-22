@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="ja">
-<head>
+<head><script>(function(){try{var d=document.documentElement,t=localStorage.getItem('sp-theme')||'dark',m=localStorage.getItem('sp-motion');if(!m)m=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)?'still':'dynamic';d.setAttribute('data-theme',t);d.setAttribute('data-motion',m);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>Stratum Praxis for Business | AI導入前の業務・費用判断</title>
   <meta name="description" content="AIや自動化を増やす前に、どの業務をどこまで改善すべきかを整理するStratum PraxisのB2B向け紹介ページ。無料診断、成果物サンプル、固定範囲のWorkflow Auditを確認できます。">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="theme-color" content="#f7f5f1">
+  <meta name="theme-color" content="#070c16">
   <link rel="canonical" href="https://stratumpraxis.com/for-business/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Stratum Praxis for Business">
@@ -24,17 +24,16 @@
   </script>
   <style>
     :root{
-      --bg:#f7f5f1;--panel:#ffffff;--panel2:#efede7;--line:#244239;--text:#101820;
-      --muted:#55636c;--soft:#d6ddd8;--accent:#0b6e57;--accent2:#0b6e57;--paper:#f5f1e8;
-      --ink:#10201b;--inkmuted:#55636c;--shadow:0 24px 70px rgba(0,0,0,.22)
-    }
+      --bg:#070c16;--panel:#0d1524;--panel2:#0a111f;--line:#244239;--text:#e9eff8;
+      --muted:#8b9cb8;--soft:#101520;--accent:#1fe0ae;--accent2:#1fe0ae;--paper:#1c170a;
+      --ink:#e6f3ef;--inkmuted:#8b9cb8;--shadow:0 24px 70px rgba(0,0,0,.22)}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
     body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP",sans-serif;line-height:1.6}
     a{color:inherit;text-decoration:none}
     button{font:inherit}
     .shell{width:min(1160px,calc(100% - 40px));margin:0 auto}
-    .topbar{position:sticky;top:0;z-index:20;background:rgba(239,237,231,0.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(16,24,32,.07)}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(10,17,31,0.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(170,195,240,.07)}
     .topbar-inner{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
     .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.04em}
     .brand-mark{width:28px;height:28px;border:1px solid var(--accent2);border-radius:8px;display:grid;place-items:center;color:var(--accent)}
@@ -50,8 +49,8 @@
     .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
     .btn{display:inline-flex;align-items:center;justify-content:space-between;gap:20px;min-height:52px;padding:0 20px;border:1px solid var(--line);border-radius:12px;font-weight:800;transition:.18s ease}
     .btn:hover{transform:translateY(-1px);border-color:var(--accent2)}
-    .btn.primary{background:var(--accent);color:#0b1713;border-color:var(--accent)}
-    .btn.secondary{background:rgba(16,24,32,.04);}
+    .btn.primary{background:var(--accent);color:#e8f4f0;border-color:var(--accent)}
+    .btn.secondary{background:rgba(170,195,240,.04);}
     .trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
     .chip{border:1px solid var(--line);color:var(--muted);padding:7px 10px;border-radius:999px;font-size:12px}
     .hero-card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:var(--shadow)}
@@ -63,18 +62,18 @@
     .section{padding:60px 0;border-top:1px solid rgba(16,32,27,.12)}
     .section:first-child{border-top:0;padding-top:0}
     .section-head{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:28px}
-    .eyebrow{margin:0 0 8px;color:#356658;font-weight:850;font-size:12px;letter-spacing:.14em}
+    .eyebrow{margin:0 0 8px;color:#d6eae4;font-weight:850;font-size:12px;letter-spacing:.14em}
     .section h2{margin:0;font-size:clamp(30px, 4vw, 40px);line-height:1.08;letter-spacing:-.035em}
     .section-head>p{margin:0;color:var(--inkmuted);font-size:17px}
     .signal-grid,.proof-grid,.deliver-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-    .card{border:1px solid rgba(16,32,27,.13);background:#fffdf8;border-radius:16px;padding:22px}
-    .card .num{font-size:12px;font-weight:900;color:#497a6d;letter-spacing:.12em}
+    .card{border:1px solid rgba(16,32,27,.13);background:#0d1524;border-radius:16px;padding:22px}
+    .card .num{font-size:12px;font-weight:900;color:#d2e4df;letter-spacing:.12em}
     .card h3{font-size:20px;line-height:1.25;margin:12px 0 8px}
     .card p{color:var(--inkmuted);margin:0}
     .proof-card{display:flex;flex-direction:column;min-height:235px}
-    .proof-card .tag{display:inline-flex;align-self:flex-start;background:#eaf4ef;color:#315e52;border-radius:999px;padding:5px 9px;font-size:11px;font-weight:850;letter-spacing:.08em}
-    .proof-card a{margin-top:auto;padding-top:18px;color:#163f34;font-weight:900}
-    .audit-band{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px;background:#efede7;color:var(--text);border-radius:22px;padding:30px;margin-top:16px}
+    .proof-card .tag{display:inline-flex;align-self:flex-start;background:#0c1a13;color:#d8ebe5;border-radius:999px;padding:5px 9px;font-size:11px;font-weight:850;letter-spacing:.08em}
+    .proof-card a{margin-top:auto;padding-top:18px;color:#ddf3ed;font-weight:900}
+    .audit-band{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px;background:#0a111f;color:var(--text);border-radius:22px;padding:30px;margin-top:16px}
     .price{font-size:64px;font-weight:900;line-height:1}
     .price small{font-size:13px;color:var(--muted);display:block;margin-top:9px;font-weight:700}
     .audit-band p{color:var(--muted)}
@@ -84,7 +83,7 @@
     .deliver span{font-size:12px;color:var(--muted)}
     .boundary{display:grid;grid-template-columns:1fr 1fr;gap:14px}
     .boundary .card ul{padding-left:18px;margin:14px 0 0;color:var(--inkmuted)}
-    .shared-note{margin-top:26px;border:1px solid #c9d9d3;background:#eef5f2;border-radius:16px;padding:20px}
+    .shared-note{margin-top:26px;border:1px solid #263044;background:#0d1813;border-radius:16px;padding:20px}
     .shared-note b{display:block;margin-bottom:5px}
     .final{background:var(--bg);color:var(--text);padding:74px 0}
     .final-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center}
@@ -136,7 +135,7 @@
       footer{padding:22px 0}
     }
   </style>
-</head>
+<link rel="stylesheet" href="/sp-theme.css?v=20261222n1"><script src="/sp-theme.js?v=20261222n1" defer></script></head>
 <body data-page="for_business_intro_v1" data-funnel="outbound_b2b_intro">
 <header class="topbar">
   <div class="shell topbar-inner">
