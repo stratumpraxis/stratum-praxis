@@ -1,0 +1,10 @@
+{
+  "brand": "Stratum",
+  "content_id": "stratum-bluesky-akh-bluesky-20261223",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "text": "Three careful pastes, three 401s. Every key that worked used Bearer; that service wanted its own header. When an error repeats exactly, suspect the mechanism, not the human.",
+  "cta": "The Agent Key Handover",
+  "destination": "https://stratumpraxis.gumroad.com/l/agent-key-handover?utm_source=bluesky&utm_campaign=1223-key",
+  "status": "QUEUED"
+}
