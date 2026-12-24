@@ -1,0 +1,15 @@
+{
+  "brand": "Stratum",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "platform_accepted": true,
+  "account_verified": true,
+  "post_id": "at://did:plc:helrocueswayw2lqbo5zqm4p/app.bsky.feed.post/3n5fq54kypd22",
+  "cid": "bafyreiccdo4lioiklyhp55vmnaqip3mtw5nbwj63eusitei4virl2ies6m",
+  "public_url": "https://bsky.app/profile/stratumpraxis.bsky.social/post/3n5fq54kypd22",
+  "destination": "https://stratumpraxis.gumroad.com/l/24h-operation-audit-jp?utm_source=bluesky&utm_medium=social&utm_campaign=24h-audit-14d&utm_content=bsky-01",
+  "content_id": "stratum-bluesky-24h-audit-bluesky-01",
+  "media_type": "text",
+  "video_bytes": null,
+  "published_at": "2026-12-24T09:06:33.943Z"
+}
