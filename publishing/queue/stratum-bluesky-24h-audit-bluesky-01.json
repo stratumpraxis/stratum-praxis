@@ -1,0 +1,10 @@
+{
+  "brand": "Stratum",
+  "content_id": "stratum-bluesky-24h-audit-bluesky-01",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "text": "12月の新規支払いは0件で、定期枠は毎日緑でした。\n\n4つの事業×6工程=24マスを実物で測ったら、無人は13マス、公開は4つとも半分。収集は547件回っているのに、静的HTMLの数字は仕組み上ぜったいに更新されず、検索には0件に見えていました。\n\n監査シートと実測記録を束にしました。",
+  "cta": "実測記録",
+  "destination": "https://stratumpraxis.gumroad.com/l/24h-operation-audit-jp?utm_source=bluesky&utm_medium=social&utm_campaign=24h-audit-14d&utm_content=bsky-01",
+  "status": "QUEUED"
+}
