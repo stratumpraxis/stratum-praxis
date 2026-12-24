@@ -15,7 +15,7 @@ const C={
   openFree:'Open free tool',actionWorkflowAudit:'Run the free Workflow Diagnostic',actionSpendAudit:'See the $39 Decision Kit',actionRouteMap:'Review the route map',previewK:'OUTPUT PREVIEW',previewTitle:'See the artifact before you pay.',previewNote:'A paid layer should buy a concrete decision artifact, not more browsing. The free scan stops at a signal; the $39 Decision Kit turns it into a scored decision register and a 30-day action plan.',
   previewTabs:['Summary','Decision map','30-day actions'],
   pathK:'FREE FIRST',pathTitle:'Free, then $29 or $39 — by decision.',pathNote:'Nothing here needs a call or a booking. Buy the kit that matches the decision in front of you, or buy nothing yet.',
-  tier1:'Free evidence',tier1p:'Calculators and diagnostics that can legitimately end with no purchase.',tier2:'Team Mini Readiness Audit',tier2p:'For one case only: you are about to give Google Workspace agents their own accounts. If that is not on your roadmap, skip it.',tier3:'Decision Kit',tier3p:'A reusable system for teams that can make the spend decision internally.',
+  tier1:'Free evidence',tier1p:'Calculators and diagnostics that can legitimately end with no purchase.',tier2:'Team Mini Readiness Audit',tier2p:'For one case only: you are about to give Google Workspace agents their own accounts. If that is not on your roadmap, skip it. Checkout is via Gumroad; from Japan the total is about ¥5,190 including consumption tax.',tier3:'Decision Kit',tier3p:'A reusable system for teams that can make the spend decision internally.',
   cta1:'Open free tools',cta2:'Get the $29 worksheet',cta3:'Buy $39 kit',
   finalTitle:'Do not buy more AI until the next dollar has a job.',finalText:'Start with evidence. Escalate only when the signal is strong enough.',finalCta:'Run the free scan',
   previewSummary:'Decision summary',previewSummaryP:'One-page management view with the issue, evidence and recommended next step.',
@@ -36,7 +36,7 @@ const C={
   openFree:'無料ツールを開く',actionWorkflowAudit:'無料Workflow診断を使う',actionSpendAudit:'$39 Decision Kitを見る',actionRouteMap:'最適ルートを確認',previewK:'成果物プレビュー',previewTitle:'払う前に、届くものを見る。',previewNote:'Paid Layerで買うのは「説明」ではなく、具体的なDecision Artifactです。無料スキャンはSignalまで。$39 Decision Kitは、それをスコア付きの判断記録と30日アクションプランに変えます。',
   previewTabs:['要約','判断マップ','30日アクション'],
   pathK:'まず無料',pathTitle:'無料の次は、判断で $29 か $39。',pathNote:'通話も予約も要りません。目の前の判断に合う道具だけを買うか、まだ何も買わなくて大丈夫です。',
-  tier1:'無料Evidence',tier1p:'Calculatorと診断。購入せず終了しても正解です。',tier2:'Team Mini Readiness Audit',tier2p:'対象は1つだけ。Google WorkspaceのAgentに専用アカウントを持たせる直前です。予定がなければ飛ばしてください。',tier3:'Decision Kit',tier3p:'支出の判断を社内でできるチーム向けの、再利用可能な仕組み。',
+  tier1:'無料Evidence',tier1p:'Calculatorと診断。購入せず終了しても正解です。',tier2:'Team Mini Readiness Audit',tier2p:'対象は1つだけ。Google WorkspaceのAgentに専用アカウントを持たせる直前です。予定がなければ飛ばしてください。決済はGumroad経由で、日本からの総額は消費税込みで約¥5,190です。',tier3:'Decision Kit',tier3p:'支出の判断を社内でできるチーム向けの、再利用可能な仕組み。',
   cta1:'無料ツールを開く',cta2:'$29 ワークシートを見る',cta3:'$39 Kitを購入',
   finalTitle:'次の1ドルの役割が分かるまで、AIを増やさない。',finalText:'Evidenceから始め、Signalが十分な時だけ深く進みます。',finalCta:'無料スキャンを始める',
   previewSummary:'Decision Summary',previewSummaryP:'課題・Evidence・推奨Next Stepを1ページで確認。',
@@ -57,7 +57,7 @@ const C={
   openFree:'Abrir herramienta gratis',actionWorkflowAudit:'Diagnóstico de workflow gratis',actionSpendAudit:'Ver el Decision Kit de $39',actionRouteMap:'Revisar rutas',previewK:'VISTA DEL RESULTADO',previewTitle:'Mira el artefacto antes de pagar.',previewNote:'La capa pagada compra una decisión concreta, no más navegación. El análisis gratis llega hasta una señal; el Decision Kit de $39 la convierte en un registro de decisiones puntuado y un plan de acción de 30 días.',
   previewTabs:['Resumen','Mapa','30 días'],
   pathK:'GRATIS PRIMERO',pathTitle:'Gratis; luego $29 o $39, según la decisión.',pathNote:'Nada aquí requiere una llamada ni una reserva. Compra la herramienta que encaje con tu decisión, o no compres nada todavía.',
-  tier1:'Evidencia gratis',tier1p:'Calculadoras y diagnósticos que pueden terminar sin compra.',tier2:'Team Mini Readiness Audit',tier2p:'Solo para un caso: estás a punto de dar cuentas propias a agentes de Google Workspace. Si no está en tu plan, sáltalo.',tier3:'Decision Kit',tier3p:'Sistema reutilizable para equipos que deciden el gasto internamente.',
+  tier1:'Evidencia gratis',tier1p:'Calculadoras y diagnósticos que pueden terminar sin compra.',tier2:'Team Mini Readiness Audit',tier2p:'Solo para un caso: estás a punto de dar cuentas propias a agentes de Google Workspace. Si no está en tu plan, sáltalo. El pago es vía Gumroad; desde Japón el total es de unos ¥5.190 con el impuesto al consumo incluido.',tier3:'Decision Kit',tier3p:'Sistema reutilizable para equipos que deciden el gasto internamente.',
   cta1:'Abrir herramientas gratis',cta2:'Ver la hoja de $29',cta3:'Comprar kit $39',
   finalTitle:'No compres más AI hasta que el próximo dólar tenga un trabajo.',finalText:'Empieza con evidencia y profundiza solo cuando la señal lo justifique.',finalCta:'Iniciar análisis gratis',
   previewSummary:'Resumen de decisión',previewSummaryP:'Problema, evidencia y siguiente paso en una sola vista.',
@@ -132,6 +132,17 @@ function paintResult({spend,idle,hours,score}){
   actions.appendChild(buy);
  }
  if(buy){buy.hidden=!(score>=32&&score<65&&spend>0&&idle>0);buy.style.display=buy.hidden?'none':'';buy.textContent=lang==='ja'?'支出判断キットを$39で購入 ↗':lang==='es'?'Comprar kit de decisión · $39 ↗':'Buy Spend Decision Kit · $39 ↗';}
+ let tm=$('#signal-team-mini');
+ if(actions&&!tm){
+  tm=document.createElement('a');
+  tm.id='signal-team-mini';tm.className='btn ghost';
+  tm.href='https://stratumpraxis.gumroad.com/l/team-mini-readiness-audit';
+  tm.target='_blank';tm.rel='noopener noreferrer';
+  tm.dataset.product='team_mini_readiness_audit';
+  tm.dataset.analyticsId='home_signal_team_mini_29';
+  actions.appendChild(tm);
+ }
+ if(tm){const show=score>=32&&score<65&&spend>0&&idle>0;tm.hidden=!show;tm.style.display=show?'':'none';tm.textContent=lang==='ja'?'Agentに専用アカウントを持たせる判断なら $29 Team Mini ↗':lang==='es'?'¿Cuentas propias para agentes? Team Mini · $29 ↗':'Giving agents their own accounts? Team Mini · $29 ↗';}
 }
 function calc(){
  const r=computeSignal();calculated=true;paintResult(r);
