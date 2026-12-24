@@ -1,0 +1,10 @@
+{
+  "brand": "GWR",
+  "content_id": "stratum-bluesky-gwr-checker-bluesky-01",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "text": "海外求人の文章を貼ると、日本から応募できるかを根拠の一文つきで判定する無料ツールを置きました。登録なしで、貼った文章は端末の外に出ません。\n\n「worldwide」と書いてあっても、最後に米国在住必須とある求人は珍しくないので、その場合は制限を優先して両方見せます。",
+  "cta": "無料ツール",
+  "destination": "https://stratumpraxis.com/japan-remote-check/?utm_source=bluesky&utm_medium=social&utm_campaign=gwr-checker-14d&utm_content=bsky-01",
+  "status": "QUEUED"
+}
