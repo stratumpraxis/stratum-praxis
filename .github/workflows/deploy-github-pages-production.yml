@@ -183,7 +183,7 @@ jobs:
           test -s _site/CNAME
           test "$(tr -d '\r\n' < _site/CNAME)" = 'stratumpraxis.com'
           grep -Fq 'AI & SaaS Spend Audit & Renewal Decision | Stratum Praxis' _site/ai-saas-spend.html
-          grep -Fq 'https://buy.stripe.com/cNi00kgfq7j5ewUfkf6Zy06' _site/ai-saas-spend-decision-kit.html
+          grep -Fq 'https://buy.stripe.com/14AbJ2aV61YLewU9ZV6Zy10' _site/ai-saas-spend-decision-kit.html
           grep -Fq 'Sitemap: https://stratumpraxis.com/sitemap.xml' _site/robots.txt
           test "$(cat _site/e1db803787a56bb5ab5c1e61aa0cdbfd.txt)" = 'e1db803787a56bb5ab5c1e61aa0cdbfd'
 
