@@ -3,90 +3,95 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>備蓄・消費期限管理｜OrdLume Home Readiness Utility</title>
+<title>備蓄・消費期限リスト｜OrdLume</title>
 <meta name="description" content="無料・登録不要。家庭の備蓄品チェックリストと消費期限の記録を、この端末の中だけで管理できるツール。農林水産省の食品ストックガイドを基準にした初期リスト付き。">
 <link rel="canonical" href="https://stratumpraxis.com/ordlume-tools/stockpile/">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#176b4a">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="備蓄・消費期限管理｜OrdLume">
+<meta property="og:title" content="備蓄・消費期限リスト｜OrdLume">
 <meta property="og:description" content="備蓄品のチェックと消費期限の見える化を、端末内保存だけで。無料・登録不要。">
 <meta property="og:url" content="https://stratumpraxis.com/ordlume-tools/stockpile/">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"備蓄・消費期限管理","alternateName":"Stockpile & Expiry Manager","url":"https://stratumpraxis.com/ordlume-tools/stockpile/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","inLanguage":"ja","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"description":"家庭の備蓄品チェックリスト、消費期限の記録と接近・期限切れ表示、不足リストの印刷に対応する無料ツール。データは端末内にのみ保存されます。","featureList":["カテゴリ別 備蓄チェックリスト","消費期限の記録と接近・期限切れ表示","世帯人数に合わせた目安量の自動計算","端末内保存（サーバー送信なし）","不足リストの印刷"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"備蓄・消費期限リスト","url":"https://stratumpraxis.com/ordlume-tools/stockpile/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","inLanguage":"ja","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"description":"家庭の備蓄品チェックリスト、消費期限の記録と接近・期限切れ表示、不足リストの印刷に対応する無料ツール。データは端末内にのみ保存されます。","featureList":["カテゴリ別 備蓄チェックリスト","消費期限の記録と接近・期限切れ表示","世帯人数に合わせた目安量の自動計算","端末内保存（サーバー送信なし）","不足リストの印刷"]}</script>
 <style>
-/* OrdLume Stockpile Manager — civic, calm, action-first (readiness-v2 系トークンに準拠) */
-:root{--bg:#f1f0e9;--paper:#fbfaf5;--card:#fff;--ink:#10221d;--muted:#697872;--green:#176b4a;--green2:#0e563a;--mint:#dcece2;--line:rgba(16,34,29,.12);--amber:#b97a1d;--amberSoft:#fdf3e0;--red:#b3352c;--redSoft:#fbeae8;--okSoft:#edf6f0;--shadow:0 18px 50px rgba(31,55,45,.09);--radius:18px}
+/* OrdLume Stockpile List — civic green, flat. 2026-12-27 redesign:
+   no box-shadow, divider lines + left status bar, color+text status chips, tabular numbers. */
+:root{--bg:#f6f7f2;--paper:#fbfaf5;--card:#fff;--ink:#16221c;--muted:#52635a;--green:#176b4a;--green2:#0e563a;--mint:#e2efe6;--line:rgba(22,34,28,.14);--amber:#9a5b13;--amberSoft:#fdf3e7;--red:#9e2a2b;--redSoft:#fdecec;--radius:16px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:linear-gradient(180deg,#f8f7f1 0,#f0f0e9 62%,#e8ece7 100%);color:var(--ink);font-family:Inter,"Noto Sans JP",ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
-.wrap{max-width:940px;margin:auto;padding:0 18px 90px}
-.top{height:70px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:-.01em}
-.logo{width:38px;height:38px;border-radius:50%;background:var(--ink);display:grid;place-items:center;flex:none}
-.logo svg{width:22px;height:22px}
-.tag{font-size:11px;color:var(--muted);font-weight:700}
-.back{color:var(--green);text-decoration:none;font-weight:900;font-size:13px;white-space:nowrap}
-.ey{font-size:10px;font-weight:950;letter-spacing:.13em;color:var(--green);text-transform:uppercase}
-h1{font-size:clamp(34px,6.4vw,54px);line-height:1.02;letter-spacing:-.05em;margin:10px 0 10px}
-.lead{color:#40544b;line-height:1.75;font-size:15px;font-weight:600;max-width:700px;margin:0}
-.hero{padding:34px 0 6px}
-.privacy-note{display:inline-flex;gap:7px;align-items:center;margin-top:16px;padding:8px 13px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:12px;font-weight:800;color:#40544b}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:680px;margin:auto;padding:0 18px 90px}
+.top{height:60px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em;font-size:15px}
+.logo{width:34px;height:34px;border-radius:50%;background:var(--green);display:grid;place-items:center;flex:none}
+.logo svg{width:20px;height:20px}
+.back{color:var(--green);text-decoration:none;font-weight:800;font-size:13px;white-space:nowrap;padding:12px 0 12px 12px}
+h1{font-size:clamp(26px,5.6vw,34px);font-weight:700;line-height:1.3;letter-spacing:-.01em;margin:0 0 10px}
+.lead{color:#33463c;line-height:1.8;font-size:15.5px;max-width:65ch;margin:0}
+.hero{padding:32px 0 8px}
+.privacy-note{display:inline-flex;gap:7px;align-items:center;margin-top:16px;padding:8px 13px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:12px;font-weight:700;color:#33463c}
 .privacy-note svg{width:14px;height:14px;flex:none}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;margin-top:20px}
-.panel h2{font-size:17px;margin:0 0 4px;letter-spacing:-.01em}
-.panel .sub{font-size:12px;color:var(--muted);line-height:1.65;margin:0 0 14px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-top:20px}
+.panel h2{font-size:17px;font-weight:700;margin:0 0 4px;letter-spacing:-.01em}
+.panel .sub{font-size:12.5px;color:var(--muted);line-height:1.65;margin:0 0 14px}
 .household{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .field{display:grid;gap:6px}
-.field label{font-size:11px;font-weight:900;color:var(--muted)}
+.field label{font-size:11px;font-weight:800;color:var(--muted)}
 .field select,.field input{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-weight:700;background:#fbfcfa;color:var(--ink);min-height:48px}
 .summary{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
-.sum-box{border-radius:14px;padding:14px;background:#15251f;color:#fff}
-.sum-box small{display:block;color:#aabcb3;font-weight:800;font-size:11px}
-.sum-box strong{display:block;font-size:26px;margin-top:3px;letter-spacing:-.02em}
-.sum-box span{font-size:11px;color:#ccd8d2;line-height:1.5;display:block;margin-top:2px}
-.sum-box.warn{background:#7a4a08}
-.sum-box.bad{background:#7c231d}
+.sum-box{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.sum-box small{display:flex;align-items:center;gap:7px;color:var(--muted);font-weight:800;font-size:11.5px}
+.sum-box strong{display:block;font-size:27px;font-weight:800;margin-top:4px;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.sum-box span{font-size:11.5px;color:var(--muted);line-height:1.55;display:block;margin-top:3px}
+.sum-box .dot{width:9px;height:9px;border-radius:50%;background:var(--green);flex:none}
+.sum-box.warn .dot{background:var(--amber)}
+.sum-box.warn strong{color:var(--amber)}
+.sum-box.bad .dot{background:var(--red)}
+.sum-box.bad strong{color:var(--red)}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
-.btn{border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-weight:900;background:#fff;color:var(--ink);cursor:pointer;font-size:14px;min-height:48px}
-.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn{border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-weight:800;background:#fff;color:var(--ink);cursor:pointer;font-size:14px;min-height:48px}
+.btn.primary{background:var(--green);color:#fff;border-color:var(--green)}
 .btn:active{transform:translateY(1px)}
-.cat{margin-top:22px}
+.cat{margin-top:26px}
 .cat-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 2px 8px}
-.cat-head h3{font-size:15px;margin:0}
-.cat-head .cnt{font-size:12px;color:var(--muted);font-weight:800}
-.items{display:grid;gap:8px}
-.item{display:grid;grid-template-columns:auto 1fr;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;align-items:start}
-.item.done{border-color:rgba(23,107,74,.35);background:var(--okSoft)}
-.item.expired{border-color:rgba(179,53,44,.45);background:var(--redSoft)}
-.item.soon{border-color:rgba(185,122,29,.45);background:var(--amberSoft)}
+.cat-head h3{font-size:15px;font-weight:700;margin:0}
+.cat-head .cnt{font-size:12px;color:var(--muted);font-weight:800;font-variant-numeric:tabular-nums}
+.items{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.item{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:12px 14px;align-items:start;border-top:1px solid var(--line);border-left:3px solid transparent}
+.item:first-child{border-top:0}
+.item.ok{border-left-color:var(--green)}
+.item.soon{border-left-color:var(--amber)}
+.item.expired{border-left-color:var(--red)}
 .item input[type=checkbox]{width:24px;height:24px;margin-top:2px;accent-color:var(--green);flex:none}
 .item-main{min-width:0}
-.item-name{font-weight:900;font-size:15px;line-height:1.4}
-.item-name .rec{font-size:11px;color:var(--green);font-weight:800;margin-left:6px;white-space:nowrap}
+.item-name{font-weight:700;cursor:pointer;font-size:15px;line-height:1.4}
+.item-name .rec{font-size:11px;color:var(--green2);font-weight:800;margin-left:6px;white-space:nowrap}
 .item-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center}
 .item-meta label{font-size:11px;font-weight:800;color:var(--muted)}
-.item-meta input[type=number]{width:74px;border:1px solid var(--line);border-radius:9px;padding:8px;font:inherit;font-weight:700;background:#fff;min-height:40px}
-.item-meta input[type=date]{border:1px solid var(--line);border-radius:9px;padding:8px;font:inherit;font-weight:700;background:#fff;min-height:40px}
-.badge{font-size:11px;font-weight:950;padding:5px 9px;border-radius:999px;letter-spacing:.02em}
-.badge.exp{background:var(--red);color:#fff}
-.badge.soon{background:var(--amber);color:#fff}
+.item-meta input[type=number]{width:74px;min-height:44px;border:1px solid var(--line);border-radius:9px;padding:8px;font:inherit;font-weight:700;background:#fff;min-height:40px;font-variant-numeric:tabular-nums}
+.item-meta input[type=date]{border:1px solid var(--line);border-radius:9px;padding:8px;font:inherit;font-weight:700;background:#fff;min-height:44px;font-variant-numeric:tabular-nums}
+.badge{font-size:11.5px;font-weight:800;padding:5px 10px;border-radius:10px;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.badge.exp{background:var(--redSoft);color:var(--red)}
+.badge.soon{background:var(--amberSoft);color:var(--amber)}
 .badge.ok{background:var(--mint);color:var(--green2)}
-.badge.none{background:#eceee9;color:var(--muted)}
-.del{margin-left:auto;border:0;background:transparent;color:var(--muted);font-size:12px;font-weight:800;cursor:pointer;padding:6px 4px}
+.badge.none{background:#eef0ea;color:var(--muted)}
+.del{margin-left:auto;border:0;background:transparent;color:var(--muted);font-size:12px;font-weight:800;cursor:pointer;padding:12px 8px;min-height:44px}
 .add-form{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:10px}
 .add-form input{border:1px dashed var(--line);border-radius:12px;padding:12px;font:inherit;font-weight:700;background:#fbfcfa;min-height:48px}
 .src{font-size:12px;color:var(--muted);line-height:1.8}
 .src a{color:var(--green);font-weight:800}
-.foot{margin-top:34px;font-size:12px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:18px}
+.foot{margin-top:44px;font-size:12px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:18px}
 .foot a{color:var(--green);font-weight:800}
 .danger-zone{margin-top:14px}
 .link-danger{border:0;background:transparent;color:var(--red);font-weight:800;font-size:12px;cursor:pointer;padding:6px 0;text-decoration:underline}
 #print-area{display:none}
 @media(max-width:640px){
   .household{grid-template-columns:1fr 1fr 1fr;gap:8px}
-  .summary{grid-template-columns:1fr}
+  .summary{grid-template-columns:1fr 1fr}
+  .sum-box.sb-check{grid-column:1/-1}
+  .field select,.field input{padding:10px 6px;font-size:13.5px}
   .panel{padding:16px}
   .item-meta input[type=date]{max-width:160px}
 }
@@ -94,7 +99,7 @@ h1{font-size:clamp(34px,6.4vw,54px);line-height:1.02;letter-spacing:-.05em;margi
   body{background:#fff}
   .top,.hero .privacy-note,.toolbar,.danger-zone,.add-form,.del,.no-print{display:none!important}
   .wrap{padding:0}
-  .panel,.item{box-shadow:none;break-inside:avoid}
+  .panel,.item{break-inside:avoid}
   #print-area{display:block}
 }
 </style>
@@ -103,18 +108,19 @@ h1{font-size:clamp(34px,6.4vw,54px);line-height:1.02;letter-spacing:-.05em;margi
 <div class="wrap">
   <header class="top">
     <div class="brand">
-      <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z" stroke="#c7ddd1" stroke-width="1.8"/><path d="M8.5 12.2l2.4 2.4 4.6-4.9" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <span>OrdLume <span class="tag">Home Readiness Utility</span></span>
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z" fill="#fbfaf5"/><path d="M9 12l2 2 4-4" stroke="#176b4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span>備蓄・消費期限リスト</span>
     </div>
-    <a class="back" href="../">← OrdLume トップ</a>
+    <a class="back" href="../">← 一覧</a>
   </header>
 
   <section class="hero">
-    <div class="ey">Stockpile &amp; Expiry</div>
-    <h1>備蓄と消費期限を、<br>ひとつのリストで。</h1>
-    <p class="lead">何が・どれだけ・いつまで持つかを記録しておくための管理ツールです。チェックした内容から、不足しているものと期限が近いものを自動で整理します。買い物の前の確認と、月1回の棚卸しに使えます。</p>
+    <h1>備蓄・消費期限リスト</h1>
+    <p class="lead">備蓄品と消費期限を、ひとつのリストで管理するツールです。何が・どれだけ・いつまで持つかを記録しておくと、不足しているものと期限が近いものを自動で整理します。買い物の前の確認と、月1回の棚卸しに使えます。</p>
     <div class="privacy-note"><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="10" rx="2" stroke="#176b4a" stroke-width="2"/><path d="M8 10V7a4 4 0 018 0v3" stroke="#176b4a" stroke-width="2"/></svg>入力した内容はこの端末の中にだけ保存されます。サーバーへの送信・会員登録はありません。</div>
   </section>
+
+  <div class="summary" id="summary" aria-live="polite"></div>
 
   <section class="panel" aria-labelledby="hh-title">
     <h2 id="hh-title">わが家の人数</h2>
@@ -122,9 +128,8 @@ h1{font-size:clamp(34px,6.4vw,54px);line-height:1.02;letter-spacing:-.05em;margi
     <div class="household">
       <div class="field"><label for="hh-adults">大人</label><select id="hh-adults"></select></div>
       <div class="field"><label for="hh-children">子ども</label><select id="hh-children"></select></div>
-      <div class="field"><label for="hh-days">目標日数</label><select id="hh-days"><option value="3">3日分（最低限）</option><option value="7" selected>1週間分（推奨）</option></select></div>
+      <div class="field"><label for="hh-days">目標日数</label><select id="hh-days"><option value="3">3日分</option><option value="7" selected>1週間分</option></select></div>
     </div>
-    <div class="summary" id="summary" aria-live="polite"></div>
     <div class="toolbar no-print">
       <button class="btn primary" id="btn-print" type="button">不足リストを印刷 / PDF保存</button>
       <button class="btn" id="btn-reset-checks" type="button">チェックをすべて外す</button>
@@ -147,7 +152,7 @@ h1{font-size:clamp(34px,6.4vw,54px);line-height:1.02;letter-spacing:-.05em;margi
   </div>
 
   <footer class="foot">
-    OrdLume · Home Readiness Utility — 無料・登録不要の家庭向け備えツール。<a href="../">OrdLume トップ</a>／<a href="https://www.maff.go.jp/j/zyukyu/foodstock/" target="_blank" rel="noopener">公的ソース</a><br>
+    備蓄・消費期限リスト — 無料・登録不要の家庭向け備えツール。<a href="../">一覧</a>／<a href="https://www.maff.go.jp/j/zyukyu/foodstock/" target="_blank" rel="noopener">公的ソース</a><br>
     このツールは医療・避難の判断を行うものではありません。緊急時は自治体と公的機関の指示に従ってください。
   </footer>
 </div>
@@ -288,7 +293,7 @@ function renderCat(cat,items,isCustom){
     var s=getItemState(it.id,isCustom,idx);
     var st=expiryStatus(s);
     var row=document.createElement("div");
-    row.className="item"+(s.have?" done":"")+(s.have&&st.cls==="exp"?" expired":"")+(s.have&&st.cls==="soon"?" soon":"");
+    row.className="item"+(s.have?" done":"")+(s.have&&st.cls==="exp"?" expired":"")+(s.have&&st.cls==="soon"?" soon":"")+(s.have&&st.cls==="ok"?" ok":"");
     var rec=recommended(it);
     var recTxt=rec>0?("目安 "+fmtQty(rec)+it.unit):"";
     row.innerHTML=
@@ -314,6 +319,7 @@ function renderCat(cat,items,isCustom){
     var badge=row.querySelector(".badge");
     badge.textContent=st.label;
     cb.checked=!!s.have; qty.value=s.qty||""; exp.value=s.expiry||"";
+    row.querySelector(".item-name").addEventListener("click",function(){cb.click();});
     cb.addEventListener("change",function(){s.have=cb.checked;render();});
     qty.addEventListener("change",function(){s.qty=qty.value;save();renderSummary();});
     exp.addEventListener("change",function(){s.expiry=exp.value;render();});
@@ -355,12 +361,12 @@ function renderSummary(){
   var waterDays=waterRec>0?Math.floor(waterQty/(3*persons())*10)/10:0;
   var el=document.getElementById("summary");
   function box(cls,small,strong,span){
-    return "<div class='sum-box "+cls+"'><small>"+small+"</small><strong>"+strong+"</strong><span>"+span+"</span></div>";
+    return "<div class='sum-box "+cls+"'><small><i class='dot'></i>"+small+"</small><strong>"+strong+"</strong><span>"+span+"</span></div>";
   }
   el.innerHTML=
-    box(waterDays>=state.household.days?"":(waterDays>=3?"warn":"bad"),"飲料水の目安",waterDays+" 日分","目標 "+state.household.days+" 日分（"+fmtQty(waterRec)+"L）に対して記録 "+fmtQty(waterQty)+"L")+
-    box("","チェック済み",haveN+" / "+all.length+" 品目","未チェックは下のリストで確認できます")+
-    box(expN>0?"bad":(soonN>0?"warn":""),"期限アラート","切れ "+expN+" ・ 近い "+soonN,"近い＝"+SOON_DAYS+"日以内。古いものから使うローリングストックを");
+    box((waterDays>=state.household.days?"":(waterDays>=3?"warn":"bad"))+" sb-water","飲料水","あと "+waterDays+" 日分","目標 "+state.household.days+" 日分（"+fmtQty(waterRec)+"L）に対して記録 "+fmtQty(waterQty)+"L")+
+    box((expN>0?"bad":(soonN>0?"warn":""))+" sb-alert","期限アラート",(expN+soonN)+" 件","期限切れ "+expN+" 件 ・ 30日以内 "+soonN+" 件。古いものから使うローリングストックを")+
+    box("sb-check","チェック済み",haveN+" 品目","全 "+all.length+" 品目中。未チェックは下のリストで確認できます");
 }
 
 /* 世帯人数セレクト */
