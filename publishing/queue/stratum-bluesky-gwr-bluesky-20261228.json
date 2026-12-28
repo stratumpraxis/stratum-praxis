@@ -1,0 +1,10 @@
+{
+  "brand": "Stratum",
+  "content_id": "stratum-bluesky-gwr-bluesky-20261228",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "text": "Eight radars, one schedule, and a watchdog that reads the public page instead of trusting the job that wrote it. If the count doesn't move, that's the alert. Not the color of a lamp.",
+  "cta": "The free board",
+  "destination": "https://global-work-radar.pages.dev/?utm_source=bluesky&utm_campaign=1228-gwr",
+  "status": "QUEUED"
+}
