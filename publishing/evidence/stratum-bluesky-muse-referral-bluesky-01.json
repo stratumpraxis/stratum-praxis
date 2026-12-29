@@ -1,0 +1,15 @@
+{
+  "brand": "Stratum",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "platform_accepted": true,
+  "account_verified": true,
+  "post_id": "at://did:plc:helrocueswayw2lqbo5zqm4p/app.bsky.feed.post/3n5t47aea452i",
+  "cid": "bafyreicyboxuoe2bou2t76wpsezbtbc7nhl4xdsvpasbzaxyeknwhvuudq",
+  "public_url": "https://bsky.app/profile/stratumpraxis.bsky.social/post/3n5t47aea452i",
+  "destination": "https://note.com/stratum/n/na914ebf932af",
+  "content_id": "stratum-bluesky-muse-referral-bluesky-01",
+  "media_type": "text",
+  "video_bytes": null,
+  "published_at": "2026-12-29T16:47:06.669Z"
+}
