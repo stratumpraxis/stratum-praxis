@@ -1,0 +1,10 @@
+{
+  "brand": "Stratum",
+  "content_id": "stratum-bluesky-ai-diagnosis-bluesky-en-01",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "text": "A free 12-question check for people who don't know what to ask AI. It measures how you instruct, not what you know.",
+  "cta": "AI Instruction Style Check (free)",
+  "destination": "https://stratumpraxis.com/start/?utm_source=bluesky&utm_medium=social&utm_campaign=ai-diagnosis-14d&utm_content=bsky-01",
+  "status": "QUEUED"
+}
