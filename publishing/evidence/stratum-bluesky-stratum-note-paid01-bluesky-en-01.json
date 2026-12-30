@@ -1,0 +1,15 @@
+{
+  "brand": "Stratum",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "platform_accepted": true,
+  "account_verified": true,
+  "post_id": "at://did:plc:helrocueswayw2lqbo5zqm4p/app.bsky.feed.post/3n5ut53bzz42c",
+  "cid": "bafyreidqdgy5eiptl5ujviem3km5v7i6ub3ox5kvl64pjsqrtqwmlcf3yy",
+  "public_url": "https://bsky.app/profile/stratumpraxis.bsky.social/post/3n5ut53bzz42c",
+  "destination": "https://note.com/stratum/n/n9409c0f5bee9?utm_source=bluesky&utm_medium=social&utm_campaign=spend-full-audit-14d&utm_content=bsky-note-en-01",
+  "content_id": "stratum-bluesky-stratum-note-paid01-bluesky-en-01",
+  "media_type": "text",
+  "video_bytes": null,
+  "published_at": "2026-12-30T09:10:09.882Z"
+}
