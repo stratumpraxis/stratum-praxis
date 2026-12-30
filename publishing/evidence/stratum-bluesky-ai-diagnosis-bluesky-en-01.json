@@ -1,0 +1,15 @@
+{
+  "brand": "Stratum",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "platform_accepted": true,
+  "account_verified": true,
+  "post_id": "at://did:plc:helrocueswayw2lqbo5zqm4p/app.bsky.feed.post/3n5urmacrn72h",
+  "cid": "bafyreifg4ttgydsau4yzpt3zu3g6g5cqdnh6eqxgandyeku7ymhvabhjeq",
+  "public_url": "https://bsky.app/profile/stratumpraxis.bsky.social/post/3n5urmacrn72h",
+  "destination": "https://stratumpraxis.com/start/?utm_source=bluesky&utm_medium=social&utm_campaign=ai-diagnosis-14d&utm_content=bsky-01",
+  "content_id": "stratum-bluesky-ai-diagnosis-bluesky-en-01",
+  "media_type": "text",
+  "video_bytes": null,
+  "published_at": "2026-12-30T08:42:51.164Z"
+}
