@@ -1,0 +1,15 @@
+{
+  "brand": "Stratum",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "platform_accepted": true,
+  "account_verified": true,
+  "post_id": "at://did:plc:helrocueswayw2lqbo5zqm4p/app.bsky.feed.post/3n5zrngpt542n",
+  "cid": "bafyreibsv7pi2jsjbakqmqcwsjphnkwndfmjhwdbxrrypddv6bbknf7sle",
+  "public_url": "https://bsky.app/profile/stratumpraxis.bsky.social/post/3n5zrngpt542n",
+  "destination": "https://stratumpraxis.gumroad.com/l/ai-spend-full-audit-jp?utm_source=bluesky&utm_medium=social&utm_campaign=spend-full-audit-14d&utm_content=bsky-en-01",
+  "content_id": "stratum-bluesky-spend-full-audit-bluesky-en-01",
+  "media_type": "text",
+  "video_bytes": null,
+  "published_at": "2027-01-01T08:26:50.112Z"
+}
