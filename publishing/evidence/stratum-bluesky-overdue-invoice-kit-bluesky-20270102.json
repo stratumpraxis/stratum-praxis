@@ -1,0 +1,15 @@
+{
+  "brand": "Stratum",
+  "platform": "bluesky",
+  "account_handle": "stratumpraxis.bsky.social",
+  "platform_accepted": true,
+  "account_verified": true,
+  "post_id": "at://did:plc:helrocueswayw2lqbo5zqm4p/app.bsky.feed.post/3n63raddijm2n",
+  "cid": "bafyreic4irrwj264ozj3jirzo3kjqnp5cfzeombvarg3lwaavem7rcsbaq",
+  "public_url": "https://bsky.app/profile/stratumpraxis.bsky.social/post/3n63raddijm2n",
+  "destination": "https://stratumpraxis.com/kits.html?utm_source=bluesky&utm_campaign=overdue-invoice-kit-20270102",
+  "content_id": "stratum-bluesky-overdue-invoice-kit-bluesky-20270102",
+  "media_type": "text",
+  "video_bytes": null,
+  "published_at": "2027-01-02T03:24:49.859Z"
+}
